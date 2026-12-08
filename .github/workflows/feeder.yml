@@ -21,12 +21,18 @@ jobs:
             "https://api.metals.dev/v1/latest?api_key=$METALS_API_KEY&currency=USD&unit=toz" \
             -o metals.json
 
-          curl -sS -f -H "X-API-Key: $ALTINAPI_KEY" \
-            "https://altinapi.com/api/v1/prices" -o altinapi.json
+          # Turkiye fiyatlari: altinapi (anahtar varsa) + Truncgil (ucretsiz). Biri dusse de is durmaz.
+          if [ -n "$ALTINAPI_KEY" ]; then
+            curl -sS -f -m 30 -H "X-API-Key: $ALTINAPI_KEY" \
+              "https://altinapi.com/api/v1/prices" -o altinapi.json || rm -f altinapi.json
+          fi
+          curl -sS -f -m 30 --http1.1 --retry 2 \
+            "https://finans.truncgil.com/v4/today.json" -o truncgil.json || rm -f truncgil.json
 
+          node scripts/tr-source.js
           node scripts/feed.js
 
-          rm -f metals.json altinapi.json
+          rm -f metals.json altinapi.json truncgil.json tr.json
 
       - name: Degistiyse kaydet
         run: |

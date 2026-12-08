@@ -1,4 +1,5 @@
-// GoldWorth feeder — her calistirmada (30 dk) metals.json + altinapi.json'dan prices.json uretir.
+// GoldWorth feeder — her calistirmada (30 dk) metals.json + tr.json'dan prices.json uretir.
+// tr.json'u scripts/tr-source.js hazirlar (altinapi varsa o, yoksa Truncgil, o da yoksa ons x kur).
 // Ek olarak: gunluk degisim (dunku kapanisa gore), gun ici en yuksek/en dusuk,
 // history/daily.json (gunluk kapanislar) ve history/intraday.json (son 8 gun, 30 dk'lik) dosyalarini gunceller.
 // Disariya istek atmaz; girdi dosyalarini workflow curl ile indirir.
@@ -26,14 +27,14 @@ const istanbulDay = (d) => d.toLocaleDateString('en-CA', { timeZone: TZ }); // Y
 
 // ---------- 1) Girdiler ----------
 const m = readJson('metals.json', null);
-const a = readJson('altinapi.json', null);
+const a = readJson('tr.json', null);
 if (!m) { console.error('metals.json okunamadi'); process.exit(1); }
-if (!a) { console.error('altinapi.json okunamadi'); process.exit(1); }
+if (!a) { console.error('tr.json okunamadi'); process.exit(1); }
 
 const metals = m.metals || {};
 const c = m.currencies || {};
 const rows = Array.isArray(a.data) ? a.data : [];
-if (rows.length === 0) { console.error('altinapi bos dondu'); process.exit(1); }
+if (rows.length === 0) { console.error('TR kaynak bos dondu'); process.exit(1); }
 
 // Onceki calistirmanin fiyatlari — eski "change" alani icin (geri uyumluluk)
 const prev = {};
@@ -202,7 +203,7 @@ const out = {
 };
 
 if (out.global.goldPerOz == null) { console.error('metals.dev altin gelmedi'); process.exit(1); }
-if (out.tr.altin == null) { console.error('altinapi ALTIN gelmedi'); process.exit(1); }
+if (out.tr.altin == null) { console.error('TR kaynak ALTIN gelmedi'); process.exit(1); }
 
 // ---------- 4) Gun ici gecmis (son 8 gun) ----------
 const intraday = readJson('history/intraday.json', null) || {
