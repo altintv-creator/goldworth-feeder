@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:30:48.284Z",
+  "updatedAt": "2026-12-19T21:00:53.371Z",
   "historyFiles": {
     "daily": "history/daily.json",
     "intraday": "history/intraday.json"
@@ -15,39 +15,39 @@
     "day": {
       "gold": {
         "price": 3657.845,
-        "prevClose": 3655.135,
-        "dayChange": 2.7099999999995816,
-        "dayChangePct": 0.07414226834301828,
-        "dayOpen": 3647.39,
+        "prevClose": 3657.845,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3657.845,
         "dayHigh": 3657.845,
-        "dayLow": 3647.39
+        "dayLow": 3657.845
       },
       "silver": {
         "price": 42.8995,
-        "prevClose": 42.8595,
-        "dayChange": 0.04000000000000625,
-        "dayChangePct": 0.09332820028233241,
-        "dayOpen": 42.666,
+        "prevClose": 42.8995,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 42.8995,
         "dayHigh": 42.8995,
-        "dayLow": 42.666
+        "dayLow": 42.8995
       },
       "platinum": {
         "price": 1320.2,
-        "prevClose": 1323.115,
-        "dayChange": -2.9149999999999636,
-        "dayChangePct": -0.22031342702637063,
-        "dayOpen": 1319.85,
-        "dayHigh": 1323.9,
-        "dayLow": 1319.85
+        "prevClose": 1320.2,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1320.2,
+        "dayHigh": 1320.2,
+        "dayLow": 1320.2
       },
       "palladium": {
         "price": 926.028,
-        "prevClose": 921.538,
-        "dayChange": 4.490000000000009,
-        "dayChangePct": 0.4872289585453892,
-        "dayOpen": 922.126,
+        "prevClose": 926.028,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 926.028,
         "dayHigh": 926.028,
-        "dayLow": 922.126
+        "dayLow": 926.028
       }
     },
     "lbma": {
@@ -101,32 +101,32 @@
       "AFN": 0.0149001938,
       "ALL": 0.0119417912,
       "AMD": 0.0027914197,
-      "ANG": 0.5564102295,
+      "ANG": 0.5564241822,
       "AOA": 0.0010825676,
       "ARS": 0.0006149088,
-      "AUD": 0.6460400908,
+      "AUD": 0.646056487,
       "AWG": 0.5586592179,
       "AZN": 0.5878754535,
-      "BAM": 0.5455498399,
+      "BAM": 0.5455557976,
       "BBD": 0.5,
       "BDT": 0.008014639,
-      "BGN": 0.5455498399,
+      "BGN": 0.5455557976,
       "BHD": 2.6595744681,
       "BIF": 0.0003316041,
       "BMD": 1,
-      "BND": 0.7679430775,
+      "BND": 0.7679432543,
       "BOB": 0.0852001215,
       "BRL": 0.1762343103,
       "BSD": 1,
-      "BTC": 46952.765517889,
+      "BTC": 46986.9611182897,
       "BTN": 0.0108264664,
       "BWP": 0.0692208738,
       "BYN": 0.33003300330033,
       "BYR": 0.000036561,
       "BZD": 0.4960068301,
-      "CAD": 0.6931410423,
+      "CAD": 0.6931384025,
       "CDF": 0.0004392884,
-      "CHF": 1.1498237965,
+      "CHF": 1.1497617807,
       "CLP": 0.0009893471,
       "CNH": 0.1489735702,
       "CNY": 0.1491438883,
@@ -134,50 +134,50 @@
       "CRC": 0.0022565609,
       "CUC": 1,
       "CUP": 0.04166666666667,
-      "CVE": 0.0096762741,
-      "CZK": 0.0435562821,
+      "CVE": 0.0096763798,
+      "CZK": 0.0435554971,
       "DJF": 0.0055987342,
-      "DKK": 0.142704136,
+      "DKK": 0.1426930933,
       "DOP": 0.0162789603,
       "DZD": 0.0071246386,
-      "EEK": 0.06819373,
+      "EEK": 0.0681944747,
       "EGP": 0.0184492309,
       "ERN": 0.0666666667,
       "ETB": 0.0061613893,
-      "EUR": 1.0670027433,
+      "EUR": 1.0670143956,
       "FJD": 0.4268832776,
-      "FKP": 1.2771932382,
-      "GBP": 1.2771932382,
+      "FKP": 1.2771511938,
+      "GBP": 1.2771511938,
       "GEL": 0.386847868,
-      "GGP": 1.2771932382,
+      "GGP": 1.2771511938,
       "GHS": 0.0834917277,
-      "GIP": 1.2771932382,
+      "GIP": 1.2771511938,
       "GMD": 0.0134055647,
       "GNF": 0.0001114934,
       "GTQ": 0.1306350934,
       "GYD": 0.004775016,
-      "HKD": 0.1276274955,
+      "HKD": 0.127626014,
       "HNL": 0.0371627702,
-      "HRK": 0.1416156007,
+      "HRK": 0.1416171472,
       "HTG": 0.0075688429,
-      "HUF": 0.0029138803,
+      "HUF": 0.0029138893,
       "IDR": 0.0000542646,
       "ILS": 0.2998750615,
-      "IMP": 1.2771932382,
+      "IMP": 1.2771511938,
       "INR": 0.0108264664,
       "IQD": 0.0006612934,
       "IRR": 4.9226334e-7,
       "ISK": 0.007823634,
-      "JEP": 1.2771932382,
+      "JEP": 1.2771511938,
       "JMD": 0.0063142911,
       "JOD": 1.4104372355,
-      "JPY": 0.0061826253,
+      "JPY": 0.0061818861,
       "KES": 0.0076659574,
       "KGS": 0.0114344145,
       "KHR": 0.0002452477,
-      "KMF": 0.0021688469,
+      "KMF": 0.0021688706,
       "KPW": 0.0011109408,
-      "KRW": 0.0007449285,
+      "KRW": 0.0007446056,
       "KWD": 3.204406619,
       "KYD": 1.2164185696,
       "KZT": 0.0021571945,
@@ -185,9 +185,9 @@
       "LBP": 0.0000111008,
       "LKR": 0.0030011089,
       "LRD": 0.0061789574,
-      "LSL": 0.056315168,
-      "LTL": 0.3090253543,
-      "LVL": 1.5182167663,
+      "LSL": 0.0563418247,
+      "LTL": 0.309028729,
+      "LVL": 1.518233346,
       "LYD": 0.1527079143,
       "MAD": 0.0966441121,
       "MDL": 0.0535347103,
@@ -195,28 +195,28 @@
       "MKD": 0.0173525767,
       "MMK": 0.0004761677,
       "MNT": 0.0002760446,
-      "MOP": 0.1239101898,
+      "MOP": 0.1239087515,
       "MRU": 0.0243389825,
       "MUR": 0.0211849209,
       "MVR": 0.064828986,
       "MWK": 0.0005756415,
-      "MXN": 0.0497004988,
+      "MXN": 0.0497010968,
       "MYR": 0.2389151812,
       "MZN": 0.0156767194,
-      "NAD": 0.056315168,
+      "NAD": 0.0563418247,
       "NGN": 0.0007212785,
       "NIO": 0.0272364837,
-      "NOK": 0.0999644322,
+      "NOK": 0.0999407883,
       "NPR": 0.0067633712,
       "NTD": 0.0337206,
-      "NZD": 0.5352643671,
+      "NZD": 0.5353137368,
       "OMR": 2.5965609164,
       "PAB": 1,
       "PEN": 0.2875514462,
       "PGK": 0.2190012122,
       "PHP": 0.0155849496,
       "PKR": 0.0036198078,
-      "PLN": 0.2407889335,
+      "PLN": 0.2407890941,
       "PYG": 0.0001592369,
       "QAR": 0.2747252747,
       "RON": 0.1996138474,
@@ -227,10 +227,10 @@
       "SBD": 0.1217292984,
       "SCR": 0.0680885274,
       "SDG": 0.0016661759,
-      "SEK": 0.0948592404,
-      "SGD": 0.7679430775,
-      "SHP": 1.2771932382,
-      "SKK": 0.0354180025,
+      "SEK": 0.094864999,
+      "SGD": 0.7679432543,
+      "SHP": 1.2771511938,
+      "SKK": 0.0354183893,
       "SLE": 0.0421140612,
       "SLL": 0.0000440506,
       "SOS": 0.0018098175,
@@ -239,47 +239,47 @@
       "STN": 0.0436319609,
       "SVC": 0.1142857143,
       "SYP": 0.0082304526749,
-      "SZL": 0.056315168,
+      "SZL": 0.0563418247,
       "THB": 0.0292609542,
       "TJS": 0.1079918565,
       "TMT": 0.2853106413,
       "TND": 0.3227602337,
       "TOP": 0.4031157289,
-      "TRY": 0.0194603673,
+      "TRY": 0.0194607411,
       "TTD": 0.1478250628,
-      "TVD": 0.6460400908,
+      "TVD": 0.646056487,
       "TWD": 0.0301935047,
       "TZS": 0.0003612013,
       "UAH": 0.0220702899,
       "UGX": 0.0002312055,
       "USD": 1,
-      "UYU": 0.0240124211,
+      "UYU": 0.0240151356,
       "UZS": 0.0000825058,
       "VED": 0.00106367,
       "VEF": 2.77168e-7,
       "VES": 0.00106367,
-      "VND": 0.0000383792,
-      "VUV": 0.0081170452,
-      "WST": 0.3501083924,
-      "XAF": 0.0016266352,
+      "VND": 0.000038381,
+      "VUV": 0.0081168361,
+      "WST": 0.3501067139,
+      "XAF": 0.001626653,
       "XCD": 0.3702257355,
       "XDR": 1.3291914086,
-      "XOF": 0.0016266352,
-      "XPF": 0.008941483,
+      "XOF": 0.001626653,
+      "XPF": 0.0089415806,
       "YER": 0.0042273052,
-      "ZAR": 0.056315168,
-      "ZMW": 0.0452261504,
+      "ZAR": 0.0563418247,
+      "ZMW": 0.0451908102,
       "ZWD": 0.00276319,
       "ZWL": 0.0000150489
     },
     "unitsPerUsd": {
-      "TRY": 51.386491559180385,
-      "EUR": 0.9372047131830462,
+      "TRY": 51.38550453250724,
+      "EUR": 0.9371944784659473,
       "INR": 92.36624056765189,
       "AED": 3.6725000000514147,
       "SAR": 3.74999999953125,
-      "GBP": 0.78296687618652,
-      "CHF": 0.8696984729694625
+      "GBP": 0.7829926518133127,
+      "CHF": 0.8697453827271752
     }
   },
   "tr": {
@@ -289,8 +289,8 @@
     "eur": 54.6862,
     "gbp": 65.2177,
     "stale": false,
-    "sourceUpdatedAt": "2026-12-19T20:30:02.000Z",
-    "dayStart": "2026-12-19",
+    "sourceUpdatedAt": "2026-12-19T21:00:02.000Z",
+    "dayStart": "2026-12-20",
     "symbols": [
       {
         "symbol": "PARUSD",
@@ -299,11 +299,11 @@
         "ask": 117.9706,
         "change": 0,
         "changePct": 0,
-        "prevClose": 117.9344,
-        "dayChange": -0.2839000000000027,
-        "dayChangePct": -0.24072704825733857,
-        "dayOpen": 117.6644,
-        "dayHigh": 117.9738,
+        "prevClose": 117.6505,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 117.6505,
+        "dayHigh": 117.6505,
         "dayLow": 117.6505
       },
       {
@@ -313,11 +313,11 @@
         "ask": 6076.1,
         "change": 0,
         "changePct": 0,
-        "prevClose": 6069.33,
-        "dayChange": -14.609999999999673,
-        "dayChangePct": -0.24071849775839627,
-        "dayOpen": 6055.43,
-        "dayHigh": 6072.3,
+        "prevClose": 6054.72,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 6054.72,
+        "dayHigh": 6054.72,
         "dayLow": 6054.72
       },
       {
@@ -327,11 +327,11 @@
         "ask": 110.0556,
         "change": 0,
         "changePct": 0,
-        "prevClose": 109.8742,
-        "dayChange": -0.2644999999999982,
-        "dayChangePct": -0.24072985286809656,
-        "dayOpen": 109.6226,
-        "dayHigh": 109.8639,
+        "prevClose": 109.6097,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 109.6097,
+        "dayHigh": 109.6097,
         "dayLow": 109.6097
       },
       {
@@ -341,11 +341,11 @@
         "ask": 92.4724,
         "change": 0,
         "changePct": 0,
-        "prevClose": 92.1277,
-        "dayChange": -0.2219000000000051,
-        "dayChangePct": -0.24086132618094785,
-        "dayOpen": 91.9167,
-        "dayHigh": 92.1458,
+        "prevClose": 91.9058,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 91.9058,
+        "dayHigh": 91.9058,
         "dayLow": 91.9058
       },
       {
@@ -355,11 +355,11 @@
         "ask": 103.1047,
         "change": 0,
         "changePct": 0,
-        "prevClose": 103.3536,
-        "dayChange": -0.24890000000000612,
-        "dayChangePct": -0.24082373521580874,
-        "dayOpen": 103.1169,
-        "dayHigh": 103.4044,
+        "prevClose": 103.1047,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 103.1047,
+        "dayHigh": 103.1047,
         "dayLow": 103.1047
       },
       {
@@ -369,12 +369,12 @@
         "ask": 3658.28,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3655.17,
-        "dayChange": 2.7100000000000364,
-        "dayChangePct": 0.07414155839536975,
-        "dayOpen": 3647.42,
-        "dayHigh": 3658.28,
-        "dayLow": 3647.42
+        "prevClose": 3657.88,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3657.88,
+        "dayHigh": 3657.88,
+        "dayLow": 3657.88
       },
       {
         "symbol": "XAUXAG",
@@ -383,12 +383,12 @@
         "ask": 87.5978,
         "change": 0,
         "changePct": 0,
-        "prevClose": 78.8233,
-        "dayChange": -0.015100000000003888,
-        "dayChangePct": -0.01915677217270006,
-        "dayOpen": 79.0131,
-        "dayHigh": 79.0131,
-        "dayLow": 78.8078
+        "prevClose": 78.8082,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 78.8082,
+        "dayHigh": 78.8082,
+        "dayLow": 78.8082
       },
       {
         "symbol": "XAGUSD",
@@ -397,12 +397,12 @@
         "ask": 42.9184,
         "change": 0,
         "changePct": 0,
-        "prevClose": 42.8589,
-        "dayChange": 0.03999999999999915,
-        "dayChangePct": 0.09332950682355158,
-        "dayOpen": 42.6654,
-        "dayHigh": 42.915,
-        "dayLow": 42.6654
+        "prevClose": 42.8989,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 42.8989,
+        "dayHigh": 42.8989,
+        "dayLow": 42.8989
       },
       {
         "symbol": "GUMUSD",
@@ -411,12 +411,12 @@
         "ask": 1.493033,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.345666,
-        "dayChange": 0.0012559999999999238,
-        "dayChangePct": 0.09333668235653748,
-        "dayOpen": 1.339591,
-        "dayHigh": 1.347393,
-        "dayLow": 1.339591
+        "prevClose": 1.346922,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.346922,
+        "dayHigh": 1.346922,
+        "dayLow": 1.346922
       },
       {
         "symbol": "GUMTRY",
@@ -425,12 +425,12 @@
         "ask": 76.278,
         "change": 0,
         "changePct": 0,
-        "prevClose": 69.0626,
-        "dayChange": -0.3119999999999976,
-        "dayChangePct": -0.451764051744356,
-        "dayOpen": 68.7311,
-        "dayHigh": 69.1718,
-        "dayLow": 68.7311
+        "prevClose": 68.7506,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 68.7506,
+        "dayHigh": 68.7506,
+        "dayLow": 68.7506
       },
       {
         "symbol": "AUDTRY",
@@ -439,12 +439,12 @@
         "ask": 33.0188,
         "change": 0,
         "changePct": 0,
-        "prevClose": 32.457,
-        "dayChange": -0.05210000000000292,
-        "dayChangePct": -0.16052007271159663,
-        "dayOpen": 32.4173,
-        "dayHigh": 32.4175,
-        "dayLow": 32.3839
+        "prevClose": 32.4049,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 32.4049,
+        "dayHigh": 32.4049,
+        "dayLow": 32.4049
       },
       {
         "symbol": "USDTRY",
@@ -453,12 +453,12 @@
         "ask": 51.4089,
         "change": 0,
         "changePct": 0,
-        "prevClose": 51.3585,
-        "dayChange": 0.00039999999999906777,
-        "dayChangePct": 0.0007788389458396716,
-        "dayOpen": 51.3587,
-        "dayHigh": 51.3688,
-        "dayLow": 51.3337
+        "prevClose": 51.3589,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 51.3589,
+        "dayHigh": 51.3589,
+        "dayLow": 51.3589
       },
       {
         "symbol": "EURTRY",
@@ -467,12 +467,12 @@
         "ask": 54.8117,
         "change": 0,
         "changePct": 0,
-        "prevClose": 54.7744,
-        "dayChange": -0.0882000000000005,
-        "dayChangePct": -0.1610241280598245,
-        "dayOpen": 54.7051,
-        "dayHigh": 54.7051,
-        "dayLow": 54.6699
+        "prevClose": 54.6862,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 54.6862,
+        "dayHigh": 54.6862,
+        "dayLow": 54.6862
       },
       {
         "symbol": "GBPTRY",
@@ -481,12 +481,12 @@
         "ask": 65.5037,
         "change": 0,
         "changePct": 0,
-        "prevClose": 65.3103,
-        "dayChange": -0.09260000000000446,
-        "dayChangePct": -0.14178468021124457,
-        "dayOpen": 65.2403,
-        "dayHigh": 65.25,
-        "dayLow": 65.2095
+        "prevClose": 65.2177,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 65.2177,
+        "dayHigh": 65.2177,
+        "dayLow": 65.2177
       },
       {
         "symbol": "CADTRY",
@@ -495,12 +495,12 @@
         "ask": 35.5156,
         "change": 0,
         "changePct": 0,
-        "prevClose": 35.3015,
-        "dayChange": -0.01939999999999742,
-        "dayChangePct": -0.05495517187654185,
-        "dayOpen": 35.2846,
-        "dayHigh": 35.3058,
-        "dayLow": 35.263
+        "prevClose": 35.2821,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 35.2821,
+        "dayHigh": 35.2821,
+        "dayLow": 35.2821
       },
       {
         "symbol": "CHFTRY",
@@ -509,11 +509,11 @@
         "ask": 59.0408,
         "change": 0,
         "changePct": 0,
-        "prevClose": 58.6191,
-        "dayChange": -0.08040000000000447,
-        "dayChangePct": -0.13715666054239056,
-        "dayOpen": 58.5586,
-        "dayHigh": 58.5659,
+        "prevClose": 58.5387,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 58.5387,
+        "dayHigh": 58.5387,
         "dayLow": 58.5387
       },
       {
@@ -523,12 +523,12 @@
         "ask": 13.8572,
         "change": 0,
         "changePct": 0,
-        "prevClose": 13.556,
-        "dayChange": -0.00019999999999953388,
-        "dayChangePct": -0.0014753614635551334,
+        "prevClose": 13.5558,
+        "dayChange": 0,
+        "dayChangePct": 0,
         "dayOpen": 13.5558,
         "dayHigh": 13.5558,
-        "dayLow": 13.5445
+        "dayLow": 13.5558
       },
       {
         "symbol": "JPYTRY",
@@ -537,12 +537,12 @@
         "ask": 0.317797,
         "change": 0,
         "changePct": 0,
-        "prevClose": 0.313778,
-        "dayChange": -0.0002949999999999897,
-        "dayChangePct": -0.0940155141533153,
-        "dayOpen": 0.31363,
-        "dayHigh": 0.313668,
-        "dayLow": 0.313474
+        "prevClose": 0.313483,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 0.313483,
+        "dayHigh": 0.313483,
+        "dayLow": 0.313483
       },
       {
         "symbol": "NOKTRY",
@@ -551,12 +551,12 @@
         "ask": 5.126752,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.688344,
-        "dayChange": -0.005615999999999843,
-        "dayChangePct": -0.15226345481874368,
-        "dayOpen": 3.684982,
-        "dayHigh": 3.684982,
-        "dayLow": 3.674216
+        "prevClose": 3.682728,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.682728,
+        "dayHigh": 3.682728,
+        "dayLow": 3.682728
       },
       {
         "symbol": "SEKTRY",
@@ -565,11 +565,11 @@
         "ask": 4.855215,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.538105,
-        "dayChange": -0.00695599999999974,
-        "dayChangePct": -0.1966024185262942,
-        "dayOpen": 3.532163,
-        "dayHigh": 3.532815,
+        "prevClose": 3.531149,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.531149,
+        "dayHigh": 3.531149,
         "dayLow": 3.531149
       },
       {
@@ -579,12 +579,12 @@
         "ask": 7.181589,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.557459,
-        "dayChange": -0.002542999999999962,
-        "dayChangePct": -0.1632787765199573,
-        "dayOpen": 1.555445,
-        "dayHigh": 1.555445,
-        "dayLow": 1.55382
+        "prevClose": 1.554916,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.554916,
+        "dayHigh": 1.554916,
+        "dayLow": 1.554916
       },
       {
         "symbol": "EURUSD",
@@ -593,11 +593,11 @@
         "ask": 1.066188,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.066509,
-        "dayChange": -0.0017259999999998943,
-        "dayChangePct": -0.16183642144603508,
-        "dayOpen": 1.065155,
-        "dayHigh": 1.065155,
+        "prevClose": 1.064783,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.064783,
+        "dayHigh": 1.064783,
         "dayLow": 1.064783
       },
       {
@@ -607,11 +607,11 @@
         "ask": 1.274094,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.271493,
-        "dayChange": -0.0018139999999999823,
-        "dayChangePct": -0.14266692777702925,
-        "dayOpen": 1.270124,
-        "dayHigh": 1.270124,
+        "prevClose": 1.269679,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.269679,
+        "dayHigh": 1.269679,
         "dayLow": 1.269679
       },
       {
@@ -621,12 +621,12 @@
         "ask": 0.877388,
         "change": 0,
         "changePct": 0,
-        "prevClose": 0.869678,
-        "dayChange": 0.0012020000000000364,
-        "dayChangePct": 0.13821207389402013,
-        "dayOpen": 0.87058,
+        "prevClose": 0.87088,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 0.87088,
         "dayHigh": 0.87088,
-        "dayLow": 0.869983
+        "dayLow": 0.87088
       },
       {
         "symbol": "USDCAD",
@@ -635,12 +635,12 @@
         "ask": 1.455741,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.446636,
-        "dayChange": 0.0008049999999999446,
-        "dayChangePct": 0.05564634089017173,
-        "dayOpen": 1.447331,
-        "dayHigh": 1.447651,
-        "dayLow": 1.446888
+        "prevClose": 1.447441,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.447441,
+        "dayHigh": 1.447441,
+        "dayLow": 1.447441
       },
       {
         "symbol": "AUDUSD",
@@ -649,12 +649,12 @@
         "ask": 0.642231,
         "change": 0,
         "changePct": 0,
-        "prevClose": 0.631808,
-        "dayChange": -0.0010200000000000209,
-        "dayChangePct": -0.16144145056726425,
-        "dayOpen": 0.631033,
-        "dayHigh": 0.631033,
-        "dayLow": 0.630623
+        "prevClose": 0.630788,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 0.630788,
+        "dayHigh": 0.630788,
+        "dayLow": 0.630788
       },
       {
         "symbol": "USDSAR",
@@ -663,12 +663,12 @@
         "ask": 3.788722,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.709832,
-        "dayChange": 0.0000700000000000145,
-        "dayChangePct": 0.0018868778963579617,
-        "dayOpen": 3.709887,
-        "dayHigh": 3.710277,
-        "dayLow": 3.709887
+        "prevClose": 3.709902,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.709902,
+        "dayHigh": 3.709902,
+        "dayLow": 3.709902
       },
       {
         "symbol": "USDJPY",
@@ -677,12 +677,12 @@
         "ask": 163.8339,
         "change": 0,
         "changePct": 0,
-        "prevClose": 161.6172,
-        "dayChange": 0.15370000000001482,
-        "dayChangePct": 0.09510126397438813,
-        "dayOpen": 161.694,
+        "prevClose": 161.7709,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 161.7709,
         "dayHigh": 161.7709,
-        "dayLow": 161.69
+        "dayLow": 161.7709
       },
       {
         "symbol": "USDNOK",
@@ -691,12 +691,12 @@
         "ask": 13.9458,
         "change": 0,
         "changePct": 0,
-        "prevClose": 10.0122,
-        "dayChange": 0.015399999999999636,
-        "dayChangePct": 0.15381234893429652,
-        "dayOpen": 10.0214,
-        "dayHigh": 10.0459,
-        "dayLow": 10.0214
+        "prevClose": 10.0276,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 10.0276,
+        "dayHigh": 10.0276,
+        "dayLow": 10.0276
       },
       {
         "symbol": "USDSEK",
@@ -705,12 +705,12 @@
         "ask": 14.5446,
         "change": 0,
         "changePct": 0,
-        "prevClose": 10.5675,
-        "dayChange": 0.020899999999999253,
-        "dayChangePct": 0.19777620061508638,
-        "dayOpen": 10.5854,
+        "prevClose": 10.5884,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 10.5884,
         "dayHigh": 10.5884,
-        "dayLow": 10.579
+        "dayLow": 10.5884
       },
       {
         "symbol": "USDDKK",
@@ -719,12 +719,12 @@
         "ask": 33.030047,
         "change": 0,
         "changePct": 0,
-        "prevClose": 7.146719,
-        "dayChange": 0.01174699999999973,
-        "dayChangePct": 0.16436913218498908,
-        "dayOpen": 7.155999,
+        "prevClose": 7.158466,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 7.158466,
         "dayHigh": 7.158466,
-        "dayLow": 7.155999
+        "dayLow": 7.158466
       },
       {
         "symbol": "XAUEUR",
@@ -733,12 +733,12 @@
         "ask": 3435.66,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3422.59,
-        "dayChange": 8.08999999999969,
-        "dayChangePct": 0.23637070172003335,
-        "dayOpen": 3419.68,
+        "prevClose": 3430.68,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3430.68,
         "dayHigh": 3430.68,
-        "dayLow": 3419.68
+        "dayLow": 3430.68
       },
       {
         "symbol": "XPTUSD",
@@ -747,12 +747,12 @@
         "ask": 1323.35,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1322.9,
-        "dayChange": -2.910000000000082,
-        "dayChangePct": -0.21997127522867047,
-        "dayOpen": 1319.64,
-        "dayHigh": 1324.86,
-        "dayLow": 1319.64
+        "prevClose": 1319.99,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1319.99,
+        "dayHigh": 1319.99,
+        "dayLow": 1319.99
       },
       {
         "symbol": "XPDUSD",
@@ -761,12 +761,12 @@
         "ask": 926.8976,
         "change": 0,
         "changePct": 0,
-        "prevClose": 920.4517,
-        "dayChange": 4.484800000000064,
-        "dayChangePct": 0.4872390370945117,
-        "dayOpen": 921.0391,
-        "dayHigh": 925.745,
-        "dayLow": 921.0391
+        "prevClose": 924.9365,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 924.9365,
+        "dayHigh": 924.9365,
+        "dayLow": 924.9365
       },
       {
         "symbol": "PLATIN",
@@ -775,12 +775,12 @@
         "ask": 42719.56,
         "change": 0,
         "changePct": 0,
-        "prevClose": 37631.69,
-        "dayChange": -93.11000000000058,
-        "dayChangePct": -0.24742444466352848,
-        "dayOpen": 37544.67,
-        "dayHigh": 37649.43,
-        "dayLow": 37518.53
+        "prevClose": 37538.58,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 37538.58,
+        "dayHigh": 37538.58,
+        "dayLow": 37538.58
       },
       {
         "symbol": "PALADYUM",
@@ -789,11 +789,11 @@
         "ask": 29754.34,
         "change": 0,
         "changePct": 0,
-        "prevClose": 19393.92,
-        "dayChange": 6.940000000002328,
-        "dayChangePct": 0.03578441078442279,
-        "dayOpen": 19407.8,
-        "dayHigh": 19520.48,
+        "prevClose": 19400.86,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 19400.86,
+        "dayHigh": 19400.86,
         "dayLow": 19400.86
       },
       {
@@ -803,11 +803,11 @@
         "ask": 467.0089,
         "change": 0,
         "changePct": 0,
-        "prevClose": 462.9067,
-        "dayChange": -1.1145999999999958,
-        "dayChangePct": -0.24078286185963516,
-        "dayOpen": 461.8467,
-        "dayHigh": 462.9978,
+        "prevClose": 461.7921,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 461.7921,
+        "dayHigh": 461.7921,
         "dayLow": 461.7921
       },
       {
@@ -817,11 +817,11 @@
         "ask": 1191.56,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1185.15,
-        "dayChange": -2.8500000000001364,
-        "dayChangePct": -0.24047588912796997,
-        "dayOpen": 1182.44,
-        "dayHigh": 1185.55,
+        "prevClose": 1182.3,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1182.3,
+        "dayHigh": 1182.3,
         "dayLow": 1182.3
       },
       {
@@ -831,11 +831,11 @@
         "ask": 1868.04,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1851.63,
-        "dayChange": -4.460000000000036,
-        "dayChangePct": -0.2408688560889614,
-        "dayOpen": 1847.39,
-        "dayHigh": 1851.99,
+        "prevClose": 1847.17,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1847.17,
+        "dayHigh": 1847.17,
         "dayLow": 1847.17
       },
       {
@@ -845,11 +845,11 @@
         "ask": 4670.09,
         "change": 0,
         "changePct": 0,
-        "prevClose": 4629.07,
-        "dayChange": -11.149999999999636,
-        "dayChangePct": -0.24086911625876553,
-        "dayOpen": 4618.47,
-        "dayHigh": 4629.98,
+        "prevClose": 4617.92,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 4617.92,
+        "dayHigh": 4617.92,
         "dayLow": 4617.92
       },
       {
@@ -859,11 +859,11 @@
         "ask": 9340.18,
         "change": 0,
         "changePct": 0,
-        "prevClose": 9258.13,
-        "dayChange": -22.289999999999054,
-        "dayChangePct": -0.24076136325585248,
-        "dayOpen": 9236.93,
-        "dayHigh": 9259.96,
+        "prevClose": 9235.84,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 9235.84,
+        "dayHigh": 9235.84,
         "dayLow": 9235.84
       },
       {
@@ -873,12 +873,12 @@
         "ask": 3658.28,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3655.17,
-        "dayChange": 2.7100000000000364,
-        "dayChangePct": 0.07414155839536975,
-        "dayOpen": 3647.42,
-        "dayHigh": 3658.28,
-        "dayLow": 3647.42
+        "prevClose": 3657.88,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3657.88,
+        "dayHigh": 3657.88,
+        "dayLow": 3657.88
       },
       {
         "symbol": "USDRUB",
@@ -901,12 +901,12 @@
         "ask": 1.07673,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.075283,
-        "dayChange": 0.000008000000000008,
-        "dayChangePct": 0.0007439901867701805,
-        "dayOpen": 1.075287,
-        "dayHigh": 1.07587,
-        "dayLow": 1.075134
+        "prevClose": 1.075291,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.075291,
+        "dayHigh": 1.075291,
+        "dayLow": 1.075291
       },
       {
         "symbol": "KXAGUSD",
@@ -915,11 +915,11 @@
         "ask": 42.297,
         "change": 0,
         "changePct": 0,
-        "prevClose": 42.38,
-        "dayChange": -0.10200000000000387,
-        "dayChangePct": -0.2406795658329492,
-        "dayOpen": 42.283,
-        "dayHigh": 42.4761,
+        "prevClose": 42.278,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 42.278,
+        "dayHigh": 42.278,
         "dayLow": 42.278
       },
       {
@@ -929,12 +929,12 @@
         "ask": 51.409,
         "change": 0,
         "changePct": 0,
-        "prevClose": 51.3585,
-        "dayChange": 0.00039999999999906777,
-        "dayChangePct": 0.0007788389458396716,
-        "dayOpen": 51.3587,
-        "dayHigh": 51.369,
-        "dayLow": 51.3338
+        "prevClose": 51.3589,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 51.3589,
+        "dayHigh": 51.3589,
+        "dayLow": 51.3589
       },
       {
         "symbol": "FARKEUR",
@@ -957,11 +957,11 @@
         "ask": 29.7766,
         "change": 0,
         "changePct": 0,
-        "prevClose": 20.2183,
-        "dayChange": -0.04870000000000019,
-        "dayChangePct": -0.240870894189918,
-        "dayOpen": 20.172,
-        "dayHigh": 20.2246,
+        "prevClose": 20.1696,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 20.1696,
+        "dayHigh": 20.1696,
         "dayLow": 20.1696
       },
       {
@@ -971,12 +971,12 @@
         "ask": 0.839675,
         "change": 0,
         "changePct": 0,
-        "prevClose": 0.835833,
-        "dayChange": -0.00016100000000007775,
-        "dayChangePct": -0.01926222104177243,
-        "dayOpen": 0.835671,
+        "prevClose": 0.835672,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 0.835672,
         "dayHigh": 0.835672,
-        "dayLow": 0.835507
+        "dayLow": 0.835672
       },
       {
         "symbol": "EURCHF",
@@ -985,12 +985,12 @@
         "ask": 0.934237,
         "change": 0,
         "changePct": 0,
-        "prevClose": 0.928604,
-        "dayChange": -0.00022100000000002673,
-        "dayChangePct": -0.023799165198515916,
-        "dayOpen": 0.928387,
-        "dayHigh": 0.928417,
-        "dayLow": 0.927663
+        "prevClose": 0.928383,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 0.928383,
+        "dayHigh": 0.928383,
+        "dayLow": 0.928383
       },
       {
         "symbol": "VADE FARK",
@@ -1013,11 +1013,11 @@
         "ask": 6071.31,
         "change": 0,
         "changePct": 0,
-        "prevClose": 6068.96,
-        "dayChange": -14.61999999999989,
-        "dayChangePct": -0.24089794627085845,
-        "dayOpen": 6055.06,
-        "dayHigh": 6070.78,
+        "prevClose": 6054.34,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 6054.34,
+        "dayHigh": 6054.34,
         "dayLow": 6054.34
       },
       {
@@ -1027,12 +1027,12 @@
         "ask": 51.3674,
         "change": 0,
         "changePct": 0,
-        "prevClose": 51.3629,
-        "dayChange": 0.00039999999999906777,
-        "dayChangePct": 0.000778772226644266,
-        "dayOpen": 51.3631,
-        "dayHigh": 51.3672,
-        "dayLow": 51.332
+        "prevClose": 51.3633,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 51.3633,
+        "dayHigh": 51.3633,
+        "dayLow": 51.3633
       },
       {
         "symbol": "AYAR22",
@@ -1041,12 +1041,12 @@
         "ask": 5724.31,
         "change": 0,
         "changePct": 0,
-        "prevClose": 5551.8,
-        "dayChange": -12.44000000000051,
-        "dayChangePct": -0.22407147231529428,
-        "dayOpen": 5541.12,
-        "dayHigh": 5541.12,
-        "dayLow": 5518.74
+        "prevClose": 5539.36,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 5539.36,
+        "dayHigh": 5539.36,
+        "dayLow": 5539.36
       },
       {
         "symbol": "KULCEALTIN",
@@ -1055,11 +1055,11 @@
         "ask": 6100.12,
         "change": 0,
         "changePct": 0,
-        "prevClose": 6038.68,
-        "dayChange": -14.539999999999964,
-        "dayChangePct": -0.24078109785582216,
-        "dayOpen": 6024.85,
-        "dayHigh": 6041.75,
+        "prevClose": 6024.14,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 6024.14,
+        "dayHigh": 6024.14,
         "dayLow": 6024.14
       },
       {
@@ -1069,12 +1069,12 @@
         "ask": 10005.24,
         "change": 0,
         "changePct": 0,
-        "prevClose": 9902.46,
-        "dayChange": -21.859999999998763,
-        "dayChangePct": -0.22075322697591068,
-        "dayOpen": 9883.58,
-        "dayHigh": 9883.58,
-        "dayLow": 9828.05
+        "prevClose": 9880.6,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 9880.6,
+        "dayHigh": 9880.6,
+        "dayLow": 9880.6
       },
       {
         "symbol": "CEYREK_ESKI",
@@ -1083,12 +1083,12 @@
         "ask": 9968.46,
         "change": 0,
         "changePct": 0,
-        "prevClose": 9902.46,
-        "dayChange": -21.859999999998763,
-        "dayChangePct": -0.22075322697591068,
-        "dayOpen": 9883.58,
-        "dayHigh": 9883.58,
-        "dayLow": 9828.05
+        "prevClose": 9880.6,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 9880.6,
+        "dayHigh": 9880.6,
+        "dayLow": 9880.6
       },
       {
         "symbol": "YARIM_YENI",
@@ -1097,12 +1097,12 @@
         "ask": 19984,
         "change": 0,
         "changePct": 0,
-        "prevClose": 19678.58,
-        "dayChange": -43.61000000000058,
-        "dayChangePct": -0.22161151871730878,
-        "dayOpen": 19640.92,
-        "dayHigh": 19640.92,
-        "dayLow": 19534.35
+        "prevClose": 19634.97,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 19634.97,
+        "dayHigh": 19634.97,
+        "dayLow": 19634.97
       },
       {
         "symbol": "YARIM_ESKI",
@@ -1111,12 +1111,12 @@
         "ask": 19958.97,
         "change": 0,
         "changePct": 0,
-        "prevClose": 19649.32,
-        "dayChange": -43.54000000000087,
-        "dayChangePct": -0.22158527623348223,
-        "dayOpen": 19611.71,
-        "dayHigh": 19611.71,
-        "dayLow": 19504.22
+        "prevClose": 19605.78,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 19605.78,
+        "dayHigh": 19605.78,
+        "dayLow": 19605.78
       },
       {
         "symbol": "TEK_YENI",
@@ -1125,12 +1125,12 @@
         "ask": 39807.83,
         "change": 0,
         "changePct": 0,
-        "prevClose": 39491.52,
-        "dayChange": -88.52999999999884,
-        "dayChangePct": -0.22417470889952792,
-        "dayOpen": 39415.42,
-        "dayHigh": 39415.42,
-        "dayLow": 39250.42
+        "prevClose": 39402.99,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 39402.99,
+        "dayHigh": 39402.99,
+        "dayLow": 39402.99
       },
       {
         "symbol": "TEK_ESKI",
@@ -1139,12 +1139,12 @@
         "ask": 39626.58,
         "change": 0,
         "changePct": 0,
-        "prevClose": 39373.55,
-        "dayChange": -88.27000000000407,
-        "dayChangePct": -0.2241860335174351,
-        "dayOpen": 39297.68,
-        "dayHigh": 39297.68,
-        "dayLow": 39130.14
+        "prevClose": 39285.28,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 39285.28,
+        "dayHigh": 39285.28,
+        "dayLow": 39285.28
       },
       {
         "symbol": "ATA_YENI",
@@ -1153,12 +1153,12 @@
         "ask": 40885.27,
         "change": 0,
         "changePct": 0,
-        "prevClose": 40721.32,
-        "dayChange": -91.69999999999709,
-        "dayChangePct": -0.22518916380902457,
-        "dayOpen": 40642.58,
-        "dayHigh": 40642.58,
-        "dayLow": 40494.06
+        "prevClose": 40629.62,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 40629.62,
+        "dayHigh": 40629.62,
+        "dayLow": 40629.62
       },
       {
         "symbol": "ATA_ESKI",
@@ -1167,12 +1167,12 @@
         "ask": 40702.34,
         "change": 0,
         "changePct": 0,
-        "prevClose": 40454.52,
-        "dayChange": -91.09999999999854,
-        "dayChangePct": -0.2251911529292612,
-        "dayOpen": 40376.29,
-        "dayHigh": 40376.29,
-        "dayLow": 40223.35
+        "prevClose": 40363.42,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 40363.42,
+        "dayHigh": 40363.42,
+        "dayLow": 40363.42
       },
       {
         "symbol": "ATA5_YENI",
@@ -1185,7 +1185,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 201925.24,
-        "dayHigh": 202201.46,
+        "dayHigh": 201925.24,
         "dayLow": 201925.24
       },
       {
@@ -1199,7 +1199,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 201318.78,
-        "dayHigh": 201594.21,
+        "dayHigh": 201318.78,
         "dayLow": 201318.78
       },
       {
@@ -1209,12 +1209,12 @@
         "ask": 99656.43,
         "change": 0,
         "changePct": 0,
-        "prevClose": 98257.47,
-        "dayChange": -219.64999999999418,
-        "dayChangePct": -0.22354534469490633,
-        "dayOpen": 98068.56,
-        "dayHigh": 98068.56,
-        "dayLow": 97671.43
+        "prevClose": 98037.82,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 98037.82,
+        "dayHigh": 98037.82,
+        "dayLow": 98037.82
       },
       {
         "symbol": "GREMESE_ESKI",
@@ -1223,12 +1223,12 @@
         "ask": 99045.37,
         "change": 0,
         "changePct": 0,
-        "prevClose": 98142.57,
-        "dayChange": -219.39000000001397,
-        "dayChangePct": -0.22354213874775639,
-        "dayOpen": 97953.88,
-        "dayHigh": 97953.88,
-        "dayLow": 97551.66
+        "prevClose": 97923.18,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 97923.18,
+        "dayHigh": 97923.18,
+        "dayLow": 97923.18
       },
       {
         "symbol": "AYAR14",
@@ -1237,12 +1237,12 @@
         "ask": 4471.63,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3328.16,
-        "dayChange": -7.029999999999745,
-        "dayChangePct": -0.21122782558530076,
-        "dayOpen": 3322.14,
-        "dayHigh": 3322.14,
-        "dayLow": 3308.04
+        "prevClose": 3321.13,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3321.13,
+        "dayHigh": 3321.13,
+        "dayLow": 3321.13
       },
       {
         "symbol": "ONS",
@@ -1251,12 +1251,12 @@
         "ask": 3658.23,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3655.12,
-        "dayChange": 2.7100000000000364,
-        "dayChangePct": 0.07414257261047617,
-        "dayOpen": 3647.38,
-        "dayHigh": 3658.48,
-        "dayLow": 3647.38
+        "prevClose": 3657.83,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3657.83,
+        "dayHigh": 3657.83,
+        "dayLow": 3657.83
       },
       {
         "symbol": "USDPURE",
@@ -1265,12 +1265,12 @@
         "ask": 119.9809,
         "change": 0,
         "changePct": 0,
-        "prevClose": 119.6549,
-        "dayChange": 0.0009000000000014552,
-        "dayChangePct": 0.0007521630957039413,
-        "dayOpen": 119.6553,
-        "dayHigh": 119.7458,
-        "dayLow": 119.6553
+        "prevClose": 119.6558,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 119.6558,
+        "dayHigh": 119.6558,
+        "dayLow": 119.6558
       },
       {
         "symbol": "USDKG",
@@ -1279,12 +1279,12 @@
         "ask": 119380.79,
         "change": 0,
         "changePct": 0,
-        "prevClose": 119057.89,
-        "dayChange": 0.9199999999982538,
-        "dayChangePct": 0.0007727333316576112,
-        "dayOpen": 119058.35,
-        "dayHigh": 119149.6,
-        "dayLow": 119058.35
+        "prevClose": 119058.81,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 119058.81,
+        "dayHigh": 119058.81,
+        "dayLow": 119058.81
       },
       {
         "symbol": "GUMUSTRY",
@@ -1293,12 +1293,12 @@
         "ask": 76.2736,
         "change": 0,
         "changePct": 0,
-        "prevClose": 69.0515,
-        "dayChange": -0.3118000000000052,
-        "dayChangePct": -0.45154703373569754,
-        "dayOpen": 68.7202,
-        "dayHigh": 69.168,
-        "dayLow": 68.7202
+        "prevClose": 68.7397,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 68.7397,
+        "dayHigh": 68.7397,
+        "dayLow": 68.7397
       },
       {
         "symbol": "GUMUSUSD",
@@ -1307,11 +1307,11 @@
         "ask": 1471.34,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1330.51,
-        "dayChange": -3.2100000000000364,
-        "dayChangePct": -0.24126086989199905,
-        "dayOpen": 1327.46,
-        "dayHigh": 1333.75,
+        "prevClose": 1327.3,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1327.3,
+        "dayHigh": 1327.3,
         "dayLow": 1327.3
       },
       {
@@ -1321,12 +1321,12 @@
         "ask": 111373.74,
         "change": 0,
         "changePct": 0,
-        "prevClose": 110923.19,
-        "dayChange": 0.8600000000005821,
-        "dayChangePct": 0.0007753112762088631,
-        "dayOpen": 110923.62,
-        "dayHigh": 110958.85,
-        "dayLow": 110882.94
+        "prevClose": 110924.05,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 110924.05,
+        "dayHigh": 110924.05,
+        "dayLow": 110924.05
       },
       {
         "symbol": "OMRUSD",
@@ -1339,8 +1339,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 2.588435,
-        "dayHigh": 2.589095,
-        "dayLow": 2.58548
+        "dayHigh": 2.588435,
+        "dayLow": 2.588435
       },
       {
         "symbol": "AEDUSD",
@@ -1349,12 +1349,12 @@
         "ask": 3.892923,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.885105,
-        "dayChange": 0.00004000000000026205,
-        "dayChangePct": 0.0010295732033049829,
-        "dayOpen": 3.885132,
+        "prevClose": 3.885145,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.885145,
         "dayHigh": 3.885145,
-        "dayLow": 3.885111
+        "dayLow": 3.885145
       },
       {
         "symbol": "KWDUSD",
@@ -1363,12 +1363,12 @@
         "ask": 3.288811,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.077462,
-        "dayChange": -0.000024000000000246047,
-        "dayChangePct": -0.0007798634069322723,
-        "dayOpen": 3.07745,
-        "dayHigh": 3.082652,
-        "dayLow": 3.075394
+        "prevClose": 3.077438,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.077438,
+        "dayHigh": 3.077438,
+        "dayLow": 3.077438
       },
       {
         "symbol": "JODTRY",
@@ -1377,12 +1377,12 @@
         "ask": 73.5164,
         "change": 0,
         "changePct": 0,
-        "prevClose": 69.8465,
-        "dayChange": 0.0005999999999914962,
-        "dayChangePct": 0.0008590265797019124,
-        "dayOpen": 69.8468,
-        "dayHigh": 69.8607,
-        "dayLow": 69.8129
+        "prevClose": 69.8471,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 69.8471,
+        "dayHigh": 69.8471,
+        "dayLow": 69.8471
       },
       {
         "symbol": "USDILS",
@@ -1391,12 +1391,12 @@
         "ask": 3.392371,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.381415,
-        "dayChange": 0.004178000000000015,
-        "dayChangePct": 0.12355774135975664,
-        "dayOpen": 3.386094,
-        "dayHigh": 3.386094,
-        "dayLow": 3.378329
+        "prevClose": 3.385593,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.385593,
+        "dayHigh": 3.385593,
+        "dayLow": 3.385593
       },
       {
         "symbol": "USDMAD",
@@ -1405,12 +1405,12 @@
         "ask": 8.813737,
         "change": 0,
         "changePct": 0,
-        "prevClose": 8.795085,
-        "dayChange": 0.0010419999999999874,
-        "dayChangePct": 0.011847526203555593,
-        "dayOpen": 8.796181,
-        "dayHigh": 8.797355,
-        "dayLow": 8.793847
+        "prevClose": 8.796127,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 8.796127,
+        "dayHigh": 8.796127,
+        "dayLow": 8.796127
       },
       {
         "symbol": "OMRTRY",
@@ -1419,12 +1419,12 @@
         "ask": 117.2705,
         "change": 0,
         "changePct": 0,
-        "prevClose": 117.0353,
-        "dayChange": 0.0008999999999872443,
-        "dayChangePct": 0.0007689987550655608,
-        "dayOpen": 117.0357,
-        "dayHigh": 117.0787,
-        "dayLow": 116.8353
+        "prevClose": 117.0362,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 117.0362,
+        "dayHigh": 117.0362,
+        "dayLow": 117.0362
       },
       {
         "symbol": "USDQAR",
@@ -1433,11 +1433,11 @@
         "ask": 3.916872,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.655217,
-        "dayChange": -0.000036000000000147026,
-        "dayChangePct": -0.000984893646537183,
-        "dayOpen": 3.655205,
-        "dayHigh": 3.6595,
+        "prevClose": 3.655181,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.655181,
+        "dayHigh": 3.655181,
         "dayLow": 3.655181
       },
       {
@@ -1465,8 +1465,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 158.0548,
-        "dayHigh": 158.3535,
-        "dayLow": 157.8726
+        "dayHigh": 158.0548,
+        "dayLow": 158.0548
       },
       {
         "symbol": "ILSTRY",
@@ -1475,12 +1475,12 @@
         "ask": 15.5075,
         "change": 0,
         "changePct": 0,
-        "prevClose": 15.4955,
-        "dayChange": -0.019000000000000128,
-        "dayChangePct": -0.12261624342551146,
-        "dayOpen": 15.4742,
-        "dayHigh": 15.5115,
-        "dayLow": 15.4742
+        "prevClose": 15.4765,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 15.4765,
+        "dayHigh": 15.4765,
+        "dayLow": 15.4765
       },
       {
         "symbol": "MADTRY",
@@ -1489,12 +1489,12 @@
         "ask": 5.197715,
         "change": 0,
         "changePct": 0,
-        "prevClose": 5.187904,
-        "dayChange": -0.0005739999999994083,
-        "dayChangePct": -0.011064198566500235,
-        "dayOpen": 5.187278,
+        "prevClose": 5.18733,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 5.18733,
         "dayHigh": 5.18733,
-        "dayLow": 5.185686
+        "dayLow": 5.18733
       },
       {
         "symbol": "DS_XUSD",
@@ -1503,12 +1503,12 @@
         "ask": 51.3551,
         "change": 0,
         "changePct": 0,
-        "prevClose": 51.3046,
-        "dayChange": 0.00039999999999906777,
-        "dayChangePct": 0.0007796571847340546,
-        "dayOpen": 51.3048,
-        "dayHigh": 51.3105,
-        "dayLow": 51.2754
+        "prevClose": 51.305,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 51.305,
+        "dayHigh": 51.305,
+        "dayLow": 51.305
       },
       {
         "symbol": "DS_USDSAR",
@@ -1517,12 +1517,12 @@
         "ask": 3.793721,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.713678,
-        "dayChange": 0.0000700000000000145,
-        "dayChangePct": 0.0018849237871461796,
-        "dayOpen": 3.713733,
-        "dayHigh": 3.715,
-        "dayLow": 3.713733
+        "prevClose": 3.713748,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.713748,
+        "dayHigh": 3.713748,
+        "dayLow": 3.713748
       },
       {
         "symbol": "DS_USDRUB",
@@ -1531,12 +1531,12 @@
         "ask": 73.9573,
         "change": 0,
         "changePct": 0,
-        "prevClose": 74.4758,
-        "dayChange": -0.5262000000000029,
-        "dayChangePct": -0.7065382312106789,
-        "dayOpen": 73.9493,
+        "prevClose": 73.9496,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 73.9496,
         "dayHigh": 73.9496,
-        "dayLow": 73.3735
+        "dayLow": 73.9496
       },
       {
         "symbol": "DS_USDDKK",
@@ -1545,12 +1545,12 @@
         "ask": 33.015924,
         "change": 0,
         "changePct": 0,
-        "prevClose": 7.132829,
-        "dayChange": 0.011724000000000068,
-        "dayChangePct": 0.1643667610705383,
-        "dayOpen": 7.142091,
-        "dayHigh": 7.147052,
-        "dayLow": 7.142091
+        "prevClose": 7.144553,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 7.144553,
+        "dayHigh": 7.144553,
+        "dayLow": 7.144553
       },
       {
         "symbol": "DS_USDJPY",
@@ -1559,12 +1559,12 @@
         "ask": 163.6975,
         "change": 0,
         "changePct": 0,
-        "prevClose": 161.4815,
-        "dayChange": 0.1536999999999864,
-        "dayChangePct": 0.09518118174526889,
-        "dayOpen": 161.5583,
+        "prevClose": 161.6352,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 161.6352,
         "dayHigh": 161.6352,
-        "dayLow": 161.5583
+        "dayLow": 161.6352
       },
       {
         "symbol": "DS_USDNOK",
@@ -1573,12 +1573,12 @@
         "ask": 13.849987,
         "change": 0,
         "changePct": 0,
-        "prevClose": 9.916959,
-        "dayChange": 0.015200000000000102,
-        "dayChangePct": 0.15327279259700582,
-        "dayOpen": 9.926047,
-        "dayHigh": 9.950099,
-        "dayLow": 9.926047
+        "prevClose": 9.932159,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 9.932159,
+        "dayHigh": 9.932159,
+        "dayLow": 9.932159
       },
       {
         "symbol": "DS_USDSEK",
@@ -1587,12 +1587,12 @@
         "ask": 14.4716,
         "change": 0,
         "changePct": 0,
-        "prevClose": 10.4948,
-        "dayChange": 0.020799999999999486,
-        "dayChangePct": 0.1981933910126871,
-        "dayOpen": 10.5125,
-        "dayHigh": 10.5178,
-        "dayLow": 10.5125
+        "prevClose": 10.5156,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 10.5156,
+        "dayHigh": 10.5156,
+        "dayLow": 10.5156
       },
       {
         "symbol": "DS_USDCHF",
@@ -1601,12 +1601,12 @@
         "ask": 0.873788,
         "change": 0,
         "changePct": 0,
-        "prevClose": 0.865983,
-        "dayChange": 0.0011980000000000324,
-        "dayChangePct": 0.1383398981273342,
-        "dayOpen": 0.866882,
+        "prevClose": 0.867181,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 0.867181,
         "dayHigh": 0.867181,
-        "dayLow": 0.866216
+        "dayLow": 0.867181
       },
       {
         "symbol": "DS_GBPUSD",
@@ -1615,11 +1615,11 @@
         "ask": 1.279437,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.276978,
-        "dayChange": -0.0018209999999998505,
-        "dayChangePct": -0.142602300117923,
-        "dayOpen": 1.275603,
-        "dayHigh": 1.275603,
+        "prevClose": 1.275157,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.275157,
+        "dayHigh": 1.275157,
         "dayLow": 1.275157
       },
       {
@@ -1629,12 +1629,12 @@
         "ask": 0.646861,
         "change": 0,
         "changePct": 0,
-        "prevClose": 0.636558,
-        "dayChange": -0.0010279999999999179,
-        "dayChangePct": -0.16149353240394715,
-        "dayOpen": 0.635777,
-        "dayHigh": 0.635777,
-        "dayLow": 0.63541
+        "prevClose": 0.63553,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 0.63553,
+        "dayHigh": 0.63553,
+        "dayLow": 0.63553
       },
       {
         "symbol": "DS_USDCAD",
@@ -1643,12 +1643,12 @@
         "ask": 1.453437,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.444433,
-        "dayChange": 0.0008029999999998871,
-        "dayChangePct": 0.0555927481579199,
-        "dayOpen": 1.445127,
-        "dayHigh": 1.445793,
-        "dayLow": 1.445031
+        "prevClose": 1.445236,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.445236,
+        "dayHigh": 1.445236,
+        "dayLow": 1.445236
       },
       {
         "symbol": "DS_GBPTRY",
@@ -1657,12 +1657,12 @@
         "ask": 65.7056,
         "change": 0,
         "changePct": 0,
-        "prevClose": 65.5089,
-        "dayChange": -0.0929000000000002,
-        "dayChangePct": -0.1418127918496574,
-        "dayOpen": 65.4387,
-        "dayHigh": 65.4387,
-        "dayLow": 65.3925
+        "prevClose": 65.416,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 65.416,
+        "dayHigh": 65.416,
+        "dayLow": 65.416
       },
       {
         "symbol": "DS_AUDTRY",
@@ -1671,12 +1671,12 @@
         "ask": 33.2197,
         "change": 0,
         "changePct": 0,
-        "prevClose": 32.6586,
-        "dayChange": -0.05239999999999867,
-        "dayChangePct": -0.16044778404462737,
-        "dayOpen": 32.6187,
-        "dayHigh": 32.6187,
-        "dayLow": 32.5812
+        "prevClose": 32.6062,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 32.6062,
+        "dayHigh": 32.6062,
+        "dayLow": 32.6062
       },
       {
         "symbol": "DS_SARTRY",
@@ -1685,12 +1685,12 @@
         "ask": 13.8288,
         "change": 0,
         "changePct": 0,
-        "prevClose": 13.5239,
-        "dayChange": -0.00019999999999953388,
-        "dayChangePct": -0.0014788633456291004,
+        "prevClose": 13.5237,
+        "dayChange": 0,
+        "dayChangePct": 0,
         "dayOpen": 13.5237,
         "dayHigh": 13.5237,
-        "dayLow": 13.5114
+        "dayLow": 13.5237
       },
       {
         "symbol": "DS_JPYTRY",
@@ -1699,12 +1699,12 @@
         "ask": 0.317751,
         "change": 0,
         "changePct": 0,
-        "prevClose": 0.31373,
-        "dayChange": -0.00029600000000001847,
-        "dayChangePct": -0.09434864373825215,
-        "dayOpen": 0.313582,
-        "dayHigh": 0.313584,
-        "dayLow": 0.31339
+        "prevClose": 0.313434,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 0.313434,
+        "dayHigh": 0.313434,
+        "dayLow": 0.313434
       },
       {
         "symbol": "DS_NOKTRY",
@@ -1713,12 +1713,12 @@
         "ask": 4.442568,
         "change": 0,
         "changePct": 0,
-        "prevClose": 4.439182,
-        "dayChange": -0.0067589999999997374,
-        "dayChangePct": -0.15225778082538038,
-        "dayOpen": 4.435135,
-        "dayHigh": 4.435135,
-        "dayLow": 4.421878
+        "prevClose": 4.432423,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 4.432423,
+        "dayHigh": 4.432423,
+        "dayLow": 4.432423
       },
       {
         "symbol": "DS_SEKTRY",
@@ -1727,12 +1727,12 @@
         "ask": 4.726922,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.810126,
-        "dayChange": -0.007490999999999914,
-        "dayChangePct": -0.1966076712423661,
-        "dayOpen": 3.803728,
-        "dayHigh": 3.803728,
-        "dayLow": 3.80133
+        "prevClose": 3.802635,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.802635,
+        "dayHigh": 3.802635,
+        "dayLow": 3.802635
       },
       {
         "symbol": "DS_CADTRY",
@@ -1741,12 +1741,12 @@
         "ask": 35.6849,
         "change": 0,
         "changePct": 0,
-        "prevClose": 35.3181,
-        "dayChange": -0.019300000000001205,
-        "dayChangePct": -0.05464620123959445,
-        "dayOpen": 35.3013,
-        "dayHigh": 35.3076,
-        "dayLow": 35.2649
+        "prevClose": 35.2988,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 35.2988,
+        "dayHigh": 35.2988,
+        "dayLow": 35.2988
       },
       {
         "symbol": "DS_DKKTRY",
@@ -1755,12 +1755,12 @@
         "ask": 7.187606,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.556053,
-        "dayChange": -0.002541999999999822,
-        "dayChangePct": -0.16336204486606962,
-        "dayOpen": 1.554041,
-        "dayHigh": 1.554041,
-        "dayLow": 1.55214
+        "prevClose": 1.553511,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.553511,
+        "dayHigh": 1.553511,
+        "dayLow": 1.553511
       },
       {
         "symbol": "DS_CHFTRY",
@@ -1769,11 +1769,11 @@
         "ask": 59.2208,
         "change": 0,
         "changePct": 0,
-        "prevClose": 58.7956,
-        "dayChange": -0.08080000000000354,
-        "dayChangePct": -0.13742524950847262,
-        "dayOpen": 58.7348,
-        "dayHigh": 58.7464,
+        "prevClose": 58.7148,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 58.7148,
+        "dayHigh": 58.7148,
         "dayLow": 58.7148
       },
       {
@@ -1783,11 +1783,11 @@
         "ask": 6111.7,
         "change": 0,
         "changePct": 0,
-        "prevClose": 6062.5,
-        "dayChange": -14.590000000000146,
-        "dayChangePct": -0.24065979381443536,
-        "dayOpen": 6048.62,
-        "dayHigh": 6061.03,
+        "prevClose": 6047.91,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 6047.91,
+        "dayHigh": 6047.91,
         "dayLow": 6047.91
       },
       {
@@ -1797,12 +1797,12 @@
         "ask": 1.068352,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.068491,
-        "dayChange": -0.0017290000000000916,
-        "dayChangePct": -0.1618169923752368,
-        "dayOpen": 1.067135,
-        "dayHigh": 1.067135,
-        "dayLow": 1.06639
+        "prevClose": 1.066762,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.066762,
+        "dayHigh": 1.066762,
+        "dayLow": 1.066762
       },
       {
         "symbol": "DS_EURCHF",
@@ -1811,12 +1811,12 @@
         "ask": 0.932124,
         "change": 0,
         "changePct": 0,
-        "prevClose": 0.926676,
-        "dayChange": -0.000220000000000109,
-        "dayChangePct": -0.02374076807860665,
-        "dayOpen": 0.92646,
-        "dayHigh": 0.92646,
-        "dayLow": 0.92517
+        "prevClose": 0.926456,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 0.926456,
+        "dayHigh": 0.926456,
+        "dayLow": 0.926456
       },
       {
         "symbol": "DS_XPTUSD",
@@ -1825,12 +1825,12 @@
         "ask": 1316.63,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1317.51,
-        "dayChange": -2.900000000000091,
-        "dayChangePct": -0.22011218131172372,
-        "dayOpen": 1314.26,
-        "dayHigh": 1318.04,
-        "dayLow": 1314.26
+        "prevClose": 1314.61,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1314.61,
+        "dayHigh": 1314.61,
+        "dayLow": 1314.61
       },
       {
         "symbol": "DS_USDTRY",
@@ -1839,12 +1839,12 @@
         "ask": 51.3551,
         "change": 0,
         "changePct": 0,
-        "prevClose": 51.3046,
-        "dayChange": 0.00039999999999906777,
-        "dayChangePct": 0.0007796571847340546,
-        "dayOpen": 51.3048,
-        "dayHigh": 51.3105,
-        "dayLow": 51.2754
+        "prevClose": 51.305,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 51.305,
+        "dayHigh": 51.305,
+        "dayLow": 51.305
       },
       {
         "symbol": "DS_ALTIN",
@@ -1853,11 +1853,11 @@
         "ask": 6093.43,
         "change": 0,
         "changePct": 0,
-        "prevClose": 6092.97,
-        "dayChange": -14.670000000000073,
-        "dayChangePct": -0.24076928000630352,
-        "dayOpen": 6079.02,
-        "dayHigh": 6091.49,
+        "prevClose": 6078.3,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 6078.3,
+        "dayHigh": 6078.3,
         "dayLow": 6078.3
       },
       {
@@ -1867,11 +1867,11 @@
         "ask": 6092.57,
         "change": 0,
         "changePct": 0,
-        "prevClose": 6096.29,
-        "dayChange": -14.680000000000291,
-        "dayChangePct": -0.2408021928090739,
-        "dayOpen": 6082.33,
-        "dayHigh": 6094.81,
+        "prevClose": 6081.61,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 6081.61,
+        "dayHigh": 6081.61,
         "dayLow": 6081.61
       },
       {
@@ -1881,11 +1881,11 @@
         "ask": 87.0093,
         "change": 0,
         "changePct": 0,
-        "prevClose": 78.4496,
-        "dayChange": -0.015100000000003888,
-        "dayChangePct": -0.01924802675858626,
-        "dayOpen": 78.6384,
-        "dayHigh": 78.6994,
+        "prevClose": 78.4345,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 78.4345,
+        "dayHigh": 78.4345,
         "dayLow": 78.4345
       },
       {
@@ -1895,12 +1895,12 @@
         "ask": 43.3617,
         "change": 0,
         "changePct": 0,
-        "prevClose": 43.3012,
-        "dayChange": 0.040399999999998215,
-        "dayChangePct": 0.0932999547356614,
-        "dayOpen": 43.1057,
+        "prevClose": 43.3416,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 43.3416,
         "dayHigh": 43.3416,
-        "dayLow": 43.1057
+        "dayLow": 43.3416
       },
       {
         "symbol": "DS_EURTRY",
@@ -1909,12 +1909,12 @@
         "ask": 54.8661,
         "change": 0,
         "changePct": 0,
-        "prevClose": 54.8169,
-        "dayChange": -0.08829999999999671,
-        "dayChangePct": -0.16108171020250456,
-        "dayOpen": 54.7475,
-        "dayHigh": 54.7475,
-        "dayLow": 54.682
+        "prevClose": 54.7286,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 54.7286,
+        "dayHigh": 54.7286,
+        "dayLow": 54.7286
       },
       {
         "symbol": "DS_BANKAUSD",
@@ -1923,12 +1923,12 @@
         "ask": 51.348,
         "change": 0,
         "changePct": 0,
-        "prevClose": 51.3408,
-        "dayChange": 0.00039999999999906777,
-        "dayChangePct": 0.0007791074544983088,
-        "dayOpen": 51.341,
-        "dayHigh": 51.3467,
-        "dayLow": 51.3116
+        "prevClose": 51.3412,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 51.3412,
+        "dayHigh": 51.3412,
+        "dayLow": 51.3412
       },
       {
         "symbol": "DS_XPDUSD",
@@ -1937,12 +1937,12 @@
         "ask": 928.6082,
         "change": 0,
         "changePct": 0,
-        "prevClose": 922.0544,
-        "dayChange": 4.492500000000064,
-        "dayChangePct": 0.48722721783010453,
-        "dayOpen": 922.6427,
+        "prevClose": 926.5469,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 926.5469,
         "dayHigh": 926.5469,
-        "dayLow": 922.6427
+        "dayLow": 926.5469
       },
       {
         "symbol": "DS_PLATIN",
@@ -1951,12 +1951,12 @@
         "ask": 42490.59,
         "change": 0,
         "changePct": 0,
-        "prevClose": 37459.65,
-        "dayChange": -92.69000000000233,
-        "dayChangePct": -0.24743957831961141,
-        "dayOpen": 37373.03,
-        "dayHigh": 37433.05,
-        "dayLow": 37302.89
+        "prevClose": 37366.96,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 37366.96,
+        "dayHigh": 37366.96,
+        "dayLow": 37366.96
       },
       {
         "symbol": "DS_PALADYUM",
@@ -1965,11 +1965,11 @@
         "ask": 29810.05,
         "change": 0,
         "changePct": 0,
-        "prevClose": 19430.81,
-        "dayChange": 6.94999999999709,
-        "dayChangePct": 0.03576793762070181,
-        "dayOpen": 19444.71,
-        "dayHigh": 19494.98,
+        "prevClose": 19437.76,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 19437.76,
+        "dayHigh": 19437.76,
         "dayLow": 19437.76
       },
       {
@@ -1979,12 +1979,12 @@
         "ask": 3442.95,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3429.25,
-        "dayChange": 8.110000000000127,
-        "dayChangePct": 0.23649486039221773,
-        "dayOpen": 3426.34,
+        "prevClose": 3437.36,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3437.36,
         "dayHigh": 3437.36,
-        "dayLow": 3426.34
+        "dayLow": 3437.36
       },
       {
         "symbol": "DS_EURGBP",
@@ -1993,12 +1993,12 @@
         "ask": 0.837807,
         "change": 0,
         "changePct": 0,
-        "prevClose": 0.833876,
-        "dayChange": -0.00016099999999996673,
-        "dayChangePct": -0.01930742700353131,
+        "prevClose": 0.833715,
+        "dayChange": 0,
+        "dayChangePct": 0,
         "dayOpen": 0.833715,
         "dayHigh": 0.833715,
-        "dayLow": 0.833297
+        "dayLow": 0.833715
       },
       {
         "symbol": "DS_GBPPURE",
@@ -2007,12 +2007,12 @@
         "ask": 94023.17,
         "change": 0,
         "changePct": 0,
-        "prevClose": 93540.94,
-        "dayChange": 0.7299999999959255,
-        "dayChangePct": 0.0007804069533574555,
-        "dayOpen": 93541.31,
-        "dayHigh": 93551.8,
-        "dayLow": 93487.81
+        "prevClose": 93541.67,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 93541.67,
+        "dayHigh": 93541.67,
+        "dayLow": 93541.67
       },
       {
         "symbol": "DS_EURPURE",
@@ -2021,12 +2021,12 @@
         "ask": 112139.66,
         "change": 0,
         "changePct": 0,
-        "prevClose": 111687.39,
-        "dayChange": 0.8600000000005821,
-        "dayChangePct": 0.0007700063543436569,
-        "dayOpen": 111687.82,
-        "dayHigh": 111700.35,
-        "dayLow": 111623.94
+        "prevClose": 111688.25,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 111688.25,
+        "dayHigh": 111688.25,
+        "dayLow": 111688.25
       },
       {
         "symbol": "DS_PAREUR",
@@ -2035,12 +2035,12 @@
         "ask": 111597.97,
         "change": 0,
         "changePct": 0,
-        "prevClose": 111246.01,
-        "dayChange": 0.8700000000098953,
-        "dayChangePct": 0.0007820505202927237,
-        "dayOpen": 111246.44,
-        "dayHigh": 111258.93,
-        "dayLow": 111182.82
+        "prevClose": 111246.88,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 111246.88,
+        "dayHigh": 111246.88,
+        "dayLow": 111246.88
       },
       {
         "symbol": "DS_HAUGTRY",
@@ -2049,11 +2049,11 @@
         "ask": 76.0558,
         "change": 0,
         "changePct": 0,
-        "prevClose": 68.78,
-        "dayChange": -0.16559999999999775,
-        "dayChangePct": -0.24076766501889757,
-        "dayOpen": 68.6225,
-        "dayHigh": 68.7633,
+        "prevClose": 68.6144,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 68.6144,
+        "dayHigh": 68.6144,
         "dayLow": 68.6144
       },
       {
@@ -2063,12 +2063,12 @@
         "ask": 93551.7,
         "change": 0,
         "changePct": 0,
-        "prevClose": 93079.51,
-        "dayChange": 0.7200000000011642,
-        "dayChangePct": 0.0007735322199280639,
-        "dayOpen": 93079.87,
-        "dayHigh": 93090.32,
-        "dayLow": 93026.63
+        "prevClose": 93080.23,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 93080.23,
+        "dayHigh": 93080.23,
+        "dayLow": 93080.23
       },
       {
         "symbol": "DS_USDPURE",
@@ -2077,12 +2077,12 @@
         "ask": 120445.56,
         "change": 0,
         "changePct": 0,
-        "prevClose": 120244,
-        "dayChange": 0.9299999999930151,
-        "dayChangePct": 0.0007734273643533274,
-        "dayOpen": 120244.47,
-        "dayHigh": 120257.96,
-        "dayLow": 120175.69
+        "prevClose": 120244.93,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 120244.93,
+        "dayHigh": 120244.93,
+        "dayLow": 120244.93
       },
       {
         "symbol": "DS_14AYAR",
@@ -2091,12 +2091,12 @@
         "ask": 4482.95,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3371.45,
-        "dayChange": -7.119999999999891,
-        "dayChangePct": -0.2111850983997951,
-        "dayOpen": 3365.34,
-        "dayHigh": 3365.34,
-        "dayLow": 3348.55
+        "prevClose": 3364.33,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3364.33,
+        "dayHigh": 3364.33,
+        "dayLow": 3364.33
       },
       {
         "symbol": "DS_22AYAR",
@@ -2105,12 +2105,12 @@
         "ask": 5801.96,
         "change": 0,
         "changePct": 0,
-        "prevClose": 5573.42,
-        "dayChange": -12.489999999999782,
-        "dayChangePct": -0.2240993860143284,
-        "dayOpen": 5562.69,
-        "dayHigh": 5562.69,
-        "dayLow": 5536.19
+        "prevClose": 5560.93,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 5560.93,
+        "dayHigh": 5560.93,
+        "dayLow": 5560.93
       },
       {
         "symbol": "DS_GUMUSUSD",
@@ -2119,12 +2119,12 @@
         "ask": 1503.69,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1357.22,
-        "dayChange": 0.009999999999990905,
-        "dayChangePct": 0.000736800223986598,
+        "prevClose": 1357.23,
+        "dayChange": 0,
+        "dayChangePct": 0,
         "dayOpen": 1357.23,
-        "dayHigh": 1357.38,
-        "dayLow": 1356.45
+        "dayHigh": 1357.23,
+        "dayLow": 1357.23
       },
       {
         "symbol": "DS_PARUSD",
@@ -2133,12 +2133,12 @@
         "ask": 119843.68,
         "change": 0,
         "changePct": 0,
-        "prevClose": 119642.13,
-        "dayChange": 0.9299999999930151,
-        "dayChangePct": 0.0007773181570680956,
-        "dayOpen": 119642.59,
-        "dayHigh": 119656.02,
-        "dayLow": 119574.16
+        "prevClose": 119643.06,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 119643.06,
+        "dayHigh": 119643.06,
+        "dayLow": 119643.06
       },
       {
         "symbol": "DS_CEYREK_ESKI",
@@ -2147,12 +2147,12 @@
         "ask": 9861.85,
         "change": 0,
         "changePct": 0,
-        "prevClose": 9817.63,
-        "dayChange": -21.670000000000073,
-        "dayChangePct": -0.2207253685461774,
-        "dayOpen": 9798.91,
-        "dayHigh": 9798.91,
-        "dayLow": 9737.47
+        "prevClose": 9795.96,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 9795.96,
+        "dayHigh": 9795.96,
+        "dayLow": 9795.96
       },
       {
         "symbol": "DS_CEYREK_YENI",
@@ -2161,12 +2161,12 @@
         "ask": 10027.6,
         "change": 0,
         "changePct": 0,
-        "prevClose": 9835.64,
-        "dayChange": -21.709999999999127,
-        "dayChangePct": -0.2207278834930836,
-        "dayOpen": 9816.89,
-        "dayHigh": 9816.89,
-        "dayLow": 9755.34
+        "prevClose": 9813.93,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 9813.93,
+        "dayHigh": 9813.93,
+        "dayLow": 9813.93
       },
       {
         "symbol": "DS_YARIM_ESKI",
@@ -2175,12 +2175,12 @@
         "ask": 19691.69,
         "change": 0,
         "changePct": 0,
-        "prevClose": 19633.56,
-        "dayChange": -43.5,
-        "dayChangePct": -0.22155941153820294,
-        "dayOpen": 19595.99,
-        "dayHigh": 19595.99,
-        "dayLow": 19474.94
+        "prevClose": 19590.06,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 19590.06,
+        "dayHigh": 19590.06,
+        "dayLow": 19590.06
       },
       {
         "symbol": "DS_YARIM_YENI",
@@ -2189,12 +2189,12 @@
         "ask": 20047.61,
         "change": 0,
         "changePct": 0,
-        "prevClose": 19651.87,
-        "dayChange": -43.539999999997235,
-        "dayChangePct": -0.22155652362852613,
-        "dayOpen": 19614.26,
-        "dayHigh": 19614.26,
-        "dayLow": 19493.11
+        "prevClose": 19608.33,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 19608.33,
+        "dayHigh": 19608.33,
+        "dayLow": 19608.33
       },
       {
         "symbol": "DS_TEK_ESKI",
@@ -2203,12 +2203,12 @@
         "ask": 39432.18,
         "change": 0,
         "changePct": 0,
-        "prevClose": 39280.13,
-        "dayChange": -88.05999999999767,
-        "dayChangePct": -0.2241845940937509,
-        "dayOpen": 39204.44,
-        "dayHigh": 39204.44,
-        "dayLow": 39010.63
+        "prevClose": 39192.07,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 39192.07,
+        "dayHigh": 39192.07,
+        "dayLow": 39192.07
       },
       {
         "symbol": "DS_TEK_YENI",
@@ -2217,12 +2217,12 @@
         "ask": 39861.24,
         "change": 0,
         "changePct": 0,
-        "prevClose": 39280.13,
-        "dayChange": -88.05999999999767,
-        "dayChangePct": -0.2241845940937509,
-        "dayOpen": 39204.44,
-        "dayHigh": 39204.44,
-        "dayLow": 39010.63
+        "prevClose": 39192.07,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 39192.07,
+        "dayHigh": 39192.07,
+        "dayLow": 39192.07
       },
       {
         "symbol": "DS_ATA_ESKI",
@@ -2231,12 +2231,12 @@
         "ask": 40880.96,
         "change": 0,
         "changePct": 0,
-        "prevClose": 40759.68,
-        "dayChange": -91.79000000000087,
-        "dayChangePct": -0.2251980388462345,
-        "dayOpen": 40680.86,
-        "dayHigh": 40680.86,
-        "dayLow": 40501.67
+        "prevClose": 40667.89,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 40667.89,
+        "dayHigh": 40667.89,
+        "dayLow": 40667.89
       },
       {
         "symbol": "DS_ATA_YENI",
@@ -2245,12 +2245,12 @@
         "ask": 40960.59,
         "change": 0,
         "changePct": 0,
-        "prevClose": 40882.23,
-        "dayChange": -92.06000000000495,
-        "dayChangePct": -0.22518341098321923,
-        "dayOpen": 40803.18,
-        "dayHigh": 40803.18,
-        "dayLow": 40623.45
+        "prevClose": 40790.17,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 40790.17,
+        "dayHigh": 40790.17,
+        "dayLow": 40790.17
       },
       {
         "symbol": "DS_GREMESE_ESKI",
@@ -2259,12 +2259,12 @@
         "ask": 98719.42,
         "change": 0,
         "changePct": 0,
-        "prevClose": 98032.52,
-        "dayChange": -219.15000000000873,
-        "dayChangePct": -0.22354826745248282,
-        "dayOpen": 97844.04,
-        "dayHigh": 97844.04,
-        "dayLow": 97374.52
+        "prevClose": 97813.37,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 97813.37,
+        "dayHigh": 97813.37,
+        "dayLow": 97813.37
       },
       {
         "symbol": "DS_GREMESE_YENI",
@@ -2273,12 +2273,12 @@
         "ask": 99332.27,
         "change": 0,
         "changePct": 0,
-        "prevClose": 98032.52,
-        "dayChange": -219.15000000000873,
-        "dayChangePct": -0.22354826745248282,
-        "dayOpen": 97844.04,
-        "dayHigh": 97844.04,
-        "dayLow": 97374.52
+        "prevClose": 97813.37,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 97813.37,
+        "dayHigh": 97813.37,
+        "dayLow": 97813.37
       },
       {
         "symbol": "DS_ATA5_ESKI",
@@ -2291,8 +2291,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 201503.94,
-        "dayHigh": 201628.42,
-        "dayLow": 201443.48
+        "dayHigh": 201503.94,
+        "dayLow": 201503.94
       },
       {
         "symbol": "DS_ATA5_YENI",
@@ -2305,8 +2305,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 202112.73,
-        "dayHigh": 202237.58,
-        "dayLow": 202052.09
+        "dayHigh": 202112.73,
+        "dayLow": 202112.73
       },
       {
         "symbol": "DS_USDILS",
@@ -2315,12 +2315,12 @@
         "ask": 3.343479,
         "change": 0,
         "changePct": 0,
-        "prevClose": 2.870065,
-        "dayChange": 0.003546000000000049,
-        "dayChangePct": 0.12355120877053478,
-        "dayOpen": 2.874037,
-        "dayHigh": 2.874037,
-        "dayLow": 2.867446
+        "prevClose": 2.873611,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 2.873611,
+        "dayHigh": 2.873611,
+        "dayLow": 2.873611
       },
       {
         "symbol": "DS_ILSTRY",
@@ -2329,12 +2329,12 @@
         "ask": 17.8855,
         "change": 0,
         "changePct": 0,
-        "prevClose": 15.3631,
-        "dayChange": -0.018899999999998585,
-        "dayChangePct": -0.1230220463317858,
-        "dayOpen": 15.3419,
-        "dayHigh": 15.3789,
-        "dayLow": 15.3419
+        "prevClose": 15.3442,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 15.3442,
+        "dayHigh": 15.3442,
+        "dayLow": 15.3442
       },
       {
         "symbol": "DS_THBTRY",
@@ -2343,12 +2343,12 @@
         "ask": 1.544196,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.519136,
-        "dayChange": -0.0008099999999999774,
-        "dayChangePct": -0.053319781770689224,
-        "dayOpen": 1.518427,
-        "dayHigh": 1.518437,
-        "dayLow": 1.51725
+        "prevClose": 1.518326,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.518326,
+        "dayHigh": 1.518326,
+        "dayLow": 1.518326
       },
       {
         "symbol": "DS_USDTHB",
@@ -2357,12 +2357,12 @@
         "ask": 33.7938,
         "change": 0,
         "changePct": 0,
-        "prevClose": 33.2717,
-        "dayChange": 0.018000000000000682,
-        "dayChangePct": 0.05410003095724198,
-        "dayOpen": 33.2873,
-        "dayHigh": 33.2941,
-        "dayLow": 33.2873
+        "prevClose": 33.2897,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 33.2897,
+        "dayHigh": 33.2897,
+        "dayLow": 33.2897
       },
       {
         "symbol": "DS_IDRTRY",
@@ -2375,7 +2375,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 0.003,
-        "dayHigh": 0.003006,
+        "dayHigh": 0.003,
         "dayLow": 0.003
       },
       {
@@ -2385,12 +2385,12 @@
         "ask": 18577.33,
         "change": 0,
         "changePct": 0,
-        "prevClose": 18296.31,
-        "dayChange": 0.13999999999941792,
-        "dayChangePct": 0.0007651816131199019,
-        "dayOpen": 18296.38,
+        "prevClose": 18296.45,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 18296.45,
         "dayHigh": 18296.45,
-        "dayLow": 18258.92
+        "dayLow": 18296.45
       },
       {
         "symbol": "DS_INRTRY",
@@ -2399,12 +2399,12 @@
         "ask": 0.517121,
         "change": 0,
         "changePct": 0,
-        "prevClose": 0.508365,
-        "dayChange": -0.0002289999999999237,
-        "dayChangePct": -0.045046374160283204,
+        "prevClose": 0.508136,
+        "dayChange": 0,
+        "dayChangePct": 0,
         "dayOpen": 0.508136,
-        "dayHigh": 0.508256,
-        "dayLow": 0.507975
+        "dayHigh": 0.508136,
+        "dayLow": 0.508136
       },
       {
         "symbol": "DS_USDINR",
@@ -2413,12 +2413,12 @@
         "ask": 100.9355,
         "change": 0,
         "changePct": 0,
-        "prevClose": 99.3828,
-        "dayChange": 0.04540000000000077,
-        "dayChangePct": 0.04568194898916188,
-        "dayOpen": 99.4278,
+        "prevClose": 99.4282,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 99.4282,
         "dayHigh": 99.4282,
-        "dayLow": 99.4025
+        "dayLow": 99.4282
       },
       {
         "symbol": "DS_CZKTRY",
@@ -2427,12 +2427,12 @@
         "ask": 2.450508,
         "change": 0,
         "changePct": 0,
-        "prevClose": 2.392004,
-        "dayChange": -0.003306999999999949,
-        "dayChangePct": -0.1382522771701029,
-        "dayOpen": 2.38939,
-        "dayHigh": 2.38939,
-        "dayLow": 2.386609
+        "prevClose": 2.388697,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 2.388697,
+        "dayHigh": 2.388697,
+        "dayLow": 2.388697
       },
       {
         "symbol": "DS_USDHKD",
@@ -2441,12 +2441,12 @@
         "ask": 8.281804,
         "change": 0,
         "changePct": 0,
-        "prevClose": 7.780271,
-        "dayChange": 0.0014240000000000919,
-        "dayChangePct": 0.0183027043659545,
-        "dayOpen": 7.781665,
+        "prevClose": 7.781695,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 7.781695,
         "dayHigh": 7.781695,
-        "dayLow": 7.78127
+        "dayLow": 7.781695
       },
       {
         "symbol": "DS_USDCZK",
@@ -2455,12 +2455,12 @@
         "ask": 21.4742,
         "change": 0,
         "changePct": 0,
-        "prevClose": 20.942,
-        "dayChange": 0.02909999999999968,
-        "dayChangePct": 0.1389552096265862,
-        "dayOpen": 20.9649,
-        "dayHigh": 20.9774,
-        "dayLow": 20.9649
+        "prevClose": 20.9711,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 20.9711,
+        "dayHigh": 20.9711,
+        "dayLow": 20.9711
       },
       {
         "symbol": "DS_SGDTRY",
@@ -2469,11 +2469,11 @@
         "ask": 38.2299,
         "change": 0,
         "changePct": 0,
-        "prevClose": 36.5477,
-        "dayChange": -0.019300000000001205,
-        "dayChangePct": -0.05280770062138303,
-        "dayOpen": 36.531,
-        "dayHigh": 36.5313,
+        "prevClose": 36.5284,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 36.5284,
+        "dayHigh": 36.5284,
         "dayLow": 36.5284
       },
       {
@@ -2483,12 +2483,12 @@
         "ask": 1.404291,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.343473,
-        "dayChange": 0.0007200000000000539,
-        "dayChangePct": 0.05359244287008774,
-        "dayOpen": 1.344091,
-        "dayHigh": 1.344232,
-        "dayLow": 1.343395
+        "prevClose": 1.344193,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.344193,
+        "dayHigh": 1.344193,
+        "dayLow": 1.344193
       },
       {
         "symbol": "DS_SCAD",
@@ -2497,12 +2497,12 @@
         "ask": 33.342,
         "change": 0,
         "changePct": 0,
-        "prevClose": 33.1755,
-        "dayChange": 0.00019999999999953388,
-        "dayChangePct": 0.0006028545161324891,
-        "dayOpen": 33.1756,
-        "dayHigh": 33.1793,
-        "dayLow": 33.1566
+        "prevClose": 33.1757,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 33.1757,
+        "dayHigh": 33.1757,
+        "dayLow": 33.1757
       },
       {
         "symbol": "DS_SNOK",
@@ -2511,12 +2511,12 @@
         "ask": 4.973006,
         "change": 0,
         "changePct": 0,
-        "prevClose": 4.948191,
-        "dayChange": 0.00003800000000087067,
-        "dayChangePct": 0.0007679574212246591,
-        "dayOpen": 4.94821,
-        "dayHigh": 4.948765,
-        "dayLow": 4.94538
+        "prevClose": 4.948229,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 4.948229,
+        "dayHigh": 4.948229,
+        "dayLow": 4.948229
       },
       {
         "symbol": "DS_SAUD",
@@ -2525,12 +2525,12 @@
         "ask": 33.08,
         "change": 0,
         "changePct": 0,
-        "prevClose": 32.9148,
-        "dayChange": 0.00019999999999953388,
-        "dayChangePct": 0.0006076293946781809,
-        "dayOpen": 32.9149,
-        "dayHigh": 32.9186,
-        "dayLow": 32.8961
+        "prevClose": 32.915,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 32.915,
+        "dayHigh": 32.915,
+        "dayLow": 32.915
       },
       {
         "symbol": "DS_SGBP",
@@ -2539,12 +2539,12 @@
         "ask": 61.8079,
         "change": 0,
         "changePct": 0,
-        "prevClose": 61.4992,
-        "dayChange": 0.000499999999995282,
-        "dayChangePct": 0.0008130187059267144,
-        "dayOpen": 61.4994,
-        "dayHigh": 61.5063,
-        "dayLow": 61.4642
+        "prevClose": 61.4997,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 61.4997,
+        "dayHigh": 61.4997,
+        "dayLow": 61.4997
       },
       {
         "symbol": "DS_PLNTRY",
@@ -2553,12 +2553,12 @@
         "ask": 13.8977,
         "change": 0,
         "changePct": 0,
-        "prevClose": 13.529,
-        "dayChange": -0.021699999999999164,
-        "dayChangePct": -0.1603961859708712,
-        "dayOpen": 13.5115,
-        "dayHigh": 13.5115,
-        "dayLow": 13.4952
+        "prevClose": 13.5073,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 13.5073,
+        "dayHigh": 13.5073,
+        "dayLow": 13.5073
       },
       {
         "symbol": "DS_USDPLN",
@@ -2567,12 +2567,12 @@
         "ask": 3.797988,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.692074,
-        "dayChange": 0.00596600000000036,
-        "dayChangePct": 0.1615893939287338,
-        "dayOpen": 3.696876,
-        "dayHigh": 3.700532,
-        "dayLow": 3.696876
+        "prevClose": 3.69804,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.69804,
+        "dayHigh": 3.69804,
+        "dayLow": 3.69804
       },
       {
         "symbol": "DS_ZARTRY",
@@ -2581,11 +2581,11 @@
         "ask": 3.139247,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.045171,
-        "dayChange": -0.005203999999999986,
-        "dayChangePct": -0.17089352289247425,
-        "dayOpen": 3.041334,
-        "dayHigh": 3.041334,
+        "prevClose": 3.039967,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.039967,
+        "dayHigh": 3.039967,
         "dayLow": 3.039967
       },
       {
@@ -2595,12 +2595,12 @@
         "ask": 16.8767,
         "change": 0,
         "changePct": 0,
-        "prevClose": 16.3434,
-        "dayChange": 0.028100000000002012,
-        "dayChangePct": 0.17193484831798778,
-        "dayOpen": 16.3641,
+        "prevClose": 16.3715,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 16.3715,
         "dayHigh": 16.3715,
-        "dayLow": 16.3559
+        "dayLow": 16.3715
       },
       {
         "symbol": "DS_RONTRY",
@@ -2609,12 +2609,12 @@
         "ask": 11.3027,
         "change": 0,
         "changePct": 0,
-        "prevClose": 11.0562,
-        "dayChange": -0.018500000000001293,
-        "dayChangePct": -0.16732692968652244,
-        "dayOpen": 11.0411,
-        "dayHigh": 11.0411,
-        "dayLow": 11.0301
+        "prevClose": 11.0377,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 11.0377,
+        "dayHigh": 11.0377,
+        "dayLow": 11.0377
       },
       {
         "symbol": "DS_USDRON",
@@ -2623,12 +2623,12 @@
         "ask": 4.648364,
         "change": 0,
         "changePct": 0,
-        "prevClose": 4.539031,
-        "dayChange": 0.0076470000000004035,
-        "dayChangePct": 0.16847208137596778,
-        "dayOpen": 4.545242,
-        "dayHigh": 4.54883,
-        "dayLow": 4.545242
+        "prevClose": 4.546678,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 4.546678,
+        "dayHigh": 4.546678,
+        "dayLow": 4.546678
       },
       {
         "symbol": "DS_HKDTRY",
@@ -2637,12 +2637,12 @@
         "ask": 6.604158,
         "change": 0,
         "changePct": 0,
-        "prevClose": 6.195054,
-        "dayChange": -0.0010859999999999204,
-        "dayChangePct": -0.017530113538960605,
+        "prevClose": 6.193968,
+        "dayChange": 0,
+        "dayChangePct": 0,
         "dayOpen": 6.193968,
-        "dayHigh": 6.194639,
-        "dayLow": 6.190739
+        "dayHigh": 6.193968,
+        "dayLow": 6.193968
       },
       {
         "symbol": "DS_SJPY",
@@ -2651,12 +2651,12 @@
         "ask": 28.9603,
         "change": 0,
         "changePct": 0,
-        "prevClose": 28.8196,
-        "dayChange": 0.0002999999999993008,
-        "dayChangePct": 0.0010409582367531154,
-        "dayOpen": 28.8198,
-        "dayHigh": 28.823,
-        "dayLow": 28.8033
+        "prevClose": 28.8199,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 28.8199,
+        "dayHigh": 28.8199,
+        "dayLow": 28.8199
       },
       {
         "symbol": "DS_MYRTRY",
@@ -2665,12 +2665,12 @@
         "ask": 12.7463,
         "change": 0,
         "changePct": 0,
-        "prevClose": 12.1209,
-        "dayChange": 0.00009999999999976694,
-        "dayChangePct": 0.0008250212442951178,
+        "prevClose": 12.121,
+        "dayChange": 0,
+        "dayChangePct": 0,
         "dayOpen": 12.121,
         "dayHigh": 12.121,
-        "dayLow": 12.1097
+        "dayLow": 12.121
       },
       {
         "symbol": "DS_USDMYR",
@@ -2679,11 +2679,11 @@
         "ask": 4.232815,
         "change": 0,
         "changePct": 0,
-        "prevClose": 4.031587,
-        "dayChange": -0.000001000000000139778,
-        "dayChangePct": -0.00002480412800566571,
-        "dayOpen": 4.031587,
-        "dayHigh": 4.033281,
+        "prevClose": 4.031586,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 4.031586,
+        "dayHigh": 4.031586,
         "dayLow": 4.031586
       },
       {
@@ -2693,11 +2693,11 @@
         "ask": 0.744796,
         "change": 0,
         "changePct": 0,
-        "prevClose": 0.688717,
-        "dayChange": 0.004905999999999966,
-        "dayChangePct": 0.7123390303999997,
+        "prevClose": 0.693623,
+        "dayChange": 0,
+        "dayChangePct": 0,
         "dayOpen": 0.693623,
-        "dayHigh": 0.698667,
+        "dayHigh": 0.693623,
         "dayLow": 0.693623
       },
       {
@@ -2707,12 +2707,12 @@
         "ask": 10.4079,
         "change": 0,
         "changePct": 0,
-        "prevClose": 10.1694,
-        "dayChange": -0.022199999999999775,
-        "dayChangePct": -0.21830196471768026,
-        "dayOpen": 10.1569,
-        "dayHigh": 10.1569,
-        "dayLow": 10.142
+        "prevClose": 10.1472,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 10.1472,
+        "dayHigh": 10.1472,
+        "dayLow": 10.1472
       },
       {
         "symbol": "DS_USDBRL",
@@ -2721,12 +2721,12 @@
         "ask": 5.055491,
         "change": 0,
         "changePct": 0,
-        "prevClose": 4.926906,
-        "dayChange": 0.010810000000000208,
-        "dayChangePct": 0.21940747398063223,
-        "dayOpen": 4.932985,
-        "dayHigh": 4.940779,
-        "dayLow": 4.932985
+        "prevClose": 4.937716,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 4.937716,
+        "dayHigh": 4.937716,
+        "dayLow": 4.937716
       },
       {
         "symbol": "DS_SEUR",
@@ -2735,12 +2735,12 @@
         "ask": 53.2661,
         "change": 0,
         "changePct": 0,
-        "prevClose": 53.2155,
-        "dayChange": 0.00039999999999906777,
-        "dayChangePct": 0.0007516607003581058,
-        "dayOpen": 53.2157,
-        "dayHigh": 53.2217,
-        "dayLow": 53.1853
+        "prevClose": 53.2159,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 53.2159,
+        "dayHigh": 53.2159,
+        "dayLow": 53.2159
       },
       {
         "symbol": "DS_SUSD",
@@ -2749,12 +2749,12 @@
         "ask": 45.5922,
         "change": 0,
         "changePct": 0,
-        "prevClose": 45.5818,
-        "dayChange": 0.0002999999999957481,
-        "dayChangePct": 0.0006581574224706969,
-        "dayOpen": 45.582,
-        "dayHigh": 45.5871,
-        "dayLow": 45.5559
+        "prevClose": 45.5821,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 45.5821,
+        "dayHigh": 45.5821,
+        "dayLow": 45.5821
       },
       {
         "symbol": "DS_SGLDD",
@@ -2763,12 +2763,12 @@
         "ask": 149666.68,
         "change": 0,
         "changePct": 0,
-        "prevClose": 149565.2,
-        "dayChange": 1.1599999999743886,
-        "dayChangePct": 0.0007755814855156069,
-        "dayOpen": 149565.78,
-        "dayHigh": 149582.56,
-        "dayLow": 149480.23
+        "prevClose": 149566.36,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 149566.36,
+        "dayHigh": 149566.36,
+        "dayLow": 149566.36
       },
       {
         "symbol": "DS_SGLDE",
@@ -2777,12 +2777,12 @@
         "ask": 127597.86,
         "change": 0,
         "changePct": 0,
-        "prevClose": 127496.56,
-        "dayChange": 0.9900000000052387,
-        "dayChangePct": 0.0007764915382856124,
-        "dayOpen": 127497.05,
-        "dayHigh": 127511.36,
-        "dayLow": 127424.13
+        "prevClose": 127497.55,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 127497.55,
+        "dayHigh": 127497.55,
+        "dayLow": 127497.55
       },
       {
         "symbol": "DS_SGLD",
@@ -2791,12 +2791,12 @@
         "ask": 6832.02,
         "change": 0,
         "changePct": 0,
-        "prevClose": 6825.88,
-        "dayChange": 0.0500000000001819,
-        "dayChangePct": 0.0007325062849065893,
-        "dayOpen": 6825.91,
-        "dayHigh": 6826.67,
-        "dayLow": 6822
+        "prevClose": 6825.93,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 6825.93,
+        "dayHigh": 6825.93,
+        "dayLow": 6825.93
       },
       {
         "symbol": "DS_KWDUSD",
@@ -2805,12 +2805,12 @@
         "ask": 3.250744,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.195671,
-        "dayChange": -0.000023999999999801958,
-        "dayChangePct": -0.0007510159838044016,
-        "dayOpen": 3.195659,
-        "dayHigh": 3.201061,
-        "dayLow": 3.193524
+        "prevClose": 3.195647,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.195647,
+        "dayHigh": 3.195647,
+        "dayLow": 3.195647
       },
       {
         "symbol": "DS_KWDTRY",
@@ -2823,8 +2823,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 163.9302,
-        "dayHigh": 164.2257,
-        "dayLow": 163.727
+        "dayHigh": 163.9302,
+        "dayLow": 163.9302
       },
       {
         "symbol": "DS_OMRUSD",
@@ -2836,9 +2836,9 @@
         "prevClose": 2.561026,
         "dayChange": 0,
         "dayChangePct": 0,
-        "dayOpen": 2.561025,
-        "dayHigh": 2.561678,
-        "dayLow": 2.558102
+        "dayOpen": 2.561026,
+        "dayHigh": 2.561026,
+        "dayLow": 2.561026
       },
       {
         "symbol": "DS_OMRTRY",
@@ -2847,12 +2847,12 @@
         "ask": 133.1523,
         "change": 0,
         "changePct": 0,
-        "prevClose": 131.372,
-        "dayChange": 0.0010999999999796728,
-        "dayChangePct": 0.0008373169320552878,
-        "dayOpen": 131.3725,
-        "dayHigh": 131.4208,
-        "dayLow": 131.1475
+        "prevClose": 131.3731,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 131.3731,
+        "dayHigh": 131.3731,
+        "dayLow": 131.3731
       },
       {
         "symbol": "DS_USDMAD",
@@ -2861,12 +2861,12 @@
         "ask": 8.693158,
         "change": 0,
         "changePct": 0,
-        "prevClose": 8.591444,
-        "dayChange": 0.0010170000000009338,
-        "dayChangePct": 0.011837358190322068,
-        "dayOpen": 8.592514,
-        "dayHigh": 8.593661,
-        "dayLow": 8.590234
+        "prevClose": 8.592461,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 8.592461,
+        "dayHigh": 8.592461,
+        "dayLow": 8.592461
       },
       {
         "symbol": "DS_MADTRY",
@@ -2875,12 +2875,12 @@
         "ask": 5.981602,
         "change": 0,
         "changePct": 0,
-        "prevClose": 5.902361,
-        "dayChange": -0.0006539999999999324,
-        "dayChangePct": -0.011080311759987782,
-        "dayOpen": 5.901648,
+        "prevClose": 5.901707,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 5.901707,
         "dayHigh": 5.901707,
-        "dayLow": 5.899837
+        "dayLow": 5.901707
       },
       {
         "symbol": "DS_JODUSD",
@@ -2903,12 +2903,12 @@
         "ask": 72.7459,
         "change": 0,
         "changePct": 0,
-        "prevClose": 70.5622,
-        "dayChange": 0.0005000000000023874,
-        "dayChangePct": 0.0007085946866769848,
-        "dayOpen": 70.5624,
-        "dayHigh": 70.5704,
-        "dayLow": 70.5221
+        "prevClose": 70.5627,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 70.5627,
+        "dayHigh": 70.5627,
+        "dayLow": 70.5627
       },
       {
         "symbol": "DS_CEYREK_YENI_TL_alis",
@@ -2917,12 +2917,12 @@
         "ask": 1.6275,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.631101,
-        "dayChange": -0.0036009999999999653,
-        "dayChangePct": -0.2207711233087323,
-        "dayOpen": 1.627991,
-        "dayHigh": 1.627991,
-        "dayLow": 1.617784
+        "prevClose": 1.6275,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.6275,
+        "dayHigh": 1.6275,
+        "dayLow": 1.6275
       },
       {
         "symbol": "DS_CEYREK_YENI_TL_satis",
@@ -2945,12 +2945,12 @@
         "ask": 1.612523,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.616091,
-        "dayChange": -0.0035680000000000156,
-        "dayChangePct": -0.22077964669068856,
-        "dayOpen": 1.61301,
-        "dayHigh": 1.61301,
-        "dayLow": 1.602896
+        "prevClose": 1.612523,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.612523,
+        "dayHigh": 1.612523,
+        "dayLow": 1.612523
       },
       {
         "symbol": "DS_CEYREK_ESKI_TL_satis",
@@ -3593,8 +3593,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 0.177631,
-        "dayHigh": 0.177715,
-        "dayLow": 0.177505
+        "dayHigh": 0.177631,
+        "dayLow": 0.177631
       },
       {
         "symbol": "DS_USDPKR",
@@ -3603,12 +3603,12 @@
         "ask": 289.6001,
         "change": 0,
         "changePct": 0,
-        "prevClose": 287.8986,
-        "dayChange": 0.002200000000016189,
-        "dayChangePct": 0.0007641579361678691,
-        "dayOpen": 287.8997,
-        "dayHigh": 288.1347,
-        "dayLow": 287.5983
+        "prevClose": 287.9008,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 287.9008,
+        "dayHigh": 287.9008,
+        "dayLow": 287.9008
       },
       {
         "symbol": "DS_USDQAR",
@@ -3617,11 +3617,11 @@
         "ask": 3.733588,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.668701,
-        "dayChange": -0.000036000000000147026,
-        "dayChangePct": -0.0009812737533025184,
-        "dayOpen": 3.66869,
-        "dayHigh": 3.673,
+        "prevClose": 3.668665,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.668665,
+        "dayHigh": 3.668665,
         "dayLow": 3.668665
       },
       {
@@ -3631,12 +3631,12 @@
         "ask": 14.0291,
         "change": 0,
         "changePct": 0,
-        "prevClose": 13.6198,
-        "dayChange": 0.00019999999999953388,
-        "dayChangePct": 0.0014684503443481835,
-        "dayOpen": 13.6199,
+        "prevClose": 13.62,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 13.62,
         "dayHigh": 13.62,
-        "dayLow": 13.5961
+        "dayLow": 13.62
       },
       {
         "symbol": "DS_AEDUSD",
@@ -3645,12 +3645,12 @@
         "ask": 3.889534,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.634495,
-        "dayChange": 0.000036000000000147026,
-        "dayChangePct": 0.0009905089978152956,
-        "dayOpen": 3.63452,
+        "prevClose": 3.634531,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.634531,
         "dayHigh": 3.634531,
-        "dayLow": 3.6345
+        "dayLow": 3.634531
       },
       {
         "symbol": "DS_AEDTRY",
@@ -3659,12 +3659,12 @@
         "ask": 14.0405,
         "change": 0,
         "changePct": 0,
-        "prevClose": 13.3902,
-        "dayChange": 0.0002999999999993008,
-        "dayChangePct": 0.00224044450418441,
-        "dayOpen": 13.3904,
-        "dayHigh": 13.3918,
-        "dayLow": 13.3826
+        "prevClose": 13.3905,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 13.3905,
+        "dayHigh": 13.3905,
+        "dayLow": 13.3905
       },
       {
         "symbol": "DS_BHDTRY",
@@ -3673,12 +3673,12 @@
         "ask": 135.3604,
         "change": 0,
         "changePct": 0,
-        "prevClose": 133.0617,
-        "dayChange": 0.0011000000000080945,
-        "dayChangePct": 0.0008266841623157487,
-        "dayOpen": 133.0622,
+        "prevClose": 133.0628,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 133.0628,
         "dayHigh": 133.0628,
-        "dayLow": 132.9021
+        "dayLow": 133.0628
       },
       {
         "symbol": "DS_GELTRY",
@@ -3687,12 +3687,12 @@
         "ask": 24.7694,
         "change": 0,
         "changePct": 0,
-        "prevClose": 18.6255,
-        "dayChange": 0.00019999999999953388,
-        "dayChangePct": 0.0010737966765967835,
-        "dayOpen": 18.6256,
+        "prevClose": 18.6257,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 18.6257,
         "dayHigh": 18.6257,
-        "dayLow": 18.5389
+        "dayLow": 18.6257
       },
       {
         "symbol": "DS_CNYTRY",
@@ -3701,12 +3701,12 @@
         "ask": 8.043671,
         "change": 0,
         "changePct": 0,
-        "prevClose": 7.630101,
-        "dayChange": -0.0022399999999995757,
-        "dayChangePct": -0.029357409554599288,
-        "dayOpen": 7.628359,
-        "dayHigh": 7.629486,
-        "dayLow": 7.623659
+        "prevClose": 7.627861,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 7.627861,
+        "dayHigh": 7.627861,
+        "dayLow": 7.627861
       },
       {
         "symbol": "DS_BHDUSD",
@@ -3715,12 +3715,12 @@
         "ask": 2.633665,
         "change": 0,
         "changePct": 0,
-        "prevClose": 2.59364,
-        "dayChange": -0.000001000000000139778,
-        "dayChangePct": -0.00003855585201260691,
+        "prevClose": 2.593639,
+        "dayChange": 0,
+        "dayChangePct": 0,
         "dayOpen": 2.593639,
         "dayHigh": 2.593639,
-        "dayLow": 2.592
+        "dayLow": 2.593639
       },
       {
         "symbol": "DS_USDUAH",
@@ -3729,12 +3729,12 @@
         "ask": 45.3759,
         "change": 0,
         "changePct": 0,
-        "prevClose": 44.8265,
-        "dayChange": 0.049699999999994304,
-        "dayChangePct": 0.11087191728105987,
-        "dayOpen": 44.8583,
+        "prevClose": 44.8762,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 44.8762,
         "dayHigh": 44.8762,
-        "dayLow": 44.7945
+        "dayLow": 44.8762
       },
       {
         "symbol": "DS_USDGEL",
@@ -3743,11 +3743,11 @@
         "ask": 2.754341,
         "change": 0,
         "changePct": 0,
-        "prevClose": 2.744379,
-        "dayChange": 0.000001000000000139778,
-        "dayChangePct": 0.000036438115877572964,
-        "dayOpen": 2.744383,
-        "dayHigh": 2.755628,
+        "prevClose": 2.74438,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 2.74438,
+        "dayHigh": 2.74438,
         "dayLow": 2.74438
       },
       {
@@ -3757,12 +3757,12 @@
         "ask": 7.312572,
         "change": 0,
         "changePct": 0,
-        "prevClose": 6.14235,
-        "dayChange": 0.0018519999999995207,
-        "dayChangePct": 0.030151326446710466,
-        "dayOpen": 6.143777,
+        "prevClose": 6.144202,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 6.144202,
         "dayHigh": 6.144202,
-        "dayLow": 6.143559
+        "dayLow": 6.144202
       },
       {
         "symbol": "DS_USDBGN",
@@ -3771,12 +3771,12 @@
         "ask": 1.768615,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.718044,
-        "dayChange": 0.000013000000000040757,
-        "dayChangePct": 0.0007566744507149268,
-        "dayOpen": 1.71805,
-        "dayHigh": 1.724763,
-        "dayLow": 1.71805
+        "prevClose": 1.718057,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.718057,
+        "dayHigh": 1.718057,
+        "dayLow": 1.718057
       },
       {
         "symbol": "DS_BGNTRY",
@@ -3790,7 +3790,7 @@
         "dayChangePct": 0,
         "dayOpen": 28.3567,
         "dayHigh": 28.3567,
-        "dayLow": 28.2323
+        "dayLow": 28.3567
       },
       {
         "symbol": "DS_UAHTRY",
@@ -3799,11 +3799,11 @@
         "ask": 1.145278,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.131466,
-        "dayChange": -0.0012450000000001626,
-        "dayChangePct": -0.1100342387663582,
-        "dayOpen": 1.130669,
-        "dayHigh": 1.131938,
+        "prevClose": 1.130221,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.130221,
+        "dayHigh": 1.130221,
         "dayLow": 1.130221
       },
       {
@@ -3813,12 +3813,12 @@
         "ask": 29.9534,
         "change": 0,
         "changePct": 0,
-        "prevClose": 24.125,
-        "dayChange": 0.00019999999999953388,
-        "dayChangePct": 0.0008290155440395186,
-        "dayOpen": 24.1251,
-        "dayHigh": 24.1278,
-        "dayLow": 24.1113
+        "prevClose": 24.1252,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 24.1252,
+        "dayHigh": 24.1252,
+        "dayLow": 24.1252
       },
       {
         "symbol": "DS_ALTIN_XAUUSD",
@@ -3827,11 +3827,11 @@
         "ask": 3672.34,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3680.81,
-        "dayChange": -8.86999999999989,
-        "dayChangePct": -0.24097956699747858,
-        "dayOpen": 3672.38,
-        "dayHigh": 3679.91,
+        "prevClose": 3671.94,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3671.94,
+        "dayHigh": 3671.94,
         "dayLow": 3671.94
       },
       {
@@ -3897,12 +3897,12 @@
         "ask": 51.1184,
         "change": 0,
         "changePct": 0,
-        "prevClose": 51.0026,
-        "dayChange": 0.00039999999999906777,
-        "dayChangePct": 0.0007842737429053965,
-        "dayOpen": 51.0028,
-        "dayHigh": 51.0086,
-        "dayLow": 50.9737
+        "prevClose": 51.003,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 51.003,
+        "dayHigh": 51.003,
+        "dayLow": 51.003
       },
       {
         "symbol": "G2_ALTIN",
@@ -3911,11 +3911,11 @@
         "ask": 6076.85,
         "change": 0,
         "changePct": 0,
-        "prevClose": 6002.93,
-        "dayChange": -14.450000000000728,
-        "dayChangePct": -0.24071578379226025,
-        "dayOpen": 5989.19,
-        "dayHigh": 6001.48,
+        "prevClose": 5988.48,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 5988.48,
+        "dayHigh": 5988.48,
         "dayLow": 5988.48
       },
       {
@@ -3925,12 +3925,12 @@
         "ask": 120.6763,
         "change": 0,
         "changePct": 0,
-        "prevClose": 119.1707,
-        "dayChange": 0.0009000000000014552,
-        "dayChangePct": 0.0007552191939809494,
-        "dayOpen": 119.1711,
-        "dayHigh": 119.1845,
-        "dayLow": 119.103
+        "prevClose": 119.1716,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 119.1716,
+        "dayHigh": 119.1716,
+        "dayLow": 119.1716
       },
       {
         "symbol": "G2_EURTRY",
@@ -3939,12 +3939,12 @@
         "ask": 55.6922,
         "change": 0,
         "changePct": 0,
-        "prevClose": 55.5255,
-        "dayChange": -0.0893999999999977,
-        "dayChangePct": -0.1610071048437163,
-        "dayOpen": 55.4552,
-        "dayHigh": 55.4552,
-        "dayLow": 55.3889
+        "prevClose": 55.4361,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 55.4361,
+        "dayHigh": 55.4361,
+        "dayLow": 55.4361
       },
       {
         "symbol": "G2_ONS",
@@ -3953,12 +3953,12 @@
         "ask": 3501.45,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3498.46,
-        "dayChange": 2.5900000000001455,
-        "dayChangePct": 0.07403257433271054,
-        "dayOpen": 3491.05,
+        "prevClose": 3501.05,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3501.05,
         "dayHigh": 3501.05,
-        "dayLow": 3491.05
+        "dayLow": 3501.05
       },
       {
         "symbol": "G2_EURUSD",
@@ -3967,12 +3967,12 @@
         "ask": 1.08951,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.088689,
-        "dayChange": -0.0017620000000000413,
-        "dayChangePct": -0.16184603683880716,
-        "dayOpen": 1.087307,
-        "dayHigh": 1.087307,
-        "dayLow": 1.086548
+        "prevClose": 1.086927,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.086927,
+        "dayHigh": 1.086927,
+        "dayLow": 1.086927
       },
       {
         "symbol": "G2_USDKG",
@@ -3981,12 +3981,12 @@
         "ask": 120074.4,
         "change": 0,
         "changePct": 0,
-        "prevClose": 118578.82,
-        "dayChange": 0.9199999999982538,
-        "dayChangePct": 0.0007758552496965762,
-        "dayOpen": 118579.28,
-        "dayHigh": 118592.59,
-        "dayLow": 118511.46
+        "prevClose": 118579.74,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 118579.74,
+        "dayHigh": 118579.74,
+        "dayLow": 118579.74
       },
       {
         "symbol": "G2_KWDUSD",
@@ -3995,12 +3995,12 @@
         "ask": 3.288811,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.077462,
-        "dayChange": -0.000024000000000246047,
-        "dayChangePct": -0.0007798634069322723,
-        "dayOpen": 3.07745,
-        "dayHigh": 3.082652,
-        "dayLow": 3.075394
+        "prevClose": 3.077438,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.077438,
+        "dayHigh": 3.077438,
+        "dayLow": 3.077438
       },
       {
         "symbol": "G2_EURKG",
@@ -4009,12 +4009,12 @@
         "ask": 109742.19,
         "change": 0,
         "changePct": 0,
-        "prevClose": 108116.28,
-        "dayChange": 0.8399999999965075,
-        "dayChangePct": 0.0007769412710060942,
-        "dayOpen": 108116.7,
-        "dayHigh": 108128.83,
-        "dayLow": 108054.86
+        "prevClose": 108117.12,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 108117.12,
+        "dayHigh": 108117.12,
+        "dayLow": 108117.12
       },
       {
         "symbol": "G2_GBPTRY",
@@ -4023,12 +4023,12 @@
         "ask": 66.6731,
         "change": 0,
         "changePct": 0,
-        "prevClose": 66.3928,
-        "dayChange": -0.09409999999999741,
-        "dayChangePct": -0.14173223602558926,
-        "dayOpen": 66.3216,
-        "dayHigh": 66.3216,
-        "dayLow": 66.2749
+        "prevClose": 66.2987,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 66.2987,
+        "dayHigh": 66.2987,
+        "dayLow": 66.2987
       },
       {
         "symbol": "G2_JODTRY",
@@ -4037,12 +4037,12 @@
         "ask": 73.1015,
         "change": 0,
         "changePct": 0,
-        "prevClose": 69.3626,
-        "dayChange": 0.0006000000000057071,
-        "dayChangePct": 0.0008650194773634597,
-        "dayOpen": 69.3629,
-        "dayHigh": 69.3707,
-        "dayLow": 69.3232
+        "prevClose": 69.3632,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 69.3632,
+        "dayHigh": 69.3632,
+        "dayLow": 69.3632
       },
       {
         "symbol": "G2_AYAR22",
@@ -4051,12 +4051,12 @@
         "ask": 5725.01,
         "change": 0,
         "changePct": 0,
-        "prevClose": 5491.04,
-        "dayChange": -12.3100000000004,
-        "dayChangePct": -0.22418339695213294,
-        "dayOpen": 5480.47,
-        "dayHigh": 5480.47,
-        "dayLow": 5454.35
+        "prevClose": 5478.73,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 5478.73,
+        "dayHigh": 5478.73,
+        "dayLow": 5478.73
       },
       {
         "symbol": "G2_CHFTRY",
@@ -4065,11 +4065,11 @@
         "ask": 61.4242,
         "change": 0,
         "changePct": 0,
-        "prevClose": 60.8836,
-        "dayChange": -0.08360000000000412,
-        "dayChangePct": -0.13731119710398879,
-        "dayOpen": 60.8207,
-        "dayHigh": 60.8326,
+        "prevClose": 60.8,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 60.8,
+        "dayHigh": 60.8,
         "dayLow": 60.8
       },
       {
@@ -4079,12 +4079,12 @@
         "ask": 33.7659,
         "change": 0,
         "changePct": 0,
-        "prevClose": 33.1755,
-        "dayChange": -0.053300000000000125,
-        "dayChangePct": -0.1606607285496831,
-        "dayOpen": 33.1349,
-        "dayHigh": 33.1349,
-        "dayLow": 33.0968
+        "prevClose": 33.1222,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 33.1222,
+        "dayHigh": 33.1222,
+        "dayLow": 33.1222
       },
       {
         "symbol": "G2_CADTRY",
@@ -4093,12 +4093,12 @@
         "ask": 35.9547,
         "change": 0,
         "changePct": 0,
-        "prevClose": 35.6112,
-        "dayChange": -0.019599999999996953,
-        "dayChangePct": -0.05503886417755357,
-        "dayOpen": 35.5942,
-        "dayHigh": 35.6006,
-        "dayLow": 35.5575
+        "prevClose": 35.5916,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 35.5916,
+        "dayHigh": 35.5916,
+        "dayLow": 35.5916
       },
       {
         "symbol": "G2_XAUXAG",
@@ -4107,11 +4107,11 @@
         "ask": 95.7615,
         "change": 0,
         "changePct": 0,
-        "prevClose": 82.097,
-        "dayChange": -0.015699999999995384,
-        "dayChangePct": -0.019123719502534057,
-        "dayOpen": 82.2946,
-        "dayHigh": 82.3584,
+        "prevClose": 82.0813,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 82.0813,
+        "dayHigh": 82.0813,
         "dayLow": 82.0813
       },
       {
@@ -4121,12 +4121,12 @@
         "ask": 13.7475,
         "change": 0,
         "changePct": 0,
-        "prevClose": 13.288,
-        "dayChange": -0.00009999999999976694,
-        "dayChangePct": -0.0007525586995768132,
+        "prevClose": 13.2879,
+        "dayChange": 0,
+        "dayChangePct": 0,
         "dayOpen": 13.2879,
         "dayHigh": 13.2879,
-        "dayLow": 13.2758
+        "dayLow": 13.2879
       },
       {
         "symbol": "G2_USDQAR",
@@ -4135,11 +4135,11 @@
         "ask": 3.916872,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.655217,
-        "dayChange": -0.000036000000000147026,
-        "dayChangePct": -0.000984893646537183,
-        "dayOpen": 3.655205,
-        "dayHigh": 3.6595,
+        "prevClose": 3.655181,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.655181,
+        "dayHigh": 3.655181,
         "dayLow": 3.655181
       },
       {
@@ -4163,12 +4163,12 @@
         "ask": 0.838949,
         "change": 0,
         "changePct": 0,
-        "prevClose": 0.830792,
-        "dayChange": 0.0011490000000000666,
-        "dayChangePct": 0.13830176506274336,
-        "dayOpen": 0.831654,
+        "prevClose": 0.831941,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 0.831941,
         "dayHigh": 0.831941,
-        "dayLow": 0.831015
+        "dayLow": 0.831941
       },
       {
         "symbol": "G2_JPYTRY",
@@ -4177,12 +4177,12 @@
         "ask": 0.321767,
         "change": 0,
         "changePct": 0,
-        "prevClose": 0.314333,
-        "dayChange": -0.0002969999999999917,
-        "dayChangePct": -0.094485784184286,
-        "dayOpen": 0.314185,
-        "dayHigh": 0.314186,
-        "dayLow": 0.313992
+        "prevClose": 0.314036,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 0.314036,
+        "dayHigh": 0.314036,
+        "dayLow": 0.314036
       },
       {
         "symbol": "G2_KWDTRY",
@@ -4195,8 +4195,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 156.9599,
-        "dayHigh": 157.2429,
-        "dayLow": 156.7653
+        "dayHigh": 156.9599,
+        "dayLow": 156.9599
       },
       {
         "symbol": "G2_AUDUSD",
@@ -4205,12 +4205,12 @@
         "ask": 0.660799,
         "change": 0,
         "changePct": 0,
-        "prevClose": 0.650819,
-        "dayChange": -0.0010499999999999954,
-        "dayChangePct": -0.16133517921265286,
-        "dayOpen": 0.650021,
-        "dayHigh": 0.650021,
-        "dayLow": 0.649646
+        "prevClose": 0.649769,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 0.649769,
+        "dayHigh": 0.649769,
+        "dayLow": 0.649769
       },
       {
         "symbol": "G2_USDCAD",
@@ -4219,12 +4219,12 @@
         "ask": 1.433135,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.421343,
-        "dayChange": 0.0007909999999999862,
-        "dayChangePct": 0.055651591487767986,
-        "dayOpen": 1.422027,
-        "dayHigh": 1.422682,
-        "dayLow": 1.421932
+        "prevClose": 1.422134,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.422134,
+        "dayHigh": 1.422134,
+        "dayLow": 1.422134
       },
       {
         "symbol": "G2_USDSAR",
@@ -4233,12 +4233,12 @@
         "ask": 3.838705,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3.718676,
-        "dayChange": 0.0000700000000000145,
-        "dayChangePct": 0.001882390399163963,
-        "dayOpen": 3.718731,
-        "dayHigh": 3.72,
-        "dayLow": 3.718731
+        "prevClose": 3.718746,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3.718746,
+        "dayHigh": 3.718746,
+        "dayLow": 3.718746
       },
       {
         "symbol": "G2_USDJPY",
@@ -4247,12 +4247,12 @@
         "ask": 162.4055,
         "change": 0,
         "changePct": 0,
-        "prevClose": 158.7414,
-        "dayChange": 0.15100000000001046,
-        "dayChangePct": 0.09512326337049469,
-        "dayOpen": 158.8169,
+        "prevClose": 158.8924,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 158.8924,
         "dayHigh": 158.8924,
-        "dayLow": 158.8169
+        "dayLow": 158.8924
       },
       {
         "symbol": "G2_GBPUSD",
@@ -4261,11 +4261,11 @@
         "ask": 1.303922,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1.301797,
-        "dayChange": -0.0018560000000000798,
-        "dayChangePct": -0.14257215218656055,
-        "dayOpen": 1.300396,
-        "dayHigh": 1.300396,
+        "prevClose": 1.299941,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1.299941,
+        "dayHigh": 1.299941,
         "dayLow": 1.299941
       },
       {
@@ -4275,12 +4275,12 @@
         "ask": 4472.12,
         "change": 0,
         "changePct": 0,
-        "prevClose": 3290.76,
-        "dayChange": -6.940000000000055,
-        "dayChangePct": -0.21089353219317283,
-        "dayOpen": 3284.81,
-        "dayHigh": 3284.81,
-        "dayLow": 3268.42
+        "prevClose": 3283.82,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 3283.82,
+        "dayHigh": 3283.82,
+        "dayLow": 3283.82
       },
       {
         "symbol": "G2_GUMUSTRY",
@@ -4289,12 +4289,12 @@
         "ask": 72.5216,
         "change": 0,
         "changePct": 0,
-        "prevClose": 63.0924,
-        "dayChange": -0.2849999999999966,
-        "dayChangePct": -0.45171843201399314,
-        "dayOpen": 62.7896,
-        "dayHigh": 63.0249,
-        "dayLow": 62.7896
+        "prevClose": 62.8074,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 62.8074,
+        "dayHigh": 62.8074,
+        "dayLow": 62.8074
       },
       {
         "symbol": "G2_XAGUSD",
@@ -4303,12 +4303,12 @@
         "ask": 40.5856,
         "change": 0,
         "changePct": 0,
-        "prevClose": 40.5176,
-        "dayChange": 0.03790000000000049,
-        "dayChangePct": 0.09353959760696706,
-        "dayOpen": 40.3347,
+        "prevClose": 40.5555,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 40.5555,
         "dayHigh": 40.5555,
-        "dayLow": 40.3347
+        "dayLow": 40.5555
       },
       {
         "symbol": "G2_GUMUSUSD",
@@ -4317,11 +4317,11 @@
         "ask": 1406.9,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1224.19,
-        "dayChange": -2.9500000000000455,
-        "dayChangePct": -0.24097566554211725,
-        "dayOpen": 1221.38,
-        "dayHigh": 1223.89,
+        "prevClose": 1221.24,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1221.24,
+        "dayHigh": 1221.24,
         "dayLow": 1221.24
       },
       {
@@ -4331,12 +4331,12 @@
         "ask": 1279.75,
         "change": 0,
         "changePct": 0,
-        "prevClose": 1280.34,
-        "dayChange": -2.8199999999999363,
-        "dayChangePct": -0.22025399503256454,
-        "dayOpen": 1277.18,
-        "dayHigh": 1280.86,
-        "dayLow": 1277.18
+        "prevClose": 1277.52,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 1277.52,
+        "dayHigh": 1277.52,
+        "dayLow": 1277.52
       },
       {
         "symbol": "G2_XPDUSD",
@@ -4345,12 +4345,12 @@
         "ask": 881.4048,
         "change": 0,
         "changePct": 0,
-        "prevClose": 875.7978,
-        "dayChange": 4.2672000000000025,
-        "dayChangePct": 0.4872357523620181,
-        "dayOpen": 876.3566,
+        "prevClose": 880.065,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 880.065,
         "dayHigh": 880.065,
-        "dayLow": 876.3566
+        "dayLow": 880.065
       },
       {
         "symbol": "G2_PLATIN",
@@ -4359,12 +4359,12 @@
         "ask": 41313.68,
         "change": 0,
         "changePct": 0,
-        "prevClose": 36259.47,
-        "dayChange": -89.70999999999913,
-        "dayChangePct": -0.24741122801849869,
-        "dayOpen": 36175.63,
-        "dayHigh": 36233.73,
-        "dayLow": 36107.74
+        "prevClose": 36169.76,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 36169.76,
+        "dayHigh": 36169.76,
+        "dayLow": 36169.76
       },
       {
         "symbol": "G2_PALADYUM",
@@ -4373,11 +4373,11 @@
         "ask": 28287.13,
         "change": 0,
         "changePct": 0,
-        "prevClose": 17949.58,
-        "dayChange": 6.419999999998254,
-        "dayChangePct": 0.03576685359767891,
-        "dayOpen": 17962.42,
-        "dayHigh": 18008.86,
+        "prevClose": 17956,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 17956,
+        "dayHigh": 17956,
         "dayLow": 17956
       },
       {
@@ -4387,11 +4387,11 @@
         "ask": 6101.16,
         "change": 0,
         "changePct": 0,
-        "prevClose": 5972.92,
-        "dayChange": -14.390000000000327,
-        "dayChangePct": -0.24092068870837594,
-        "dayOpen": 5959.24,
-        "dayHigh": 5971.47,
+        "prevClose": 5958.53,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 5958.53,
+        "dayHigh": 5958.53,
         "dayLow": 5958.53
       },
       {
@@ -4401,12 +4401,12 @@
         "ask": 10196.34,
         "change": 0,
         "changePct": 0,
-        "prevClose": 9883.67,
-        "dayChange": -21.81999999999971,
-        "dayChangePct": -0.22076819642905632,
-        "dayOpen": 9864.83,
-        "dayHigh": 9864.83,
-        "dayLow": 9802.98
+        "prevClose": 9861.85,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 9861.85,
+        "dayHigh": 9861.85,
+        "dayLow": 9861.85
       },
       {
         "symbol": "G2_CEYREK_ESKI",
@@ -4415,12 +4415,12 @@
         "ask": 10135.43,
         "change": 0,
         "changePct": 0,
-        "prevClose": 9853.65,
-        "dayChange": -21.75,
-        "dayChangePct": -0.22073038924662436,
-        "dayOpen": 9834.87,
-        "dayHigh": 9834.87,
-        "dayLow": 9773.2
+        "prevClose": 9831.9,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 9831.9,
+        "dayHigh": 9831.9,
+        "dayLow": 9831.9
       },
       {
         "symbol": "G2_YARIM_YENI",
@@ -4429,12 +4429,12 @@
         "ask": 20390.75,
         "change": 0,
         "changePct": 0,
-        "prevClose": 19766.64,
-        "dayChange": -43.79999999999927,
-        "dayChangePct": -0.22158545913720934,
-        "dayOpen": 19728.81,
-        "dayHigh": 19728.81,
-        "dayLow": 19606.95
+        "prevClose": 19722.84,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 19722.84,
+        "dayHigh": 19722.84,
+        "dayLow": 19722.84
       },
       {
         "symbol": "G2_YARIM_ESKI",
@@ -4443,12 +4443,12 @@
         "ask": 20329.85,
         "change": 0,
         "changePct": 0,
-        "prevClose": 19645.57,
-        "dayChange": -43.529999999998836,
-        "dayChangePct": -0.22157667097467182,
-        "dayOpen": 19607.97,
-        "dayHigh": 19607.97,
-        "dayLow": 19486.85
+        "prevClose": 19602.04,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 19602.04,
+        "dayHigh": 19602.04,
+        "dayLow": 19602.04
       },
       {
         "symbol": "G2_TEK_YENI",
@@ -4457,12 +4457,12 @@
         "ask": 40486.14,
         "change": 0,
         "changePct": 0,
-        "prevClose": 39303.91,
-        "dayChange": -88.11000000000058,
-        "dayChangePct": -0.22417616975003396,
-        "dayOpen": 39228.18,
-        "dayHigh": 39228.18,
-        "dayLow": 39034.25
+        "prevClose": 39215.8,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 39215.8,
+        "dayHigh": 39215.8,
+        "dayLow": 39215.8
       },
       {
         "symbol": "G2_TEK_ESKI",
@@ -4471,12 +4471,12 @@
         "ask": 40364.49,
         "change": 0,
         "changePct": 0,
-        "prevClose": 39182.99,
-        "dayChange": -87.83999999999651,
-        "dayChangePct": -0.22417891028733775,
-        "dayOpen": 39107.49,
-        "dayHigh": 39107.49,
-        "dayLow": 38914.16
+        "prevClose": 39095.15,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 39095.15,
+        "dayHigh": 39095.15,
+        "dayLow": 39095.15
       },
       {
         "symbol": "G2_ATA_YENI",
@@ -4485,12 +4485,12 @@
         "ask": 41075,
         "change": 0,
         "changePct": 0,
-        "prevClose": 40326.68,
-        "dayChange": -90.80000000000291,
-        "dayChangePct": -0.22516110922099936,
-        "dayOpen": 40248.71,
-        "dayHigh": 40248.71,
-        "dayLow": 40071.42
+        "prevClose": 40235.88,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 40235.88,
+        "dayHigh": 40235.88,
+        "dayLow": 40235.88
       },
       {
         "symbol": "G2_ATA_ESKI",
@@ -4499,12 +4499,12 @@
         "ask": 40953.41,
         "change": 0,
         "changePct": 0,
-        "prevClose": 40277.74,
-        "dayChange": -90.68999999999505,
-        "dayChangePct": -0.22516159049637605,
-        "dayOpen": 40199.86,
-        "dayHigh": 40199.86,
-        "dayLow": 40022.78
+        "prevClose": 40187.05,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 40187.05,
+        "dayHigh": 40187.05,
+        "dayLow": 40187.05
       },
       {
         "symbol": "G2_ATA5_YENI",
@@ -4517,8 +4517,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 199726.23,
-        "dayHigh": 199849.6,
-        "dayLow": 199666.3
+        "dayHigh": 199726.23,
+        "dayLow": 199726.23
       },
       {
         "symbol": "G2_ATA5_ESKI",
@@ -4531,8 +4531,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 199126.58,
-        "dayHigh": 199249.58,
-        "dayLow": 199066.83
+        "dayHigh": 199126.58,
+        "dayLow": 199126.58
       },
       {
         "symbol": "G2_GREMESE_YENI",
@@ -4541,12 +4541,12 @@
         "ask": 100896.23,
         "change": 0,
         "changePct": 0,
-        "prevClose": 97790.91,
-        "dayChange": -218.61000000000058,
-        "dayChangePct": -0.22354838501860816,
-        "dayOpen": 97602.9,
-        "dayHigh": 97602.9,
-        "dayLow": 97134.53
+        "prevClose": 97572.3,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 97572.3,
+        "dayHigh": 97572.3,
+        "dayLow": 97572.3
       },
       {
         "symbol": "G2_GREMESE_ESKI",
@@ -4555,12 +4555,12 @@
         "ask": 99673.93,
         "change": 0,
         "changePct": 0,
-        "prevClose": 97489.15,
-        "dayChange": -217.93999999998778,
-        "dayChangePct": -0.22355308257379186,
-        "dayOpen": 97301.72,
-        "dayHigh": 97301.72,
-        "dayLow": 96834.79
+        "prevClose": 97271.21,
+        "dayChange": 0,
+        "dayChangePct": 0,
+        "dayOpen": 97271.21,
+        "dayHigh": 97271.21,
+        "dayLow": 97271.21
       }
     ]
   }
