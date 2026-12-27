@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:30:44.221Z",
+  "updatedAt": "2026-12-27T21:00:57.616Z",
   "historyFiles": {
     "daily": "history/daily.json",
     "intraday": "history/intraday.json"
@@ -60,10 +60,10 @@
       "palladiumPm": 917.85
     },
     "india": {
-      "ibjaGold": 4203.0407,
-      "ibjaSilver": 49.5199,
-      "mcxGold": 4201.3601,
-      "mcxSilver": 50.3259
+      "ibjaGold": 4201.8556,
+      "ibjaSilver": 49.5044,
+      "mcxGold": 4200.1747,
+      "mcxSilver": 50.3117
     },
     "allMetals": {
       "gold": 3636.7,
@@ -77,14 +77,14 @@
       "lbma_platinum_pm": 1322.25,
       "lbma_palladium_am": 940.5,
       "lbma_palladium_pm": 917.85,
-      "mcx_gold": 4201.3601,
-      "mcx_gold_am": 4191.2418,
-      "mcx_gold_pm": 4191.2418,
-      "mcx_silver": 50.3259,
-      "mcx_silver_am": 49.6126,
-      "mcx_silver_pm": 49.6126,
-      "ibja_gold": 4203.0407,
-      "ibja_silver": 49.5199,
+      "mcx_gold": 4200.1747,
+      "mcx_gold_am": 4190.0592,
+      "mcx_gold_pm": 4190.0592,
+      "mcx_silver": 50.3117,
+      "mcx_silver_am": 49.5986,
+      "mcx_silver_pm": 49.5986,
+      "ibja_gold": 4201.8556,
+      "ibja_silver": 49.5044,
       "copper": 0.3792,
       "aluminum": 0.0805,
       "lead": 0.0587,
@@ -98,188 +98,188 @@
     },
     "allCurrencies": {
       "AED": 0.2722940776,
-      "AFN": 0.0150239864,
-      "ALL": 0.0119501129,
-      "AMD": 0.0027969213,
-      "ANG": 0.5553198248,
-      "AOA": 0.001084634,
-      "ARS": 0.0006134831,
-      "AUD": 0.6521363204,
+      "AFN": 0.015028384,
+      "ALL": 0.0119488813,
+      "AMD": 0.0027969531,
+      "ANG": 0.5551911613,
+      "AOA": 0.0010847027,
+      "ARS": 0.0006132257,
+      "AUD": 0.652059808,
       "AWG": 0.5586592179,
-      "AZN": 0.5881169449,
-      "BAM": 0.547099085,
+      "AZN": 0.588109908,
+      "BAM": 0.5467500352,
       "BBD": 0.5,
-      "BDT": 0.0079957238,
-      "BGN": 0.547099085,
+      "BDT": 0.0079929839,
+      "BGN": 0.5467500352,
       "BHD": 2.6595744681,
-      "BIF": 0.0003327318,
+      "BIF": 0.000332674,
       "BMD": 1,
-      "BND": 0.7698009258,
-      "BOB": 0.0855413132,
-      "BRL": 0.177132594,
+      "BND": 0.7697565926,
+      "BOB": 0.0855471024,
+      "BRL": 0.1770740388,
       "BSD": 1,
-      "BTC": 50154.2242395366,
-      "BTN": 0.0107716793,
-      "BWP": 0.0691368866,
+      "BTC": 49757.9276818279,
+      "BTN": 0.01076864,
+      "BWP": 0.0691256031,
       "BYN": 0.33444816053512,
       "BYR": 0.000036561,
-      "BZD": 0.4982585791,
-      "CAD": 0.6973767727,
+      "BZD": 0.4981366779,
+      "CAD": 0.6973006869,
       "CDF": 0.0004312071,
-      "CHF": 1.1588852049,
-      "CLP": 0.0009875401,
-      "CNH": 0.1495448221,
-      "CNY": 0.1496847084,
-      "COP": 0.0002943503,
-      "CRC": 0.0022515689,
+      "CHF": 1.1589651044,
+      "CLP": 0.0009873017,
+      "CNH": 0.1495566259,
+      "CNY": 0.1496286844,
+      "COP": 0.0002942778,
+      "CRC": 0.0022509377,
       "CUC": 1,
       "CUP": 0.04166666666667,
-      "CVE": 0.0097037526,
-      "CZK": 0.0437842255,
+      "CVE": 0.0096975616,
+      "CZK": 0.0437799647,
       "DJF": 0.0056152098,
-      "DKK": 0.1430513141,
-      "DOP": 0.016465357,
-      "DZD": 0.0071625732,
-      "EEK": 0.0683873856,
-      "EGP": 0.0185548321,
+      "DKK": 0.1431242256,
+      "DOP": 0.0164604998,
+      "DZD": 0.0071621227,
+      "EEK": 0.0683437544,
+      "EGP": 0.0185539798,
       "ERN": 0.0666666667,
-      "ETB": 0.0061969209,
-      "EUR": 1.0700328035,
-      "FJD": 0.4317306148,
-      "FKP": 1.2800192602,
-      "GBP": 1.2800192602,
-      "GEL": 0.387658923,
-      "GGP": 1.2800192602,
-      "GHS": 0.0832508078,
-      "GIP": 1.2800192602,
-      "GMD": 0.0134298614,
-      "GNF": 0.0001114268,
-      "GTQ": 0.1306295877,
-      "GYD": 0.0047796944,
-      "HKD": 0.1276043283,
-      "HNL": 0.0372481842,
-      "HRK": 0.1420177588,
-      "HTG": 0.007615832,
-      "HUF": 0.0029214399,
-      "IDR": 0.0000543205,
-      "ILS": 0.3026094202,
-      "IMP": 1.2800192602,
-      "INR": 0.0107716793,
-      "IQD": 0.0006604897,
+      "ETB": 0.0061946906,
+      "EUR": 1.0693501212,
+      "FJD": 0.4316435379,
+      "FKP": 1.2799279343,
+      "GBP": 1.2799279343,
+      "GEL": 0.387652503,
+      "GGP": 1.2799279343,
+      "GHS": 0.0832719563,
+      "GIP": 1.2799279343,
+      "GMD": 0.0134420602,
+      "GNF": 0.000111457,
+      "GTQ": 0.1306292326,
+      "GYD": 0.0047796532,
+      "HKD": 0.1275995243,
+      "HNL": 0.0372438048,
+      "HRK": 0.1419271513,
+      "HTG": 0.0076157003,
+      "HUF": 0.0029218763,
+      "IDR": 0.0000542982,
+      "ILS": 0.3026662228,
+      "IMP": 1.2799279343,
+      "INR": 0.01076864,
+      "IQD": 0.0006603884,
       "IRR": 4.8834325e-7,
-      "ISK": 0.007869008,
-      "JEP": 1.2800192602,
-      "JMD": 0.0063132156,
+      "ISK": 0.0078699843,
+      "JEP": 1.2799279343,
+      "JMD": 0.0063125727,
       "JOD": 1.4104372355,
-      "JPY": 0.0061772135,
-      "KES": 0.0076922459,
+      "JPY": 0.006175883,
+      "KES": 0.0076929077,
       "KGS": 0.0114339883,
-      "KHR": 0.0002455122,
-      "KMF": 0.002175006,
+      "KHR": 0.0002455418,
+      "KMF": 0.0021736183,
       "KPW": 0.0011109408,
-      "KRW": 0.0007501033,
-      "KWD": 3.1977449973,
-      "KYD": 1.2030919839,
-      "KZT": 0.002193444,
-      "LAK": 0.0000442072,
-      "LBP": 0.0000112126,
-      "LKR": 0.0029998609,
-      "LRD": 0.0062097037,
-      "LSL": 0.0564155027,
-      "LTL": 0.3099029204,
-      "LVL": 1.522528178,
-      "LYD": 0.1529542815,
-      "MAD": 0.0971950156,
-      "MDL": 0.0534318324,
-      "MGA": 0.0002157569,
-      "MKD": 0.0174341014,
-      "MMK": 0.0004763466,
-      "MNT": 0.0002754897,
-      "MOP": 0.1238876974,
-      "MRU": 0.0244795019,
-      "MUR": 0.0210798767,
-      "MVR": 0.0647563623,
-      "MWK": 0.0005770354,
-      "MXN": 0.0503345882,
-      "MYR": 0.2406158126,
-      "MZN": 0.01566568,
-      "NAD": 0.0564155027,
-      "NGN": 0.0007176866,
-      "NIO": 0.0271747353,
-      "NOK": 0.1004276447,
-      "NPR": 0.0067291453,
+      "KRW": 0.0007500284,
+      "KWD": 3.1972332198,
+      "KYD": 1.2029780964,
+      "KZT": 0.002193169,
+      "LAK": 0.0000441528,
+      "LBP": 0.0000112391,
+      "LKR": 0.0029987012,
+      "LRD": 0.0062102428,
+      "LSL": 0.0564088226,
+      "LTL": 0.3097052019,
+      "LVL": 1.5215568031,
+      "LYD": 0.1529216469,
+      "MAD": 0.0971958803,
+      "MDL": 0.0534272822,
+      "MGA": 0.0002157471,
+      "MKD": 0.0174304043,
+      "MMK": 0.0004763154,
+      "MNT": 0.000275513,
+      "MOP": 0.1238830333,
+      "MRU": 0.0244835686,
+      "MUR": 0.0210795862,
+      "MVR": 0.0647571483,
+      "MWK": 0.0005768731,
+      "MXN": 0.0503533236,
+      "MYR": 0.2405405036,
+      "MZN": 0.0156635714,
+      "NAD": 0.0564088226,
+      "NGN": 0.0007175317,
+      "NIO": 0.0271677133,
+      "NOK": 0.1004247382,
+      "NPR": 0.0067272466,
       "NTD": 0.0337206,
-      "NZD": 0.5395915462,
-      "OMR": 2.6074130922,
+      "NZD": 0.5390716101,
+      "OMR": 2.6070145381,
       "PAB": 1,
-      "PEN": 0.2863930631,
-      "PGK": 0.2210227229,
-      "PHP": 0.0156054024,
-      "PKR": 0.0036193488,
-      "PLN": 0.2417722274,
-      "PYG": 0.0001618345,
+      "PEN": 0.2864015736,
+      "PGK": 0.220972019,
+      "PHP": 0.0156024201,
+      "PKR": 0.0036177121,
+      "PLN": 0.2417324764,
+      "PYG": 0.0001617518,
       "QAR": 0.2747252747,
-      "RON": 0.2002129991,
-      "RSD": 0.009113489,
+      "RON": 0.2001658613,
+      "RSD": 0.0091116433,
       "RUB": 0.0121966093426,
-      "RWF": 0.0006768474,
+      "RWF": 0.0006767505,
       "SAR": 0.2666666667,
       "SBD": 0.1219363248,
-      "SCR": 0.0687037392,
-      "SDG": 0.0016661543,
-      "SEK": 0.0953137991,
-      "SGD": 0.7698009258,
-      "SHP": 1.2800192602,
-      "SKK": 0.0355185821,
+      "SCR": 0.0687117543,
+      "SDG": 0.0016661896,
+      "SEK": 0.0953143766,
+      "SGD": 0.7697565926,
+      "SHP": 1.2799279343,
+      "SKK": 0.0354959212,
       "SLE": 0.0422029982,
       "SLL": 0.0000440506,
-      "SOS": 0.001804622,
+      "SOS": 0.0018048256,
       "SPL": 6.000000024,
-      "SRD": 0.0267070088,
-      "STN": 0.0432864172,
+      "SRD": 0.0267056992,
+      "STN": 0.0432877256,
       "SVC": 0.1142857143,
       "SYP": 0.0082304526749,
-      "SZL": 0.0564155027,
-      "THB": 0.0294436091,
-      "TJS": 0.1080590152,
-      "TMT": 0.284945937,
-      "TND": 0.3235991224,
-      "TOP": 0.4035058559,
-      "TRY": 0.0193772068,
-      "TTD": 0.1472769162,
-      "TVD": 0.6521363204,
-      "TWD": 0.0303013052,
-      "TZS": 0.0003557681,
-      "UAH": 0.0222035463,
-      "UGX": 0.0002312421,
+      "SZL": 0.0564088226,
+      "THB": 0.0294412177,
+      "TJS": 0.1080586385,
+      "TMT": 0.2849364139,
+      "TND": 0.3235677771,
+      "TOP": 0.4035031073,
+      "TRY": 0.0193770938,
+      "TTD": 0.14726791,
+      "TVD": 0.652059808,
+      "TWD": 0.0302915399,
+      "TZS": 0.0003556459,
+      "UAH": 0.0221913143,
+      "UGX": 0.0002311661,
       "USD": 1,
-      "UYU": 0.0240987553,
-      "UZS": 0.0000828691,
-      "VED": 0.0010560977,
+      "UYU": 0.024099684,
+      "UZS": 0.0000828158,
+      "VED": 0.001056213,
       "VEF": 2.77168e-7,
-      "VES": 0.0010560977,
-      "VND": 0.0000384073,
-      "VUV": 0.0080988476,
-      "WST": 0.350801718,
-      "XAF": 0.0016312545,
-      "XCD": 0.3694066588,
+      "VES": 0.001056213,
+      "VND": 0.0000384392,
+      "VUV": 0.0080971233,
+      "WST": 0.3508016896,
+      "XAF": 0.0016302138,
+      "XCD": 0.3694137205,
       "XDR": 1.3286798093,
-      "XOF": 0.0016312545,
-      "XPF": 0.0089668749,
-      "YER": 0.0042299601,
-      "ZAR": 0.0564155027,
-      "ZMW": 0.0438598298,
+      "XOF": 0.0016302138,
+      "XPF": 0.008961154,
+      "YER": 0.0042291408,
+      "ZAR": 0.0564088226,
+      "ZMW": 0.0438598267,
       "ZWD": 0.00276319,
       "ZWL": 0.0000150725
     },
     "unitsPerUsd": {
-      "TRY": 51.60702521892887,
-      "EUR": 0.93455078828338,
-      "INR": 92.83603532459419,
+      "TRY": 51.60732617189478,
+      "EUR": 0.9351474135317094,
+      "INR": 92.86223701414478,
       "AED": 3.6725000000514147,
       "SAR": 3.74999999953125,
-      "GBP": 0.7812382446837185,
-      "CHF": 0.8628982368329483
+      "GBP": 0.7812939878891741,
+      "CHF": 0.8628387482966566
     }
   },
   "tr": {
@@ -289,8 +289,8 @@
     "eur": 55.0823,
     "gbp": 65.708,
     "stale": false,
-    "sourceUpdatedAt": "2026-12-27T20:30:01.000Z",
-    "dayStart": "2026-12-27",
+    "sourceUpdatedAt": "2026-12-27T21:00:02.000Z",
+    "dayStart": "2026-12-28",
     "symbols": [
       {
         "symbol": "PARUSD",
@@ -303,8 +303,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 117.7701,
-        "dayHigh": 117.7965,
-        "dayLow": 117.7655
+        "dayHigh": 117.7701,
+        "dayLow": 117.7701
       },
       {
         "symbol": "ALTIN",
@@ -317,7 +317,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 6060.87,
-        "dayHigh": 6063.17,
+        "dayHigh": 6060.87,
         "dayLow": 6060.87
       },
       {
@@ -332,7 +332,7 @@
         "dayChangePct": 0,
         "dayOpen": 109.7211,
         "dayHigh": 109.7211,
-        "dayLow": 109.6699
+        "dayLow": 109.7211
       },
       {
         "symbol": "PARGBP",
@@ -345,8 +345,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 91.9993,
-        "dayHigh": 92.0073,
-        "dayLow": 91.9831
+        "dayHigh": 91.9993,
+        "dayLow": 91.9993
       },
       {
         "symbol": "PARCHF",
@@ -359,7 +359,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 103.2095,
-        "dayHigh": 103.2489,
+        "dayHigh": 103.2095,
         "dayLow": 103.2095
       },
       {
@@ -373,7 +373,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 3636.73,
-        "dayHigh": 3637.14,
+        "dayHigh": 3636.73,
         "dayLow": 3636.73
       },
       {
@@ -388,7 +388,7 @@
         "dayChangePct": 0,
         "dayOpen": 78.8628,
         "dayHigh": 78.8628,
-        "dayLow": 78.8624
+        "dayLow": 78.8628
       },
       {
         "symbol": "XAGUSD",
@@ -401,7 +401,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 42.6214,
-        "dayHigh": 42.6374,
+        "dayHigh": 42.6214,
         "dayLow": 42.6214
       },
       {
@@ -415,7 +415,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 1.338209,
-        "dayHigh": 1.338677,
+        "dayHigh": 1.338209,
         "dayLow": 1.338209
       },
       {
@@ -430,7 +430,7 @@
         "dayChangePct": 0,
         "dayOpen": 69.048,
         "dayHigh": 69.048,
-        "dayLow": 69.0019
+        "dayLow": 69.048
       },
       {
         "symbol": "AUDTRY",
@@ -444,7 +444,7 @@
         "dayChangePct": 0,
         "dayOpen": 32.8304,
         "dayHigh": 32.8304,
-        "dayLow": 32.8032
+        "dayLow": 32.8304
       },
       {
         "symbol": "USDTRY",
@@ -458,7 +458,7 @@
         "dayChangePct": 0,
         "dayOpen": 51.5585,
         "dayHigh": 51.5585,
-        "dayLow": 51.541
+        "dayLow": 51.5585
       },
       {
         "symbol": "EURTRY",
@@ -471,7 +471,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 55.0823,
-        "dayHigh": 55.2268,
+        "dayHigh": 55.0823,
         "dayLow": 55.0823
       },
       {
@@ -486,7 +486,7 @@
         "dayChangePct": 0,
         "dayOpen": 65.708,
         "dayHigh": 65.708,
-        "dayLow": 65.6121
+        "dayLow": 65.708
       },
       {
         "symbol": "CADTRY",
@@ -500,7 +500,7 @@
         "dayChangePct": 0,
         "dayOpen": 35.6167,
         "dayHigh": 35.6167,
-        "dayLow": 35.6066
+        "dayLow": 35.6167
       },
       {
         "symbol": "CHFTRY",
@@ -514,7 +514,7 @@
         "dayChangePct": 0,
         "dayOpen": 59.2671,
         "dayHigh": 59.2671,
-        "dayLow": 59.2511
+        "dayLow": 59.2671
       },
       {
         "symbol": "SARTRY",
@@ -528,7 +528,7 @@
         "dayChangePct": 0,
         "dayOpen": 13.6078,
         "dayHigh": 13.6078,
-        "dayLow": 13.5992
+        "dayLow": 13.6078
       },
       {
         "symbol": "JPYTRY",
@@ -542,7 +542,7 @@
         "dayChangePct": 0,
         "dayOpen": 0.314419,
         "dayHigh": 0.314419,
-        "dayLow": 0.314294
+        "dayLow": 0.314419
       },
       {
         "symbol": "NOKTRY",
@@ -556,7 +556,7 @@
         "dayChangePct": 0,
         "dayOpen": 3.712202,
         "dayHigh": 3.712202,
-        "dayLow": 3.709294
+        "dayLow": 3.712202
       },
       {
         "symbol": "SEKTRY",
@@ -569,7 +569,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 3.561618,
-        "dayHigh": 3.563314,
+        "dayHigh": 3.561618,
         "dayLow": 3.561618
       },
       {
@@ -584,7 +584,7 @@
         "dayChangePct": 0,
         "dayOpen": 1.566574,
         "dayHigh": 1.566574,
-        "dayLow": 1.565635
+        "dayLow": 1.566574
       },
       {
         "symbol": "EURUSD",
@@ -597,7 +597,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 1.068345,
-        "dayHigh": 1.071224,
+        "dayHigh": 1.068345,
         "dayLow": 1.068345
       },
       {
@@ -612,7 +612,7 @@
         "dayChangePct": 0,
         "dayOpen": 1.274273,
         "dayHigh": 1.274273,
-        "dayLow": 1.272749
+        "dayLow": 1.274273
       },
       {
         "symbol": "USDCHF",
@@ -625,8 +625,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 0.863518,
-        "dayHigh": 0.863621,
-        "dayLow": 0.863378
+        "dayHigh": 0.863518,
+        "dayLow": 0.863518
       },
       {
         "symbol": "USDCAD",
@@ -639,7 +639,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 1.439412,
-        "dayHigh": 1.439665,
+        "dayHigh": 1.439412,
         "dayLow": 1.439412
       },
       {
@@ -654,7 +654,7 @@
         "dayChangePct": 0,
         "dayOpen": 0.636598,
         "dayHigh": 0.636598,
-        "dayLow": 0.636218
+        "dayLow": 0.636598
       },
       {
         "symbol": "USDSAR",
@@ -667,7 +667,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 3.710105,
-        "dayHigh": 3.710277,
+        "dayHigh": 3.710105,
         "dayLow": 3.710105
       },
       {
@@ -681,8 +681,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 161.9158,
-        "dayHigh": 161.9621,
-        "dayLow": 161.8686
+        "dayHigh": 161.9158,
+        "dayLow": 161.9158
       },
       {
         "symbol": "USDNOK",
@@ -695,7 +695,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 9.986608,
-        "dayHigh": 9.992765,
+        "dayHigh": 9.986608,
         "dayLow": 9.986608
       },
       {
@@ -710,7 +710,7 @@
         "dayChangePct": 0,
         "dayOpen": 10.5387,
         "dayHigh": 10.5387,
-        "dayLow": 10.5284
+        "dayLow": 10.5387
       },
       {
         "symbol": "USDDKK",
@@ -724,7 +724,7 @@
         "dayChangePct": 0,
         "dayOpen": 7.132802,
         "dayHigh": 7.132802,
-        "dayLow": 7.132294
+        "dayLow": 7.132802
       },
       {
         "symbol": "XAUEUR",
@@ -738,7 +738,7 @@
         "dayChangePct": 0,
         "dayOpen": 3399.48,
         "dayHigh": 3399.48,
-        "dayLow": 3390.85
+        "dayLow": 3399.48
       },
       {
         "symbol": "XPTUSD",
@@ -751,7 +751,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 1385.41,
-        "dayHigh": 1386.64,
+        "dayHigh": 1385.41,
         "dayLow": 1385.41
       },
       {
@@ -765,7 +765,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 933.8849,
-        "dayHigh": 934.7013,
+        "dayHigh": 933.8849,
         "dayLow": 933.8849
       },
       {
@@ -779,7 +779,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 39479.15,
-        "dayHigh": 39547.48,
+        "dayHigh": 39479.15,
         "dayLow": 39479.15
       },
       {
@@ -793,7 +793,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 19782.53,
-        "dayHigh": 19794.13,
+        "dayHigh": 19782.53,
         "dayLow": 19782.53
       },
       {
@@ -807,8 +807,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 462.2616,
-        "dayHigh": 462.3019,
-        "dayLow": 462.1802
+        "dayHigh": 462.2616,
+        "dayLow": 462.2616
       },
       {
         "symbol": "10 Gr Gram Altın",
@@ -821,8 +821,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 1183.5,
-        "dayHigh": 1183.77,
-        "dayLow": 1183.45
+        "dayHigh": 1183.5,
+        "dayLow": 1183.5
       },
       {
         "symbol": "20 Gr Gram Altın",
@@ -835,8 +835,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 1849.05,
-        "dayHigh": 1849.21,
-        "dayLow": 1848.72
+        "dayHigh": 1849.05,
+        "dayLow": 1849.05
       },
       {
         "symbol": "50 Gr Gram Altın",
@@ -849,8 +849,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 4622.62,
-        "dayHigh": 4623.02,
-        "dayLow": 4621.8
+        "dayHigh": 4622.62,
+        "dayLow": 4622.62
       },
       {
         "symbol": "100 Gr Gram Altın",
@@ -863,8 +863,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 9245.23,
-        "dayHigh": 9246.04,
-        "dayLow": 9243.6
+        "dayHigh": 9245.23,
+        "dayLow": 9245.23
       },
       {
         "symbol": "XAUUSDS",
@@ -877,7 +877,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 3636.73,
-        "dayHigh": 3637.14,
+        "dayHigh": 3636.73,
         "dayLow": 3636.73
       },
       {
@@ -905,7 +905,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 1.079469,
-        "dayHigh": 1.07976,
+        "dayHigh": 1.079469,
         "dayLow": 1.079469
       },
       {
@@ -919,7 +919,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 42.321,
-        "dayHigh": 42.4123,
+        "dayHigh": 42.321,
         "dayLow": 42.321
       },
       {
@@ -934,7 +934,7 @@
         "dayChangePct": 0,
         "dayOpen": 51.5585,
         "dayHigh": 51.5585,
-        "dayLow": 51.5411
+        "dayLow": 51.5585
       },
       {
         "symbol": "FARKEUR",
@@ -961,8 +961,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 20.1901,
-        "dayHigh": 20.1942,
-        "dayLow": 20.1888
+        "dayHigh": 20.1901,
+        "dayLow": 20.1901
       },
       {
         "symbol": "EURGBP",
@@ -975,7 +975,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 0.835445,
-        "dayHigh": 0.838608,
+        "dayHigh": 0.835445,
         "dayLow": 0.835445
       },
       {
@@ -989,7 +989,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 0.923614,
-        "dayHigh": 0.926274,
+        "dayHigh": 0.923614,
         "dayLow": 0.923614
       },
       {
@@ -1017,8 +1017,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 6060.5,
-        "dayHigh": 6061.66,
-        "dayLow": 6060.06
+        "dayHigh": 6060.5,
+        "dayLow": 6060.5
       },
       {
         "symbol": "BANKAUSD",
@@ -1032,7 +1032,7 @@
         "dayChangePct": 0,
         "dayOpen": 51.5629,
         "dayHigh": 51.5629,
-        "dayLow": 51.5393
+        "dayLow": 51.5629
       },
       {
         "symbol": "AYAR22",
@@ -1045,7 +1045,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 5509.98,
-        "dayHigh": 5515.51,
+        "dayHigh": 5509.98,
         "dayLow": 5509.98
       },
       {
@@ -1059,7 +1059,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 6030.26,
-        "dayHigh": 6032.67,
+        "dayHigh": 6030.26,
         "dayLow": 6030.26
       },
       {
@@ -1074,7 +1074,7 @@
         "dayChangePct": 0,
         "dayOpen": 9837.38,
         "dayHigh": 9837.38,
-        "dayLow": 9819.7
+        "dayLow": 9837.38
       },
       {
         "symbol": "CEYREK_ESKI",
@@ -1088,7 +1088,7 @@
         "dayChangePct": 0,
         "dayOpen": 9837.38,
         "dayHigh": 9837.38,
-        "dayLow": 9819.7
+        "dayLow": 9837.38
       },
       {
         "symbol": "YARIM_YENI",
@@ -1102,7 +1102,7 @@
         "dayChangePct": 0,
         "dayOpen": 19536.86,
         "dayHigh": 19536.86,
-        "dayLow": 19517.76
+        "dayLow": 19536.86
       },
       {
         "symbol": "YARIM_ESKI",
@@ -1116,7 +1116,7 @@
         "dayChangePct": 0,
         "dayOpen": 19507.81,
         "dayHigh": 19507.81,
-        "dayLow": 19487.65
+        "dayLow": 19507.81
       },
       {
         "symbol": "TEK_YENI",
@@ -1129,7 +1129,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 39173.7,
-        "dayHigh": 39227.4,
+        "dayHigh": 39173.7,
         "dayLow": 39173.7
       },
       {
@@ -1143,7 +1143,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 39056.68,
-        "dayHigh": 39107.19,
+        "dayHigh": 39056.68,
         "dayLow": 39056.68
       },
       {
@@ -1157,7 +1157,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 40411.84,
-        "dayHigh": 40470.31,
+        "dayHigh": 40411.84,
         "dayLow": 40411.84
       },
       {
@@ -1171,7 +1171,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 40147.07,
-        "dayHigh": 40199.76,
+        "dayHigh": 40147.07,
         "dayLow": 40147.07
       },
       {
@@ -1185,7 +1185,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 201261,
-        "dayHigh": 201897.53,
+        "dayHigh": 201261,
         "dayLow": 201261
       },
       {
@@ -1199,7 +1199,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 200656.54,
-        "dayHigh": 201291.18,
+        "dayHigh": 200656.54,
         "dayLow": 200656.54
       },
       {
@@ -1213,7 +1213,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 97518.69,
-        "dayHigh": 97614.15,
+        "dayHigh": 97518.69,
         "dayLow": 97518.69
       },
       {
@@ -1227,7 +1227,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 97404.66,
-        "dayHigh": 97494.45,
+        "dayHigh": 97404.66,
         "dayLow": 97404.66
       },
       {
@@ -1241,7 +1241,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 3304.47,
-        "dayHigh": 3306.1,
+        "dayHigh": 3304.47,
         "dayLow": 3304.47
       },
       {
@@ -1255,7 +1255,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 3636.69,
-        "dayHigh": 3637.33,
+        "dayHigh": 3636.69,
         "dayLow": 3636.69
       },
       {
@@ -1269,7 +1269,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 120.1208,
-        "dayHigh": 120.1787,
+        "dayHigh": 120.1208,
         "dayLow": 120.1208
       },
       {
@@ -1283,7 +1283,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 119521.46,
-        "dayHigh": 119580.37,
+        "dayHigh": 119521.46,
         "dayLow": 119521.46
       },
       {
@@ -1298,7 +1298,7 @@
         "dayChangePct": 0,
         "dayOpen": 69.0369,
         "dayHigh": 69.0369,
-        "dayLow": 68.998
+        "dayLow": 69.0369
       },
       {
         "symbol": "GUMUSUSD",
@@ -1311,7 +1311,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 1328.65,
-        "dayHigh": 1331.74,
+        "dayHigh": 1328.65,
         "dayLow": 1328.65
       },
       {
@@ -1325,8 +1325,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 111355.09,
-        "dayHigh": 111360.01,
-        "dayLow": 111330.7
+        "dayHigh": 111355.09,
+        "dayLow": 111355.09
       },
       {
         "symbol": "OMRUSD",
@@ -1339,8 +1339,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 2.588435,
-        "dayHigh": 2.589395,
-        "dayLow": 2.588151
+        "dayHigh": 2.588435,
+        "dayLow": 2.588435
       },
       {
         "symbol": "AEDUSD",
@@ -1354,7 +1354,7 @@
         "dayChangePct": 0,
         "dayOpen": 3.885116,
         "dayHigh": 3.885116,
-        "dayLow": 3.885111
+        "dayLow": 3.885116
       },
       {
         "symbol": "KWDUSD",
@@ -1368,7 +1368,7 @@
         "dayChangePct": 0,
         "dayOpen": 3.077696,
         "dayHigh": 3.077696,
-        "dayLow": 3.077488
+        "dayLow": 3.077696
       },
       {
         "symbol": "JODTRY",
@@ -1382,7 +1382,7 @@
         "dayChangePct": 0,
         "dayOpen": 70.1185,
         "dayHigh": 70.1185,
-        "dayLow": 70.0948
+        "dayLow": 70.1185
       },
       {
         "symbol": "USDILS",
@@ -1395,7 +1395,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 3.36043,
-        "dayHigh": 3.3777,
+        "dayHigh": 3.36043,
         "dayLow": 3.36043
       },
       {
@@ -1410,7 +1410,7 @@
         "dayChangePct": 0,
         "dayOpen": 8.751684,
         "dayHigh": 8.751684,
-        "dayLow": 8.748999
+        "dayLow": 8.751684
       },
       {
         "symbol": "OMRTRY",
@@ -1423,8 +1423,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 117.491,
-        "dayHigh": 117.5156,
-        "dayLow": 117.4283
+        "dayHigh": 117.491,
+        "dayLow": 117.491
       },
       {
         "symbol": "USDQAR",
@@ -1437,7 +1437,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 3.653978,
-        "dayHigh": 3.6595,
+        "dayHigh": 3.653978,
         "dayLow": 3.653978
       },
       {
@@ -1466,7 +1466,7 @@
         "dayChangePct": 0,
         "dayOpen": 158.6823,
         "dayHigh": 158.6823,
-        "dayLow": 158.6183
+        "dayLow": 158.6823
       },
       {
         "symbol": "ILSTRY",
@@ -1480,7 +1480,7 @@
         "dayChangePct": 0,
         "dayOpen": 15.653,
         "dayHigh": 15.653,
-        "dayLow": 15.5705
+        "dayLow": 15.653
       },
       {
         "symbol": "MADTRY",
@@ -1493,8 +1493,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 5.233931,
-        "dayHigh": 5.2343,
-        "dayLow": 5.233315
+        "dayHigh": 5.233931,
+        "dayLow": 5.233931
       },
       {
         "symbol": "DS_XUSD",
@@ -1508,7 +1508,7 @@
         "dayChangePct": 0,
         "dayOpen": 51.5043,
         "dayHigh": 51.5043,
-        "dayLow": 51.4825
+        "dayLow": 51.5043
       },
       {
         "symbol": "DS_USDSAR",
@@ -1521,7 +1521,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 3.713951,
-        "dayHigh": 3.715,
+        "dayHigh": 3.713951,
         "dayLow": 3.713951
       },
       {
@@ -1536,7 +1536,7 @@
         "dayChangePct": 0,
         "dayOpen": 72.654,
         "dayHigh": 72.654,
-        "dayLow": 72.4861
+        "dayLow": 72.654
       },
       {
         "symbol": "DS_USDDKK",
@@ -1549,7 +1549,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 7.118939,
-        "dayHigh": 7.121526,
+        "dayHigh": 7.118939,
         "dayLow": 7.118939
       },
       {
@@ -1563,8 +1563,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 161.7799,
-        "dayHigh": 161.8365,
-        "dayLow": 161.7431
+        "dayHigh": 161.7799,
+        "dayLow": 161.7799
       },
       {
         "symbol": "DS_USDNOK",
@@ -1577,7 +1577,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 9.891588,
-        "dayHigh": 9.897425,
+        "dayHigh": 9.891588,
         "dayLow": 9.891588
       },
       {
@@ -1591,8 +1591,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 10.4661,
-        "dayHigh": 10.4678,
-        "dayLow": 10.4627
+        "dayHigh": 10.4661,
+        "dayLow": 10.4661
       },
       {
         "symbol": "DS_USDCHF",
@@ -1605,8 +1605,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 0.85985,
-        "dayHigh": 0.859882,
-        "dayLow": 0.85964
+        "dayHigh": 0.85985,
+        "dayLow": 0.85985
       },
       {
         "symbol": "DS_GBPUSD",
@@ -1620,7 +1620,7 @@
         "dayChangePct": 0,
         "dayOpen": 1.27977,
         "dayHigh": 1.27977,
-        "dayLow": 1.278146
+        "dayLow": 1.27977
       },
       {
         "symbol": "DS_AUDUSD",
@@ -1634,7 +1634,7 @@
         "dayChangePct": 0,
         "dayOpen": 0.641383,
         "dayHigh": 0.641383,
-        "dayLow": 0.641048
+        "dayLow": 0.641383
       },
       {
         "symbol": "DS_USDCAD",
@@ -1647,7 +1647,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 1.43722,
-        "dayHigh": 1.437817,
+        "dayHigh": 1.43722,
         "dayLow": 1.43722
       },
       {
@@ -1662,7 +1662,7 @@
         "dayChangePct": 0,
         "dayOpen": 65.9078,
         "dayHigh": 65.9078,
-        "dayLow": 65.7962
+        "dayLow": 65.9078
       },
       {
         "symbol": "DS_AUDTRY",
@@ -1676,7 +1676,7 @@
         "dayChangePct": 0,
         "dayOpen": 33.0343,
         "dayHigh": 33.0343,
-        "dayLow": 33.003
+        "dayLow": 33.0343
       },
       {
         "symbol": "DS_SARTRY",
@@ -1690,7 +1690,7 @@
         "dayChangePct": 0,
         "dayOpen": 13.5755,
         "dayHigh": 13.5755,
-        "dayLow": 13.5659
+        "dayLow": 13.5755
       },
       {
         "symbol": "DS_JPYTRY",
@@ -1704,7 +1704,7 @@
         "dayChangePct": 0,
         "dayOpen": 0.31437,
         "dayHigh": 0.31437,
-        "dayLow": 0.31421
+        "dayLow": 0.31437
       },
       {
         "symbol": "DS_NOKTRY",
@@ -1718,7 +1718,7 @@
         "dayChangePct": 0,
         "dayOpen": 4.467897,
         "dayHigh": 4.467897,
-        "dayLow": 4.464094
+        "dayLow": 4.467897
       },
       {
         "symbol": "DS_SEKTRY",
@@ -1732,7 +1732,7 @@
         "dayChangePct": 0,
         "dayOpen": 3.835447,
         "dayHigh": 3.835447,
-        "dayLow": 3.834199
+        "dayLow": 3.835447
       },
       {
         "symbol": "DS_CADTRY",
@@ -1746,7 +1746,7 @@
         "dayChangePct": 0,
         "dayOpen": 35.6336,
         "dayHigh": 35.6336,
-        "dayLow": 35.6084
+        "dayLow": 35.6336
       },
       {
         "symbol": "DS_DKKTRY",
@@ -1760,7 +1760,7 @@
         "dayChangePct": 0,
         "dayOpen": 1.565159,
         "dayHigh": 1.565159,
-        "dayLow": 1.563942
+        "dayLow": 1.565159
       },
       {
         "symbol": "DS_CHFTRY",
@@ -1774,7 +1774,7 @@
         "dayChangePct": 0,
         "dayOpen": 59.4455,
         "dayHigh": 59.4455,
-        "dayLow": 59.4337
+        "dayLow": 59.4455
       },
       {
         "symbol": "DS_KULCEALTIN",
@@ -1788,7 +1788,7 @@
         "dayChangePct": 0,
         "dayOpen": 6054.06,
         "dayHigh": 6054.06,
-        "dayLow": 6050.33
+        "dayLow": 6054.06
       },
       {
         "symbol": "DS_EURUSD",
@@ -1801,7 +1801,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 1.070331,
-        "dayHigh": 1.072715,
+        "dayHigh": 1.070331,
         "dayLow": 1.070331
       },
       {
@@ -1815,7 +1815,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 0.921697,
-        "dayHigh": 0.923785,
+        "dayHigh": 0.921697,
         "dayLow": 0.921697
       },
       {
@@ -1830,7 +1830,7 @@
         "dayChangePct": 0,
         "dayOpen": 1379.76,
         "dayHigh": 1379.76,
-        "dayLow": 1379.5
+        "dayLow": 1379.76
       },
       {
         "symbol": "DS_USDTRY",
@@ -1844,7 +1844,7 @@
         "dayChangePct": 0,
         "dayOpen": 51.5043,
         "dayHigh": 51.5043,
-        "dayLow": 51.4825
+        "dayLow": 51.5043
       },
       {
         "symbol": "DS_ALTIN",
@@ -1858,7 +1858,7 @@
         "dayChangePct": 0,
         "dayOpen": 6084.48,
         "dayHigh": 6084.48,
-        "dayLow": 6080.73
+        "dayLow": 6084.48
       },
       {
         "symbol": "DS_BANKAALTIN",
@@ -1872,7 +1872,7 @@
         "dayChangePct": 0,
         "dayOpen": 6087.79,
         "dayHigh": 6087.79,
-        "dayLow": 6084.05
+        "dayLow": 6087.79
       },
       {
         "symbol": "DS_XAUXAG",
@@ -1885,7 +1885,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 78.4889,
-        "dayHigh": 78.6264,
+        "dayHigh": 78.4889,
         "dayLow": 78.4889
       },
       {
@@ -1900,7 +1900,7 @@
         "dayChangePct": 0,
         "dayOpen": 43.0613,
         "dayHigh": 43.0613,
-        "dayLow": 42.9661
+        "dayLow": 43.0613
       },
       {
         "symbol": "DS_EURTRY",
@@ -1913,7 +1913,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 55.125,
-        "dayHigh": 55.2389,
+        "dayHigh": 55.125,
         "dayLow": 55.125
       },
       {
@@ -1928,7 +1928,7 @@
         "dayChangePct": 0,
         "dayOpen": 51.5407,
         "dayHigh": 51.5407,
-        "dayLow": 51.5188
+        "dayLow": 51.5407
       },
       {
         "symbol": "DS_XPDUSD",
@@ -1942,7 +1942,7 @@
         "dayChangePct": 0,
         "dayOpen": 935.5109,
         "dayHigh": 935.5109,
-        "dayLow": 934.3846
+        "dayLow": 935.5109
       },
       {
         "symbol": "DS_PLATIN",
@@ -1955,7 +1955,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 39298.66,
-        "dayHigh": 39320.18,
+        "dayHigh": 39298.66,
         "dayLow": 39298.66
       },
       {
@@ -1970,7 +1970,7 @@
         "dayChangePct": 0,
         "dayOpen": 19820.15,
         "dayHigh": 19820.15,
-        "dayLow": 19763.07
+        "dayLow": 19820.15
       },
       {
         "symbol": "DS_XAUEUR",
@@ -1984,7 +1984,7 @@
         "dayChangePct": 0,
         "dayOpen": 3406.09,
         "dayHigh": 3406.09,
-        "dayLow": 3396.94
+        "dayLow": 3406.09
       },
       {
         "symbol": "DS_EURGBP",
@@ -1997,7 +1997,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 0.833489,
-        "dayHigh": 0.83639,
+        "dayHigh": 0.833489,
         "dayLow": 0.833489
       },
       {
@@ -2012,7 +2012,7 @@
         "dayChangePct": 0,
         "dayOpen": 93905.16,
         "dayHigh": 93905.16,
-        "dayLow": 93865.32
+        "dayLow": 93905.16
       },
       {
         "symbol": "DS_EURPURE",
@@ -2026,7 +2026,7 @@
         "dayChangePct": 0,
         "dayOpen": 112122.25,
         "dayHigh": 112122.25,
-        "dayLow": 112074.69
+        "dayLow": 112122.25
       },
       {
         "symbol": "DS_PAREUR",
@@ -2040,7 +2040,7 @@
         "dayChangePct": 0,
         "dayOpen": 111679.16,
         "dayHigh": 111679.16,
-        "dayLow": 111631.79
+        "dayLow": 111679.16
       },
       {
         "symbol": "DS_HAUGTRY",
@@ -2054,7 +2054,7 @@
         "dayChangePct": 0,
         "dayOpen": 68.6841,
         "dayHigh": 68.6841,
-        "dayLow": 68.6419
+        "dayLow": 68.6841
       },
       {
         "symbol": "DS_PARGBP",
@@ -2068,7 +2068,7 @@
         "dayChangePct": 0,
         "dayOpen": 93441.93,
         "dayHigh": 93441.93,
-        "dayLow": 93402.28
+        "dayLow": 93441.93
       },
       {
         "symbol": "DS_USDPURE",
@@ -2082,7 +2082,7 @@
         "dayChangePct": 0,
         "dayOpen": 120712.18,
         "dayHigh": 120712.18,
-        "dayLow": 120660.97
+        "dayLow": 120712.18
       },
       {
         "symbol": "DS_14AYAR",
@@ -2096,7 +2096,7 @@
         "dayChangePct": 0,
         "dayOpen": 3347.45,
         "dayHigh": 3347.45,
-        "dayLow": 3345.71
+        "dayLow": 3347.45
       },
       {
         "symbol": "DS_22AYAR",
@@ -2109,7 +2109,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 5531.43,
-        "dayHigh": 5532.94,
+        "dayHigh": 5531.43,
         "dayLow": 5531.43
       },
       {
@@ -2124,7 +2124,7 @@
         "dayChangePct": 0,
         "dayOpen": 1362.51,
         "dayHigh": 1362.51,
-        "dayLow": 1361.93
+        "dayLow": 1362.51
       },
       {
         "symbol": "DS_PARUSD",
@@ -2138,7 +2138,7 @@
         "dayChangePct": 0,
         "dayOpen": 120107.97,
         "dayHigh": 120107.97,
-        "dayLow": 120057.02
+        "dayLow": 120107.97
       },
       {
         "symbol": "DS_CEYREK_ESKI",
@@ -2152,7 +2152,7 @@
         "dayChangePct": 0,
         "dayOpen": 9753.11,
         "dayHigh": 9753.11,
-        "dayLow": 9729.2
+        "dayLow": 9753.11
       },
       {
         "symbol": "DS_CEYREK_YENI",
@@ -2166,7 +2166,7 @@
         "dayChangePct": 0,
         "dayOpen": 9771,
         "dayHigh": 9771,
-        "dayLow": 9747.05
+        "dayLow": 9771
       },
       {
         "symbol": "DS_YARIM_ESKI",
@@ -2180,7 +2180,7 @@
         "dayChangePct": 0,
         "dayOpen": 19492.17,
         "dayHigh": 19492.17,
-        "dayLow": 19458.4
+        "dayLow": 19492.17
       },
       {
         "symbol": "DS_YARIM_YENI",
@@ -2194,7 +2194,7 @@
         "dayChangePct": 0,
         "dayOpen": 19510.35,
         "dayHigh": 19510.35,
-        "dayLow": 19476.55
+        "dayLow": 19510.35
       },
       {
         "symbol": "DS_TEK_ESKI",
@@ -2207,7 +2207,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 38964.01,
-        "dayHigh": 38987.75,
+        "dayHigh": 38964.01,
         "dayLow": 38964.01
       },
       {
@@ -2221,7 +2221,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 38964.01,
-        "dayHigh": 38987.75,
+        "dayHigh": 38964.01,
         "dayLow": 38964.01
       },
       {
@@ -2235,7 +2235,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 40449.91,
-        "dayHigh": 40477.92,
+        "dayHigh": 40449.91,
         "dayLow": 40449.91
       },
       {
@@ -2249,7 +2249,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 40571.54,
-        "dayHigh": 40599.62,
+        "dayHigh": 40571.54,
         "dayLow": 40571.54
       },
       {
@@ -2263,8 +2263,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 97295.43,
-        "dayHigh": 97317.41,
-        "dayLow": 97291.79
+        "dayHigh": 97295.43,
+        "dayLow": 97295.43
       },
       {
         "symbol": "DS_GREMESE_YENI",
@@ -2277,8 +2277,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 97295.43,
-        "dayHigh": 97317.41,
-        "dayLow": 97291.79
+        "dayHigh": 97295.43,
+        "dayLow": 97295.43
       },
       {
         "symbol": "DS_ATA5_ESKI",
@@ -2291,7 +2291,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 200841.09,
-        "dayHigh": 201325.34,
+        "dayHigh": 200841.09,
         "dayLow": 200841.09
       },
       {
@@ -2305,7 +2305,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 201447.87,
-        "dayHigh": 201933.59,
+        "dayHigh": 201447.87,
         "dayLow": 201447.87
       },
       {
@@ -2319,7 +2319,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 2.852254,
-        "dayHigh": 2.866912,
+        "dayHigh": 2.852254,
         "dayLow": 2.852254
       },
       {
@@ -2334,7 +2334,7 @@
         "dayChangePct": 0,
         "dayOpen": 15.5192,
         "dayHigh": 15.5192,
-        "dayLow": 15.4374
+        "dayLow": 15.5192
       },
       {
         "symbol": "DS_THBTRY",
@@ -2347,7 +2347,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 1.532285,
-        "dayHigh": 1.538838,
+        "dayHigh": 1.532285,
         "dayLow": 1.532285
       },
       {
@@ -2362,7 +2362,7 @@
         "dayChangePct": 0,
         "dayOpen": 33.1146,
         "dayHigh": 33.1146,
-        "dayLow": 32.9683
+        "dayLow": 33.1146
       },
       {
         "symbol": "DS_IDRTRY",
@@ -2375,7 +2375,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 0.003,
-        "dayHigh": 0.003018,
+        "dayHigh": 0.003,
         "dayLow": 0.003
       },
       {
@@ -2390,7 +2390,7 @@
         "dayChangePct": 0,
         "dayOpen": 18367.55,
         "dayHigh": 18367.55,
-        "dayLow": 18249.24
+        "dayLow": 18367.55
       },
       {
         "symbol": "DS_INRTRY",
@@ -2404,7 +2404,7 @@
         "dayChangePct": 0,
         "dayOpen": 0.507771,
         "dayHigh": 0.507771,
-        "dayLow": 0.507313
+        "dayLow": 0.507771
       },
       {
         "symbol": "DS_USDINR",
@@ -2417,7 +2417,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 99.8864,
-        "dayHigh": 99.9458,
+        "dayHigh": 99.8864,
         "dayLow": 99.8864
       },
       {
@@ -2432,7 +2432,7 @@
         "dayChangePct": 0,
         "dayOpen": 2.410404,
         "dayHigh": 2.410404,
-        "dayLow": 2.407834
+        "dayLow": 2.410404
       },
       {
         "symbol": "DS_USDHKD",
@@ -2445,7 +2445,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 7.784471,
-        "dayHigh": 7.785883,
+        "dayHigh": 7.784471,
         "dayLow": 7.784471
       },
       {
@@ -2459,7 +2459,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 20.863,
-        "dayHigh": 20.8791,
+        "dayHigh": 20.863,
         "dayLow": 20.863
       },
       {
@@ -2474,7 +2474,7 @@
         "dayChangePct": 0,
         "dayOpen": 36.7889,
         "dayHigh": 36.7889,
-        "dayLow": 36.7662
+        "dayLow": 36.7889
       },
       {
         "symbol": "DS_USDSGD",
@@ -2487,7 +2487,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 1.339862,
-        "dayHigh": 1.340121,
+        "dayHigh": 1.339862,
         "dayLow": 1.339862
       },
       {
@@ -2502,7 +2502,7 @@
         "dayChangePct": 0,
         "dayOpen": 33.3047,
         "dayHigh": 33.3047,
-        "dayLow": 33.2905
+        "dayLow": 33.3047
       },
       {
         "symbol": "DS_SNOK",
@@ -2516,7 +2516,7 @@
         "dayChangePct": 0,
         "dayOpen": 4.967457,
         "dayHigh": 4.967457,
-        "dayLow": 4.96535
+        "dayLow": 4.967457
       },
       {
         "symbol": "DS_SAUD",
@@ -2530,7 +2530,7 @@
         "dayChangePct": 0,
         "dayOpen": 33.0429,
         "dayHigh": 33.0429,
-        "dayLow": 33.0289
+        "dayLow": 33.0429
       },
       {
         "symbol": "DS_SGBP",
@@ -2544,7 +2544,7 @@
         "dayChangePct": 0,
         "dayOpen": 61.7386,
         "dayHigh": 61.7386,
-        "dayLow": 61.7124
+        "dayLow": 61.7386
       },
       {
         "symbol": "DS_PLNTRY",
@@ -2558,7 +2558,7 @@
         "dayChangePct": 0,
         "dayOpen": 13.6432,
         "dayHigh": 13.6432,
-        "dayLow": 13.6068
+        "dayLow": 13.6432
       },
       {
         "symbol": "DS_USDPLN",
@@ -2571,7 +2571,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 3.675429,
-        "dayHigh": 3.684575,
+        "dayHigh": 3.675429,
         "dayLow": 3.675429
       },
       {
@@ -2585,8 +2585,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 3.059101,
-        "dayHigh": 3.059803,
-        "dayLow": 3.058757
+        "dayHigh": 3.059101,
+        "dayLow": 3.059101
       },
       {
         "symbol": "DS_USDZAR",
@@ -2600,7 +2600,7 @@
         "dayChangePct": 0,
         "dayOpen": 16.3323,
         "dayHigh": 16.3323,
-        "dayLow": 16.3259
+        "dayLow": 16.3323
       },
       {
         "symbol": "DS_RONTRY",
@@ -2613,7 +2613,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 11.1021,
-        "dayHigh": 11.1112,
+        "dayHigh": 11.1021,
         "dayLow": 11.1021
       },
       {
@@ -2628,7 +2628,7 @@
         "dayChangePct": 0,
         "dayOpen": 4.537866,
         "dayHigh": 4.537866,
-        "dayLow": 4.533407
+        "dayLow": 4.537866
       },
       {
         "symbol": "DS_HKDTRY",
@@ -2642,7 +2642,7 @@
         "dayChangePct": 0,
         "dayOpen": 6.215819,
         "dayHigh": 6.215819,
-        "dayLow": 6.212056
+        "dayLow": 6.215819
       },
       {
         "symbol": "DS_SJPY",
@@ -2656,7 +2656,7 @@
         "dayChangePct": 0,
         "dayOpen": 28.9319,
         "dayHigh": 28.9319,
-        "dayLow": 28.9196
+        "dayLow": 28.9319
       },
       {
         "symbol": "DS_MYRTRY",
@@ -2670,7 +2670,7 @@
         "dayChangePct": 0,
         "dayOpen": 12.2436,
         "dayHigh": 12.2436,
-        "dayLow": 12.2327
+        "dayLow": 12.2436
       },
       {
         "symbol": "DS_USDMYR",
@@ -2683,7 +2683,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 4.006749,
-        "dayHigh": 4.008857,
+        "dayHigh": 4.006749,
         "dayLow": 4.006749
       },
       {
@@ -2697,7 +2697,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 0.708735,
-        "dayHigh": 0.710262,
+        "dayHigh": 0.708735,
         "dayLow": 0.708735
       },
       {
@@ -2712,7 +2712,7 @@
         "dayChangePct": 0,
         "dayOpen": 10.2386,
         "dayHigh": 10.2386,
-        "dayLow": 10.222
+        "dayLow": 10.2386
       },
       {
         "symbol": "DS_USDBRL",
@@ -2725,7 +2725,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 4.912642,
-        "dayHigh": 4.918573,
+        "dayHigh": 4.912642,
         "dayLow": 4.912642
       },
       {
@@ -2740,7 +2740,7 @@
         "dayChangePct": 0,
         "dayOpen": 53.4227,
         "dayHigh": 53.4227,
-        "dayLow": 53.4001
+        "dayLow": 53.4227
       },
       {
         "symbol": "DS_SUSD",
@@ -2754,7 +2754,7 @@
         "dayChangePct": 0,
         "dayOpen": 45.7593,
         "dayHigh": 45.7593,
-        "dayLow": 45.7398
+        "dayLow": 45.7593
       },
       {
         "symbol": "DS_SGLDD",
@@ -2768,7 +2768,7 @@
         "dayChangePct": 0,
         "dayOpen": 150147.55,
         "dayHigh": 150147.55,
-        "dayLow": 150083.85
+        "dayLow": 150147.55
       },
       {
         "symbol": "DS_SGLDE",
@@ -2782,7 +2782,7 @@
         "dayChangePct": 0,
         "dayOpen": 127992.98,
         "dayHigh": 127992.98,
-        "dayLow": 127938.68
+        "dayLow": 127992.98
       },
       {
         "symbol": "DS_SGLD",
@@ -2796,7 +2796,7 @@
         "dayChangePct": 0,
         "dayOpen": 6852.46,
         "dayHigh": 6852.46,
-        "dayLow": 6849.55
+        "dayLow": 6852.46
       },
       {
         "symbol": "DS_KWDUSD",
@@ -2810,7 +2810,7 @@
         "dayChangePct": 0,
         "dayOpen": 3.195915,
         "dayHigh": 3.195915,
-        "dayLow": 3.195698
+        "dayLow": 3.195915
       },
       {
         "symbol": "DS_KWDTRY",
@@ -2824,7 +2824,7 @@
         "dayChangePct": 0,
         "dayOpen": 164.581,
         "dayHigh": 164.581,
-        "dayLow": 164.5003
+        "dayLow": 164.581
       },
       {
         "symbol": "DS_OMRUSD",
@@ -2837,8 +2837,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 2.561025,
-        "dayHigh": 2.561976,
-        "dayLow": 2.560745
+        "dayHigh": 2.561025,
+        "dayLow": 2.561025
       },
       {
         "symbol": "DS_OMRTRY",
@@ -2851,8 +2851,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 131.8835,
-        "dayHigh": 131.9112,
-        "dayLow": 131.8131
+        "dayHigh": 131.8835,
+        "dayLow": 131.8835
       },
       {
         "symbol": "DS_USDMAD",
@@ -2866,7 +2866,7 @@
         "dayChangePct": 0,
         "dayOpen": 8.549048,
         "dayHigh": 8.549048,
-        "dayLow": 8.546425
+        "dayLow": 8.549048
       },
       {
         "symbol": "DS_MADTRY",
@@ -2879,8 +2879,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 5.954727,
-        "dayHigh": 5.955146,
-        "dayLow": 5.954026
+        "dayHigh": 5.954727,
+        "dayLow": 5.954727
       },
       {
         "symbol": "DS_JODUSD",
@@ -2908,7 +2908,7 @@
         "dayChangePct": 0,
         "dayOpen": 70.8369,
         "dayHigh": 70.8369,
-        "dayLow": 70.8069
+        "dayLow": 70.8369
       },
       {
         "symbol": "DS_CEYREK_YENI_TL_alis",
@@ -2922,7 +2922,7 @@
         "dayChangePct": 0,
         "dayOpen": 1.620381,
         "dayHigh": 1.620381,
-        "dayLow": 1.61641
+        "dayLow": 1.620381
       },
       {
         "symbol": "DS_CEYREK_YENI_TL_satis",
@@ -2950,7 +2950,7 @@
         "dayChangePct": 0,
         "dayOpen": 1.60547,
         "dayHigh": 1.60547,
-        "dayLow": 1.601535
+        "dayLow": 1.60547
       },
       {
         "symbol": "DS_CEYREK_ESKI_TL_satis",
@@ -3593,7 +3593,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 0.178442,
-        "dayHigh": 0.178578,
+        "dayHigh": 0.178442,
         "dayLow": 0.178442
       },
       {
@@ -3608,7 +3608,7 @@
         "dayChangePct": 0,
         "dayOpen": 287.7048,
         "dayHigh": 287.7048,
-        "dayLow": 287.3641
+        "dayLow": 287.7048
       },
       {
         "symbol": "DS_USDQAR",
@@ -3621,7 +3621,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 3.667457,
-        "dayHigh": 3.673,
+        "dayHigh": 3.667457,
         "dayLow": 3.667457
       },
       {
@@ -3636,7 +3636,7 @@
         "dayChangePct": 0,
         "dayOpen": 13.6775,
         "dayHigh": 13.6775,
-        "dayLow": 13.651
+        "dayLow": 13.6775
       },
       {
         "symbol": "DS_AEDUSD",
@@ -3650,7 +3650,7 @@
         "dayChangePct": 0,
         "dayOpen": 3.634504,
         "dayHigh": 3.634504,
-        "dayLow": 3.6345
+        "dayLow": 3.634504
       },
       {
         "symbol": "DS_AEDTRY",
@@ -3664,7 +3664,7 @@
         "dayChangePct": 0,
         "dayOpen": 13.4424,
         "dayHigh": 13.4424,
-        "dayLow": 13.4367
+        "dayLow": 13.4424
       },
       {
         "symbol": "DS_BHDTRY",
@@ -3678,7 +3678,7 @@
         "dayChangePct": 0,
         "dayOpen": 133.5798,
         "dayHigh": 133.5798,
-        "dayLow": 133.4387
+        "dayLow": 133.5798
       },
       {
         "symbol": "DS_GELTRY",
@@ -3692,7 +3692,7 @@
         "dayChangePct": 0,
         "dayOpen": 18.698,
         "dayHigh": 18.698,
-        "dayLow": 18.6035
+        "dayLow": 18.698
       },
       {
         "symbol": "DS_CNYTRY",
@@ -3706,7 +3706,7 @@
         "dayChangePct": 0,
         "dayOpen": 7.69288,
         "dayHigh": 7.69288,
-        "dayLow": 7.680095
+        "dayLow": 7.69288
       },
       {
         "symbol": "DS_BHDUSD",
@@ -3720,7 +3720,7 @@
         "dayChangePct": 0,
         "dayOpen": 2.59364,
         "dayHigh": 2.59364,
-        "dayLow": 2.592
+        "dayLow": 2.59364
       },
       {
         "symbol": "DS_USDUAH",
@@ -3733,7 +3733,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 44.3994,
-        "dayHigh": 44.5696,
+        "dayHigh": 44.3994,
         "dayLow": 44.3994
       },
       {
@@ -3747,7 +3747,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 2.744378,
-        "dayHigh": 2.757149,
+        "dayHigh": 2.744378,
         "dayLow": 2.744378
       },
       {
@@ -3761,7 +3761,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 6.115946,
-        "dayHigh": 6.123528,
+        "dayHigh": 6.115946,
         "dayLow": 6.115946
       },
       {
@@ -3776,7 +3776,7 @@
         "dayChangePct": 0,
         "dayOpen": 1.724733,
         "dayHigh": 1.724733,
-        "dayLow": 1.714593
+        "dayLow": 1.724733
       },
       {
         "symbol": "DS_BGNTRY",
@@ -3789,7 +3789,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 28.3567,
-        "dayHigh": 28.5198,
+        "dayHigh": 28.3567,
         "dayLow": 28.3567
       },
       {
@@ -3804,7 +3804,7 @@
         "dayChangePct": 0,
         "dayOpen": 1.146798,
         "dayHigh": 1.146798,
-        "dayLow": 1.141933
+        "dayLow": 1.146798
       },
       {
         "symbol": "DS_FARK",
@@ -3818,7 +3818,7 @@
         "dayChangePct": 0,
         "dayOpen": 24.219,
         "dayHigh": 24.219,
-        "dayLow": 24.2087
+        "dayLow": 24.219
       },
       {
         "symbol": "DS_ALTIN_XAUUSD",
@@ -3832,7 +3832,7 @@
         "dayChangePct": 0,
         "dayOpen": 3675.68,
         "dayHigh": 3675.68,
-        "dayLow": 3673.41
+        "dayLow": 3675.68
       },
       {
         "symbol": "DS_CEYREK_yeni_TL_alis",
@@ -3902,7 +3902,7 @@
         "dayChangePct": 0,
         "dayOpen": 51.2012,
         "dayHigh": 51.2012,
-        "dayLow": 51.1795
+        "dayLow": 51.2012
       },
       {
         "symbol": "G2_ALTIN",
@@ -3916,7 +3916,7 @@
         "dayChangePct": 0,
         "dayOpen": 5994.57,
         "dayHigh": 5994.57,
-        "dayLow": 5990.88
+        "dayLow": 5994.57
       },
       {
         "symbol": "G2_USDPURE",
@@ -3930,7 +3930,7 @@
         "dayChangePct": 0,
         "dayOpen": 119.6347,
         "dayHigh": 119.6347,
-        "dayLow": 119.5839
+        "dayLow": 119.6347
       },
       {
         "symbol": "G2_EURTRY",
@@ -3943,7 +3943,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 55.8377,
-        "dayHigh": 55.953,
+        "dayHigh": 55.8377,
         "dayLow": 55.8377
       },
       {
@@ -3958,7 +3958,7 @@
         "dayChangePct": 0,
         "dayOpen": 3480.82,
         "dayHigh": 3480.82,
-        "dayLow": 3479.2
+        "dayLow": 3480.82
       },
       {
         "symbol": "G2_EURUSD",
@@ -3971,7 +3971,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 1.090563,
-        "dayHigh": 1.092993,
+        "dayHigh": 1.090563,
         "dayLow": 1.090563
       },
       {
@@ -3986,7 +3986,7 @@
         "dayChangePct": 0,
         "dayOpen": 119040.52,
         "dayHigh": 119040.52,
-        "dayLow": 118990.02
+        "dayLow": 119040.52
       },
       {
         "symbol": "G2_KWDUSD",
@@ -4000,7 +4000,7 @@
         "dayChangePct": 0,
         "dayOpen": 3.077696,
         "dayHigh": 3.077696,
-        "dayLow": 3.077488
+        "dayLow": 3.077696
       },
       {
         "symbol": "G2_EURKG",
@@ -4014,7 +4014,7 @@
         "dayChangePct": 0,
         "dayOpen": 108537.24,
         "dayHigh": 108537.24,
-        "dayLow": 108491.2
+        "dayLow": 108537.24
       },
       {
         "symbol": "G2_GBPTRY",
@@ -4028,7 +4028,7 @@
         "dayChangePct": 0,
         "dayOpen": 66.7971,
         "dayHigh": 66.7971,
-        "dayLow": 66.684
+        "dayLow": 66.7971
       },
       {
         "symbol": "G2_JODTRY",
@@ -4042,7 +4042,7 @@
         "dayChangePct": 0,
         "dayOpen": 69.6327,
         "dayHigh": 69.6327,
-        "dayLow": 69.6032
+        "dayLow": 69.6327
       },
       {
         "symbol": "G2_AYAR22",
@@ -4055,7 +4055,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 5449.67,
-        "dayHigh": 5451.15,
+        "dayHigh": 5449.67,
         "dayLow": 5449.67
       },
       {
@@ -4070,7 +4070,7 @@
         "dayChangePct": 0,
         "dayOpen": 61.5566,
         "dayHigh": 61.5566,
-        "dayLow": 61.5444
+        "dayLow": 61.5566
       },
       {
         "symbol": "G2_AUDTRY",
@@ -4084,7 +4084,7 @@
         "dayChangePct": 0,
         "dayOpen": 33.5571,
         "dayHigh": 33.5571,
-        "dayLow": 33.5253
+        "dayLow": 33.5571
       },
       {
         "symbol": "G2_CADTRY",
@@ -4098,7 +4098,7 @@
         "dayChangePct": 0,
         "dayOpen": 35.9292,
         "dayHigh": 35.9292,
-        "dayLow": 35.9039
+        "dayLow": 35.9292
       },
       {
         "symbol": "G2_XAUXAG",
@@ -4111,7 +4111,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 82.1381,
-        "dayHigh": 82.282,
+        "dayHigh": 82.1381,
         "dayLow": 82.1381
       },
       {
@@ -4126,7 +4126,7 @@
         "dayChangePct": 0,
         "dayOpen": 13.3388,
         "dayHigh": 13.3388,
-        "dayLow": 13.3294
+        "dayLow": 13.3388
       },
       {
         "symbol": "G2_USDQAR",
@@ -4139,7 +4139,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 3.653978,
-        "dayHigh": 3.6595,
+        "dayHigh": 3.653978,
         "dayLow": 3.653978
       },
       {
@@ -4167,8 +4167,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 0.824908,
-        "dayHigh": 0.824939,
-        "dayLow": 0.824707
+        "dayHigh": 0.824908,
+        "dayLow": 0.824908
       },
       {
         "symbol": "G2_JPYTRY",
@@ -4182,7 +4182,7 @@
         "dayChangePct": 0,
         "dayOpen": 0.314975,
         "dayHigh": 0.314975,
-        "dayLow": 0.314814
+        "dayLow": 0.314975
       },
       {
         "symbol": "G2_KWDTRY",
@@ -4196,7 +4196,7 @@
         "dayChangePct": 0,
         "dayOpen": 157.5831,
         "dayHigh": 157.5831,
-        "dayLow": 157.5058
+        "dayLow": 157.5831
       },
       {
         "symbol": "G2_AUDUSD",
@@ -4210,7 +4210,7 @@
         "dayChangePct": 0,
         "dayOpen": 0.655753,
         "dayHigh": 0.655753,
-        "dayLow": 0.65541
+        "dayLow": 0.655753
       },
       {
         "symbol": "G2_USDCAD",
@@ -4223,7 +4223,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 1.414246,
-        "dayHigh": 1.414833,
+        "dayHigh": 1.414246,
         "dayLow": 1.414246
       },
       {
@@ -4237,7 +4237,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 3.71895,
-        "dayHigh": 3.72,
+        "dayHigh": 3.71895,
         "dayLow": 3.71895
       },
       {
@@ -4251,8 +4251,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 159.0347,
-        "dayHigh": 159.0904,
-        "dayLow": 158.9986
+        "dayHigh": 159.0347,
+        "dayLow": 159.0347
       },
       {
         "symbol": "G2_GBPUSD",
@@ -4266,7 +4266,7 @@
         "dayChangePct": 0,
         "dayOpen": 1.304644,
         "dayHigh": 1.304644,
-        "dayLow": 1.302988
+        "dayLow": 1.304644
       },
       {
         "symbol": "G2_AYAR14",
@@ -4280,7 +4280,7 @@
         "dayChangePct": 0,
         "dayOpen": 3267.34,
         "dayHigh": 3267.34,
-        "dayLow": 3265.64
+        "dayLow": 3267.34
       },
       {
         "symbol": "G2_GUMUSTRY",
@@ -4294,7 +4294,7 @@
         "dayChangePct": 0,
         "dayOpen": 63.079,
         "dayHigh": 63.079,
-        "dayLow": 62.8701
+        "dayLow": 63.079
       },
       {
         "symbol": "G2_XAGUSD",
@@ -4308,7 +4308,7 @@
         "dayChangePct": 0,
         "dayOpen": 40.2931,
         "dayHigh": 40.2931,
-        "dayLow": 40.2041
+        "dayLow": 40.2931
       },
       {
         "symbol": "G2_GUMUSUSD",
@@ -4322,7 +4322,7 @@
         "dayChangePct": 0,
         "dayOpen": 1222.48,
         "dayHigh": 1222.48,
-        "dayLow": 1221.73
+        "dayLow": 1222.48
       },
       {
         "symbol": "G2_XPTUSD",
@@ -4336,7 +4336,7 @@
         "dayChangePct": 0,
         "dayOpen": 1340.84,
         "dayHigh": 1340.84,
-        "dayLow": 1340.58
+        "dayLow": 1340.84
       },
       {
         "symbol": "G2_XPDUSD",
@@ -4350,7 +4350,7 @@
         "dayChangePct": 0,
         "dayOpen": 888.5793,
         "dayHigh": 888.5793,
-        "dayLow": 887.5095
+        "dayLow": 888.5793
       },
       {
         "symbol": "G2_PLATIN",
@@ -4363,7 +4363,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 38039.57,
-        "dayHigh": 38060.4,
+        "dayHigh": 38039.57,
         "dayLow": 38039.57
       },
       {
@@ -4378,7 +4378,7 @@
         "dayChangePct": 0,
         "dayOpen": 18309.25,
         "dayHigh": 18309.25,
-        "dayLow": 18256.51
+        "dayLow": 18309.25
       },
       {
         "symbol": "G2_KULCEALTIN",
@@ -4392,7 +4392,7 @@
         "dayChangePct": 0,
         "dayOpen": 5964.59,
         "dayHigh": 5964.59,
-        "dayLow": 5960.92
+        "dayLow": 5964.59
       },
       {
         "symbol": "G2_CEYREK_YENI",
@@ -4406,7 +4406,7 @@
         "dayChangePct": 0,
         "dayOpen": 9818.72,
         "dayHigh": 9818.72,
-        "dayLow": 9794.65
+        "dayLow": 9818.72
       },
       {
         "symbol": "G2_CEYREK_ESKI",
@@ -4420,7 +4420,7 @@
         "dayChangePct": 0,
         "dayOpen": 9788.89,
         "dayHigh": 9788.89,
-        "dayLow": 9764.9
+        "dayLow": 9788.89
       },
       {
         "symbol": "G2_YARIM_YENI",
@@ -4434,7 +4434,7 @@
         "dayChangePct": 0,
         "dayOpen": 19624.29,
         "dayHigh": 19624.29,
-        "dayLow": 19590.29
+        "dayLow": 19624.29
       },
       {
         "symbol": "G2_YARIM_ESKI",
@@ -4448,7 +4448,7 @@
         "dayChangePct": 0,
         "dayOpen": 19504.09,
         "dayHigh": 19504.09,
-        "dayLow": 19470.3
+        "dayLow": 19504.09
       },
       {
         "symbol": "G2_TEK_YENI",
@@ -4461,7 +4461,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 38987.61,
-        "dayHigh": 39011.36,
+        "dayHigh": 38987.61,
         "dayLow": 38987.61
       },
       {
@@ -4475,7 +4475,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 38867.66,
-        "dayHigh": 38891.33,
+        "dayHigh": 38867.66,
         "dayLow": 38867.66
       },
       {
@@ -4489,7 +4489,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 40020.21,
-        "dayHigh": 40047.92,
+        "dayHigh": 40020.21,
         "dayLow": 40020.21
       },
       {
@@ -4503,7 +4503,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 39971.64,
-        "dayHigh": 39999.31,
+        "dayHigh": 39971.64,
         "dayLow": 39971.64
       },
       {
@@ -4517,7 +4517,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 199069.23,
-        "dayHigh": 199549.2,
+        "dayHigh": 199069.23,
         "dayLow": 199069.23
       },
       {
@@ -4531,7 +4531,7 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 198471.55,
-        "dayHigh": 198950.08,
+        "dayHigh": 198471.55,
         "dayLow": 198471.55
       },
       {
@@ -4545,8 +4545,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 97055.64,
-        "dayHigh": 97077.56,
-        "dayLow": 97052.01
+        "dayHigh": 97055.64,
+        "dayLow": 97055.64
       },
       {
         "symbol": "G2_GREMESE_ESKI",
@@ -4559,8 +4559,8 @@
         "dayChange": 0,
         "dayChangePct": 0,
         "dayOpen": 96756.15,
-        "dayHigh": 96778,
-        "dayLow": 96752.53
+        "dayHigh": 96756.15,
+        "dayLow": 96756.15
       }
     ]
   }
